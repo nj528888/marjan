@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARJAN · Natural gemstones in hand-made silver</title>
+<meta name="description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:title" content="MARJAN · Natural gemstones in hand-made silver">
+<meta property="og:description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:image" content="assets/hero/F2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --night:#050b16; --navy:#0b1b33; --navy2:#10284a; --silver:#c9ced6; --ink:#e9eef5; --mute:#8fa3ba;
+  --aqua:#5fd3e0; --coral:#e0533d; --ivory:#f4eee6; --line:rgba(201,206,214,.16);
+  --serif:Didot,"Bodoni 72","Times New Roman",serif; --sans:-apple-system,"SF Pro Text","Helvetica Neue",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:1200px;margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--aqua)}
+.h1{font-family:var(--serif);font-weight:400;font-size:84px;line-height:1.02;letter-spacing:-.01em;margin:0}
+.h2{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.08;margin:14px 0 0}
+.lead{font-size:18px;line-height:1.75;color:#b8c4d3;max-width:470px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 30px;border-radius:999px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;transition:transform .3s,background .3s,border-color .3s}
+.btn.pri{background:#c43f2b;color:#fff}
+.btn.pri:hover{transform:translateY(-2px);background:#ea6550}
+.btn.ghost{border:1px solid rgba(233,238,245,.35);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--aqua)}
+.link{font-size:13px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--coral);padding-bottom:5px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+section{position:relative}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:78px;display:flex;align-items:center;transition:background .5s,backdrop-filter .5s}
+nav.solid{background:rgba(5,11,22,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--serif);letter-spacing:.42em;font-size:22px;margin-right:-.42em}
+.menu{display:flex;gap:38px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#c3cdd9}
+.menu a:hover{color:#fff}
+.icons{display:flex;gap:22px;align-items:center;font-size:12px;letter-spacing:.14em;color:#c3cdd9}
+.icons svg{width:19px;height:19px;stroke:#dfe6ee;fill:none;stroke-width:1.3}
+
+/* 1 HERO */
+.hero{height:100vh;min-height:820px;overflow:hidden;background:radial-gradient(70% 70% at 70% 40%,#163861 0%,#0b1b33 45%,#050b16 100%)}
+.hero .photo{position:absolute;right:0;top:0;bottom:0;width:58%;background:url("assets/hero-gloves.jpg") center 30%/cover;transform:scale(1.06);animation:drift 18s ease-in-out infinite alternate}
+.hero .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050b16 0%,rgba(5,11,22,.55) 30%,rgba(5,11,22,0) 60%),linear-gradient(0deg,#050b16 0%,rgba(5,11,22,0) 30%)}
+.caustics{position:absolute;inset:-20%;background:
+  radial-gradient(closest-side,rgba(95,211,224,.10),transparent) 0 0/280px 200px,
+  radial-gradient(closest-side,rgba(95,211,224,.07),transparent) 140px 90px/340px 240px;
+  mix-blend-mode:screen;animation:water 14s linear infinite;pointer-events:none;filter:blur(6px)}
+@keyframes water{to{background-position:280px 200px,480px 330px}}
+@keyframes drift{to{transform:scale(1.12) translate(-1.5%,1%)}}
+.hero .content{position:absolute;left:0;right:0;top:50%;transform:translateY(-44%)}
+.hero .content .wrap{width:auto;max-width:none;margin:0;padding-left:5.5vw}
+.hero .h1{font-size:clamp(54px,4.6vw,78px)}
+.hero .lead{max-width:440px}
+.hero .h1 em{font-style:italic;color:#cfe9ee}
+.hero .lead{margin:28px 0 40px}
+.hero .ctas{display:flex;gap:14px}
+.scrollcue{position:absolute;left:50%;transform:translateX(-50%);bottom:44px;font-size:11px;letter-spacing:.3em;color:var(--mute);text-transform:uppercase;text-align:center}
+.scrollcue i{display:block;width:1px;height:46px;margin:12px auto 0;background:linear-gradient(var(--aqua),transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.values{position:relative;height:78px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg,#050B16)}
+.values .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#aebccd}
+.values span:before{content:"✦";color:var(--aqua);margin-right:12px;font-size:10px}
+.values a{color:var(--ink);border-bottom:1px solid var(--coral);padding-bottom:3px}
+
+/* 2 UP CLOSE */
+.close{padding:170px 0 150px}
+.close .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:90px;align-items:center}
+.sheet{position:relative;height:680px}
+.sheet .img{position:absolute;inset:-60px -40px;background:url("assets/wishing-pool-hero.jpg") center/cover;-webkit-mask-image:radial-gradient(ellipse 46% 48% at 50% 50%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 46% 48% at 50% 50%,#000 40%,transparent 100%)}
+.close{position:relative;overflow:hidden}
+.close>.wrap{position:relative;z-index:1}
+.sea{position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 60% at 50% 40%,#0d2340 0%,#050b16 80%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 80%,transparent 100%)}
+.sheet .glow{position:absolute;left:50%;top:50%;width:70%;height:60%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(95,211,224,.10),transparent);filter:blur(30px);pointer-events:none}
+.sheet .tick{position:absolute;font-size:11px;letter-spacing:.22em;color:#dfe6ee;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:12px}
+.sheet .tick i{width:7px;height:7px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 5px rgba(95,211,224,.15);flex:none}
+.sheet .tick b{font-weight:400;width:56px;height:1px;background:rgba(223,230,238,.45);flex:none}
+.sheet .tick span{display:block}.sheet .tick small{display:block;margin-top:5px;font-size:10px;letter-spacing:.18em;color:var(--mute)}
+.t1{left:0;top:61%;flex-direction:row-reverse;text-align:right}.t2{right:-2%;bottom:12%}
+.specs{margin:34px 0 36px;border-top:1px solid var(--line)}
+.specs div{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px;color:#c3cdd9}
+.specs b{font-weight:400;color:var(--ink)}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:36px}
+.minis div{height:120px;border-radius:4px;background-size:cover;background-position:center;position:relative}
+.minis div:after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(0deg,rgba(5,11,22,.75),rgba(5,11,22,0) 55%)}
+.minis span{z-index:1;position:absolute;left:10px;bottom:8px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#e9eef5;text-shadow:0 1px 6px #000}
+
+/* 3 STONES */
+.stones{padding:140px 0;background:linear-gradient(180deg,var(--night),var(--navy) 50%,var(--night))}
+.center{text-align:center}
+.row{display:flex;justify-content:center;gap:46px;margin:70px 0 0}
+.stones .wrap{position:relative}
+.pin{position:relative;height:64px}
+.pin i{position:absolute;top:8px;bottom:4px;width:1.5px;left:0;margin-left:-.75px;background:linear-gradient(180deg,rgba(95,211,224,.15),var(--aqua));transition:left .5s cubic-bezier(.2,.7,.2,1)}
+.pin i:after{content:"";position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:10px solid var(--aqua);filter:drop-shadow(0 0 6px rgba(95,211,224,.6))}
+.pin span{position:absolute;top:20px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua);transition:left .5s cubic-bezier(.2,.7,.2,1);white-space:nowrap;padding-left:14px}
+.panel{position:relative}
+.gem{width:120px;cursor:pointer;text-align:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);transition:color .3s}
+.gem i{display:block;width:100px;height:120px;margin:0 auto 14px;transition:transform .5s cubic-bezier(.2,.7,.2,1),filter .5s;animation:bob 6s ease-in-out infinite}
+.gem i img{width:100%;height:100%;object-fit:contain;display:block}
+.gem:nth-child(2n) i{animation-delay:-2s}.gem:nth-child(3n) i{animation-delay:-4s}
+@keyframes bob{50%{translate:0 -6px}}
+.gem:hover i,.gem.on i{transform:scale(1.16)}
+
+.gem.on{color:var(--ink)}
+.panel{display:grid;grid-template-columns:1fr 1.25fr;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:rgba(11,27,51,.6)}
+.panel .txt{padding:56px}
+.panel .txt h3{font-family:var(--serif);font-weight:400;font-size:40px;margin:10px 0 16px}
+.panel .txt p{color:#b8c4d3;line-height:1.8;margin:0 0 30px}
+.panel .img{min-height:400px;background:url("assets/rings/yemeni-agate.jpg") center 55%/cover;position:relative;transition:opacity .22s ease}
+.facts{display:flex;gap:30px;margin-bottom:34px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.facts b{display:block;font-family:var(--serif);font-size:24px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:400;margin-top:4px}
+
+/* 4 COLLECTIONS */
+.coll{padding:150px 0 120px}
+.coll .head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:46px}
+.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:330px 330px;gap:14px}
+.tile{position:relative;border-radius:4px;overflow:hidden;background-size:cover;background-position:center}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,11,22,.85),rgba(5,11,22,0) 55%);transition:opacity .5s}
+.tile .lab{position:absolute;left:28px;bottom:24px;z-index:2}
+.tile .lab b{display:block;font-family:var(--serif);font-weight:400;font-size:30px}
+.tile .lab span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--silver)}
+.tile .bg{position:absolute;inset:0;background:inherit;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tile:hover .bg{transform:scale(1.06)}
+.big{grid-row:span 2}
+.cats{display:flex;justify-content:center;gap:56px;margin-top:64px}
+.cats a{text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c3cdd9}
+.cats svg{display:block;width:66px;height:66px;margin:0 auto 14px;stroke:var(--silver);fill:none;stroke-width:1}
+.cats a:hover svg{stroke:var(--aqua)}
+
+/* 5 MADE YOURS */
+.yours{padding:150px 0;background:radial-gradient(60% 80% at 75% 50%,#122e52,transparent 70%)}
+.yours .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}
+.ring{position:relative;height:620px;margin-right:-60px}
+.ring .ph{position:absolute;inset:0;background:url("assets/rings/yemeni-agate.jpg") no-repeat;background-size:1000px 1000px;background-position:calc(50% - 12px) calc(50% - 4px);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 52%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 52%,#000 58%,transparent 100%)}
+.ring .eng{position:absolute;left:calc(50% - 45px);top:calc(50% - 96px);width:190px;height:220px;transform:translate(-50%,-50%) rotate(15deg);display:flex;align-items:center;justify-content:center;pointer-events:none}
+.ring .eng span{display:block;white-space:nowrap;color:rgba(255,228,218,.62);mix-blend-mode:screen;text-shadow:0 -1px 0 rgba(60,0,0,.85),0 1px 0 rgba(255,255,255,.3),0 0 10px rgba(255,190,170,.25);line-height:1.2;transition:font-size .25s}
+.ring .eng span.cut{animation:carve .7s ease-out}
+@keyframes carve{from{clip-path:inset(0 0 0 100%);filter:brightness(2.2)}to{clip-path:inset(0 0 0 0);filter:none}}
+.ring .tag{position:absolute;right:4%;bottom:2%;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#dfe6ee;display:flex;align-items:center;gap:12px}
+.ring .tag i{width:7px;height:7px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 5px rgba(95,211,224,.15)}
+.ring .tag small{display:block;margin-top:5px;font-size:10px;letter-spacing:.18em;color:var(--mute)}
+.scripts{display:flex;gap:8px;margin-top:6px}
+.scripts button{height:38px;padding:0 18px;border-radius:999px;border:1px solid rgba(233,238,245,.22);background:transparent;color:#c3cdd9;font-size:13px;cursor:pointer;transition:.3s}
+.scripts button.on{border-color:var(--aqua);color:#fff;background:rgba(95,211,224,.1)}
+.scripts .lbl{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);align-self:center;margin-right:8px}
+@keyframes blink{50%{border-color:transparent}}
+.try{display:flex;gap:10px;margin:34px 0 18px}
+.try input{flex:1;height:52px;border-radius:999px;border:1px solid rgba(233,238,245,.25);background:rgba(5,11,22,.5);color:#fff;padding:0 24px;font-size:15px;font-family:var(--sans)}
+.note{font-size:13px;color:var(--mute)}
+
+/* 6 GIFTING */
+.gift{height:220vh;background:var(--ivory);color:var(--navy)}
+.gift .stick{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:90px;width:1200px;margin:0 auto}
+.gstage{position:relative;height:560px;border-radius:4px;overflow:hidden;box-shadow:0 40px 80px rgba(11,27,51,.18)}
+.gimg{position:absolute;inset:0;background-size:cover;background-position:center;will-change:opacity,transform}
+.gimg.closed{background-image:url("assets/gift-closed.jpg")}
+.gimg.open{background-image:url("assets/gift-open.jpg");opacity:0}
+.gift .eyebrow{color:#2b6f78}
+.gift .lead{color:#3e4f63}
+.steps{margin:30px 0 40px;padding:0;list-style:none}
+.steps li{padding:15px 0;border-bottom:1px solid rgba(11,27,51,.12);font-size:15px;display:flex;gap:18px;color:#2a3a4e;transition:color .3s}
+.steps li b{font-family:var(--serif);font-weight:400;color:var(--coral)}
+.steps li.on{color:#0b1b33;font-weight:500}
+.gift .btn.pri{box-shadow:0 10px 24px rgba(224,83,61,.3)}
+
+/* 7 JOURNEY */
+.journey{height:360vh;background:var(--night)}
+.journey .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.journey .head{width:1200px;margin:0 auto 50px;display:flex;justify-content:space-between;align-items:flex-end}
+.track{display:flex;gap:28px;padding-left:calc(50vw - 600px);will-change:transform}
+.chap{flex:0 0 520px;height:560px;position:relative;border-radius:4px;overflow:hidden;background-size:cover;background-position:center}
+.chap:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,11,22,.92) 10%,rgba(5,11,22,0) 60%)}
+.chap .lab{position:absolute;left:34px;right:34px;bottom:30px;z-index:2}
+.chap .n{font-family:var(--serif);font-size:15px;color:var(--aqua)}
+.chap h4{font-family:var(--serif);font-weight:400;font-size:34px;margin:8px 0 10px}
+.chap p{font-size:14px;line-height:1.7;color:#b8c4d3;margin:0}
+.progress{width:1200px;margin:46px auto 0;height:1px;background:var(--line);position:relative}
+.progress i{position:absolute;left:0;top:-1px;height:3px;width:0;background:var(--aqua)}
+
+/* 8 WORN */
+.worn{padding:150px 0 140px}
+.strip{display:flex;gap:16px;margin-top:56px;overflow:hidden}
+.strip div{flex:1;height:420px;border-radius:4px;background-size:cover;background-position:center;position:relative;transition:flex .7s cubic-bezier(.2,.7,.2,1)}
+.strip div:hover{flex:1.8}
+.strip span{position:absolute;left:18px;bottom:16px;font-size:12px;letter-spacing:.14em;color:#fff;text-shadow:0 1px 8px #000}
+
+/* 9 CLOSING */
+.closing{height:100vh;min-height:720px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:url("assets/sunset.jpg") center 70%/cover}
+.closing:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--night) 0%,rgba(5,11,22,.55) 40%,rgba(5,11,22,.7) 70%,var(--night) 100%)}
+.closing .in{position:relative}
+.word{font-family:var(--serif);font-size:150px;letter-spacing:.38em;margin-right:-.38em;line-height:1;text-shadow:0 0 50px rgba(95,211,224,.25)}
+.lightline{width:220px;height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,var(--aqua),transparent)}
+.ar{font-family:"Diwan Thuluth";font-size:70px;color:var(--silver);direction:rtl;line-height:1.2}
+.closing .tag{font-family:var(--serif);font-style:italic;font-size:22px;color:#b8c4d3;margin:30px 0 44px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:70px 0 40px;font-size:14px;color:#9fb0c4}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1.4fr;gap:40px}
+footer h5{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);font-weight:500;margin:0 0 18px}
+footer a{display:block;margin-bottom:10px}
+footer a:hover{color:#fff}
+footer .news input{width:100%;height:46px;border:0;border-bottom:1px solid rgba(233,238,245,.5);background:transparent;color:#fff;font-size:14px;font-family:var(--sans)}
+footer .bottom{display:flex;justify-content:space-between;margin-top:60px;font-size:12px;color:#6f8297}
+.verify{color:var(--ink)!important;border-bottom:1px solid var(--coral);display:inline-block!important}
+.ref{position:absolute;top:18px;right:18px;z-index:5;font-size:10px;letter-spacing:.1em;color:rgba(233,238,245,.6)}
+html.qa .reveal{opacity:1;transform:none}
+html.qa .hero,html.qa .closing{height:900px;min-height:0}
+html.qa .gift,html.qa .journey{height:auto}
+html.qa .stick{position:relative;height:900px}
+.hero{background:#000}.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:translateX(27%) scale(.88)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,#000 30%,rgba(0,0,0,.55) 40%,rgba(0,0,0,0) 52%),linear-gradient(0deg,#050b16 0%,rgba(5,11,22,0) 28%);pointer-events:none}
+.hero .content .reveal{transition-duration:1.4s}
+.hero .content.wait .reveal{opacity:0!important;transform:translateY(34px)!important}
+.hero .content .reveal:nth-child(2){transition-delay:.25s}.hero .content .reveal:nth-child(3){transition-delay:.5s}.hero .content .reveal:nth-child(4){transition-delay:.75s}
+.replay{position:absolute;right:48px;bottom:110px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);cursor:pointer;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-family:var(--sans)}
+.replay:hover{color:#fff;border-color:var(--aqua)}
+.hero-scroll{height:420vh;position:relative}
+.hero-scroll .hero{position:sticky;top:0;height:100vh;min-height:0}
+#hcv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.intro{position:absolute;left:5.5vw;top:50%;transform:translateY(-50%);text-align:left;transition:opacity .6s}
+.introline{font-family:var(--serif);font-style:italic;font-size:30px;color:#cfd8e3;margin-top:14px}
+.intro.hide{opacity:0}
+#cue{transition:opacity .5s}
+
+/* ===== HERO v5: the science of depth ===== */
+.film{--mute:#8d9bb0}
+.film{height:820vh;position:relative}
+.film .fpin{position:sticky;top:0;height:100vh;overflow:hidden}
+.film .frame{position:absolute;left:calc(50% + 15vw);top:50%;width:max(100vw,177.78vh);height:max(56.25vw,100vh);transform:translate(-50%,-50%)}
+.film #cv{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%)}
+.film .shot{position:absolute;inset:0;width:100%;height:100%;display:block;background-size:cover;background-position:center;opacity:0;will-change:opacity,transform}
+.film svg.hud{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.film svg.hud *{vector-effect:non-scaling-stroke}
+.film .lab{position:absolute;z-index:3;text-shadow:0 1px 8px rgba(3,7,15,.9),0 0 2px rgba(3,7,15,.8);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#dfe8f2;white-space:nowrap;opacity:0;transition:opacity .4s}
+.film .lab b{display:block;font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:.04em;text-transform:none;color:#fff;margin-bottom:3px}
+.film .lab.on{opacity:1}
+.film .fpin:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,7,15,.92) 0%,rgba(3,7,15,.55) 28%,rgba(3,7,15,0) 48%);pointer-events:none;z-index:2}
+.film .copy{position:absolute;left:5.5vw;top:50%;transform:translateY(-50%);max-width:420px;z-index:3}
+.film .ch{position:absolute;left:0;top:0;width:460px;transform:translateY(-50%);opacity:0;transition:opacity .5s,transform .5s}
+.film .ch.on{opacity:1}
+.film .ch .n{font-size:10px;letter-spacing:.3em;color:var(--aqua);margin-bottom:16px}
+.film .ch h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.2vw,52px);line-height:1.05;margin:0 0 16px;text-transform:uppercase;letter-spacing:.02em}
+.film .ch p{font-size:14px;line-height:1.7;color:#b9c6d6;margin:0;max-width:340px}
+.film .cert{margin-top:24px;width:400px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px rgba(201,206,214,.35),0 30px 60px rgba(0,0,0,.6),0 0 40px rgba(95,211,224,.12);transform:none}
+.film .cert img{display:block;width:100%;height:auto}
+.film .cert .ct{display:flex;justify-content:space-between;font-family:var(--serif);font-size:11px;letter-spacing:.3em}
+.film .cert .cn{font-family:var(--serif);font-size:19px;margin:12px 0 10px}
+.film .cert .cr{display:flex;justify-content:space-between;font-size:11px;padding:6px 0;border-top:1px solid rgba(11,27,51,.12)}
+.film .cert .cr span{color:#5b6b80}
+.film .cert .cr b{font-weight:500}
+.film .cert .cf{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:10px;letter-spacing:.06em;color:#5b6b80}
+.film .cert .cf i{width:26px;height:26px;border-radius:50%;border:1px solid #2b6f78;background:radial-gradient(circle,#5FD3E0 0 3px,transparent 4px)}
+.film .vlink{display:inline-block;margin-top:20px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:1px solid var(--coral);padding-bottom:3px}
+.film .ch[data-c="6"] .cert{opacity:0;transform:translateY(30px);transition:opacity .6s .15s,transform .6s .15s}
+.film .ch[data-c="6"].on .cert{opacity:1;transform:translateY(0)}
+.film .ch .ctas{display:flex;gap:12px;margin-top:26px}
+.film .gauge{position:absolute;z-index:4;right:3.2vw;top:50%;transform:translateY(-50%);height:52vh;width:90px;z-index:3}
+.film .gauge .rail{position:absolute;right:0;top:0;bottom:0;width:1px;background:rgba(233,238,245,.22)}
+.film .gauge .tick{position:absolute;right:0;font-size:9px;letter-spacing:.2em;color:var(--mute);text-transform:uppercase;padding-right:14px;transform:translateY(-50%);white-space:nowrap}
+.film .gauge .tick:after{content:"";position:absolute;right:0;top:50%;width:8px;height:1px;background:rgba(233,238,245,.4)}
+.film .gauge .mk{position:absolute;right:-4px;width:9px;height:9px;border-radius:50%;background:var(--aqua);box-shadow:0 0 12px var(--aqua);transform:translateY(-50%)}
+.film .read{position:absolute;left:5.5vw;right:5.5vw;bottom:28px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3;font-size:9px;letter-spacing:.22em;color:var(--mute);text-transform:uppercase;border-top:1px solid rgba(233,238,245,.12);padding-top:14px}
+.film .read b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:0;color:#fff;margin-top:6px}
+.film .read .bar{width:180px;height:2px;background:rgba(233,238,245,.15);margin-top:10px;position:relative}
+.film .read .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--aqua)}
+.film #stage{position:absolute;inset:0;will-change:transform}
+.film .hint{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:var(--mute);z-index:3;transition:opacity .4s}
+.film .ch .ctas .btn{height:46px;padding:0 24px;font-size:11px}
+.film .ch h2.h1x{font-size:clamp(30px,2.7vw,44px)}
+@media (max-aspect-ratio:4/5){
+.film .frame{left:50%;top:33%;transform:translate(-52.1%,-50%);width:max(100vw,calc(64vh*1.7778));height:max(56.25vw,64vh)}
+.film #cv{-webkit-mask-image:none;mask-image:none}
+.film .fpin:after{background:linear-gradient(180deg,rgba(3,7,15,.75) 0,rgba(3,7,15,0) 11%,rgba(3,7,15,0) 54%,rgba(3,7,15,.97) 67%,#03070f 100%)}
+.film .copy{left:7vw;right:7vw;top:auto;bottom:7vh;transform:none;max-width:none}
+.film .ch{top:auto;bottom:0;width:100%;transform:none!important}
+.film .ch .n{font-size:2.6vw;margin-bottom:2.6vw}
+.film .ch h2{font-size:9.4vw!important;margin-bottom:3vw}
+.film .ch p{font-size:3.7vw;max-width:none}
+.film .ch[data-c="6"] .vlink{display:none}
+.film .cert{width:44vw;margin-top:4vw}
+.film .vlink{font-size:2.8vw;margin-top:4vw}
+.film .ch .ctas{gap:3vw;margin-top:5vw}
+.film .gauge{display:none}
+.film .read{display:none!important}
+.film .ch[data-c="6"] p{display:none}
+.film .ch h2{font-size:8.6vw!important}
+.film #h4 .fadein{transform:translate(170px,-10px)}
+.film #h4 .spl{d:path("M727,437 L650,480 L560,480")}
+.film .lraw{left:41.5%!important;top:82.5%!important}
+.film #h2 .rawl{d:path("M668,560 L640,612 L560,612")}
+.film .lcol{top:12%!important}
+.film .ch[data-c="5"] h2{font-size:7.4vw!important}
+.film .lspec{left:31.6%!important;top:60.5%!important}
+.film .xread{left:7vw;right:7vw;bottom:4vh;font-size:2.2vw;padding-top:3vw}
+.film .read b{font-size:4.6vw}
+.film .read .bar{width:28vw}
+.film .lab{font-size:2.1vw}
+.film .lab b{font-size:3.3vw}
+.film .hint{bottom:auto;top:66vh;font-size:2.6vw}
+}
+
+/* ===== ENGRAVING v5 (her layout) ===== */
+.yours2{display:grid;grid-template-columns:1fr 1fr;min-height:760px;background:#0a1528}
+.yours2 .yl{background:radial-gradient(90% 70% at 30% 40%,#13284a,#0a1528 75%);display:flex;align-items:center;justify-content:flex-end;padding:110px 70px 110px 5.5vw}
+.yours2 .yin{width:100%;max-width:560px}
+.yours2 .ey{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:#d8c49a}
+.yours2 .ey svg,.yours2 .info svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.yours2 h2{font-family:var(--serif);font-weight:400;font-size:62px;line-height:1.06;margin:26px 0 22px;color:#f7f2ea;text-shadow:0 0 40px rgba(247,242,234,.18)}
+.yours2 .yp{font-size:17px;line-height:1.7;color:#b9c5d4;margin:0 0 30px;max-width:520px}
+.yours2 .field{border:1px solid rgba(233,238,245,.22);border-radius:14px;padding:14px 16px 16px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(216,196,154,.06),0 20px 40px rgba(0,0,0,.25)}
+.yours2 .field label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a9b6c6;margin-bottom:10px}
+.yours2 .fi{display:flex;align-items:center;border:1px solid rgba(233,238,245,.16);border-radius:8px;background:rgba(3,8,18,.45);padding:0 14px;height:48px}
+.yours2 .fi input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:17px;font-family:var(--sans)}
+.yours2 .fi input::placeholder{color:#8696aa}
+.yours2 .fi span{font-family:'Diwan Thuluth',serif;font-size:20px;color:#d8c49a}
+.yours2 .row{margin-top:26px}.row.inl{display:flex;align-items:center;gap:16px;margin-top:20px}
+.yours2 .rl{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#a9b6c6;margin-bottom:12px}.row.inl .rl{margin:0}
+.yours2 .scr4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.yours2 .scr4 button,.yours2 .plc button{height:46px;border-radius:8px;border:1px solid rgba(233,238,245,.2);background:rgba(255,255,255,.02);color:#dfe6ee;font-size:15px;font-family:var(--sans);cursor:pointer;transition:.25s}
+.yours2 .scr4 button:hover,.yours2 .plc button:hover{border-color:rgba(95,211,224,.6)}
+.yours2 .scr4 button.on{border-color:var(--aqua);background:rgba(95,211,224,.1);color:#fff;box-shadow:0 0 18px rgba(95,211,224,.25),inset 0 0 12px rgba(95,211,224,.12)}
+.yours2 .plc{display:flex;gap:10px}.plc button{height:40px;padding:0 16px;font-size:14px;display:flex;align-items:center;gap:9px}
+.yours2 .plc button i{width:14px;height:14px;border-radius:50%;border:1px dashed rgba(233,238,245,.5)}
+.yours2 .plc button.on{background:rgba(233,238,245,.08);border-color:rgba(233,238,245,.45)}
+.yours2 .plc button.on i{border:0;width:12px;height:7px;border-left:1.6px solid #fff;border-bottom:1.6px solid #fff;border-radius:0;transform:rotate(-45deg) translate(1px,-2px)}
+.yours2 .info{margin-top:24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid rgba(233,238,245,.16);border-radius:8px;padding:14px 18px;font-size:15px;color:#d6dee8}
+.yours2 .info span{display:flex;align-items:center;gap:9px}.info b{color:#6f8297;font-weight:400}
+.yours2 .act{display:flex;align-items:flex-end;justify-content:space-between;margin-top:34px;gap:24px}
+.yours2 .cta{display:inline-flex;align-items:center;gap:14px;height:56px;padding:0 30px;border-radius:10px;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0a1528;background:linear-gradient(90deg,#e9dcc0,#d8c49a 35%,#8fe3ea 100%);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 10px 30px rgba(95,211,224,.25);transition:transform .3s,box-shadow .3s}
+.yours2 .cta:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.35) inset,0 14px 36px rgba(95,211,224,.35)}
+.yours2 .bes{display:block;text-align:center;margin-top:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb0c4}
+.yours2 .ymini{border-left:1px solid rgba(233,238,245,.14);padding-left:24px}
+.yours2 .ymini small{display:block;font-size:13px;color:#a9b6c6;margin-bottom:10px;text-align:right}
+#minis{display:flex;gap:8px}
+#minis button{width:66px;height:66px;border-radius:8px;border:1px solid rgba(233,238,245,.18);background:rgba(3,8,18,.4);color:#d8c49a;font-size:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;transition:.25s}
+#minis button.on{border-color:#d8c49a;box-shadow:0 0 14px rgba(216,196,154,.3)}
+.yours2 .yr{background:#101d33;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.yours2 .box{position:relative;width:100%;max-width:900px;aspect-ratio:1468/1404;container-type:inline-size}
+.yours2 .box img{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 48% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 48% 50%,#000 70%,transparent 100%)}
+.yours2 .eng2,.yours2 .band2{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .4s}
+.yours2 .eng2{left:43.6%;top:37.4%;width:22cqw;height:14cqw;transform:translate(-50%,-50%) rotate(-8deg) skewX(-6deg)}
+.yours2 .eng2 span{white-space:nowrap;color:rgba(250,226,196,.88);text-shadow:0 1px 0 rgba(90,0,0,.7),0 -1px 0 rgba(255,240,220,.35),0 0 8px rgba(255,200,160,.35);line-height:1.1}
+.yours2 .band2{left:46%;top:64.8%;width:18cqw;height:5cqw;transform:translate(-50%,-50%) rotate(17deg) skewX(-18deg);opacity:0}
+.yours2 .band2 span{white-space:nowrap;color:rgba(38,42,52,.88);text-shadow:0 1px 0 rgba(255,255,255,.6),0 -1px 0 rgba(0,0,0,.25);line-height:1}
+.yours2.band .eng2{opacity:0}.yours2.band .band2{opacity:1}
+.yours2 .cut2{animation:carve .7s ease-out}
+.yours2 .lead2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.yours2 .lead2 path{fill:none;stroke:rgba(233,238,245,.55);stroke-width:1;vector-effect:non-scaling-stroke;transition:opacity .4s}
+.yours2 .lead2 circle{fill:#e9eef5;transition:opacity .4s}
+#ln2,#dt2{opacity:0}.yours2.band #ln2,.yours2.band #dt2{opacity:1}.yours2.band #ln1,.yours2.band #dt1{opacity:.25}
+.yours2 .co{position:absolute;font-size:1.45cqw;color:#e3e9f0;border:1px solid rgba(233,238,245,.28);border-radius:6px;padding:.8cqw 1.3cqw;background:rgba(10,21,40,.55);backdrop-filter:blur(6px);white-space:nowrap;transition:.4s}
+.yours2 .c1{left:58.2%;top:20.6%}.yours2 .c2{left:63%;top:33.8%}
+.yours2.band .c2{border-color:var(--aqua);color:#fff;box-shadow:0 0 16px rgba(95,211,224,.3)}
+.yours2 .ytag{position:absolute;left:66%;top:84.5%;display:flex;gap:1.2cqw;align-items:flex-start;font-size:1.5cqw;letter-spacing:.12em;text-transform:uppercase;color:#e3e9f0}
+.yours2 .ytag i{width:.9cqw;height:.9cqw;margin-top:.4cqw;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 .5cqw rgba(95,211,224,.18)}
+.yours2 .ytag small{display:block;margin-top:.4cqw;font-size:1.4cqw;color:#b9c5d4;letter-spacing:.08em}
+
+.yours2 .row{display:block;grid-template-columns:none}.yours2 .row.inl{display:flex}
+.yours2 .scr4 button{white-space:nowrap;font-size:14px}
+.yours2 .row.inl{justify-content:flex-start}.yours2 .rl{width:auto;text-align:left;flex:none}
+.yours2 .cta{white-space:nowrap}
+.yours2 .yr{container-type:size;min-height:760px}
+.yours2 .box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(118cqw,104.6cqh);max-width:none}
+.yours2 .yr{background:linear-gradient(160deg,#25374f 0%,#121d30 40%,#0e1727 65%,#1a2a42 100%)}
+.yours2 .box img{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+.yours2 .co{font-size:max(13px,1.45cqw)}
+.yours2 .ytag{font-size:max(12px,1.5cqw)}.yours2 .ytag small{font-size:max(11px,1.4cqw)}
+
+/* ===== STONES v5 (her layout) ===== */
+.stones{position:relative;overflow:hidden;padding:110px 0 130px;background:radial-gradient(70% 60% at 50% 45%,#0c182d 0%,#0d1a30 55%,#15283f 100%)}
+.stones .sbg{position:absolute;inset:0;pointer-events:none}
+.stones .topo{position:absolute;width:46%;height:70%;fill:none;stroke:rgba(150,190,220,.07);stroke-width:1}
+.stones .topo.t1{right:-6%;top:-4%;transform:rotate(-14deg)}.stones .topo.t2{left:-8%;bottom:-6%;transform:rotate(166deg)}
+.stones .coral{position:absolute;width:150px;fill:none;stroke:rgba(150,190,220,.12);stroke-width:2.2;stroke-linecap:round}
+.stones .coral.c1{right:3%;top:22%;transform:rotate(14deg) scale(1.1)}.stones .coral.c2{left:11%;top:56%;transform:rotate(-8deg)}
+.stones .mote{position:absolute;width:4px;height:4px;border-radius:50%;background:rgba(95,211,224,.55);box-shadow:0 0 10px rgba(95,211,224,.6)}
+.stones .wrap{position:relative;z-index:1;width:1240px}
+.stones .center .eyebrow{color:#9fb0c4;letter-spacing:.3em}
+.stones .center .h2{font-size:66px;margin-top:16px;color:#f4f6f9}
+.stones .row{gap:34px;margin-top:64px}
+.stones .gem{width:140px;font-size:14px;letter-spacing:.1em;color:#a8b6c6}
+.stones .gem i{width:120px;height:140px;margin-bottom:18px}
+.stones .gem i img{transition:filter .4s,transform .5s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 16px color-mix(in srgb,var(--gc) 25%,transparent)) drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.stones .gem:hover i,.stones .gem.on i{transform:none}
+.stones .gem:hover i img{transform:translateY(-4px)}
+.stones .gem.on i img{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--gc) 55%,transparent)) drop-shadow(0 14px 18px rgba(0,0,0,.5));transform:scale(1.14)}
+.stones .gem.on{color:#fff}
+.stones .pin{height:84px}
+.stones .pin i{top:6px;bottom:6px}
+.stones .pin span{top:12px;font-size:12px;letter-spacing:.2em;padding-left:18px}
+.stones .panel{grid-template-columns:1fr 1.25fr;border:1px solid rgba(201,214,230,.28);border-radius:22px;background:linear-gradient(135deg,#22344f,#1a2a44 60%,#1b2b45);box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);position:relative}
+.stones .panel:before{content:"";position:absolute;left:0;top:0;width:44%;height:100%;background:radial-gradient(120% 90% at 100% 0%,transparent 40%,transparent 41%),repeating-radial-gradient(circle at 70% 10%,transparent 0 22px,rgba(255,255,255,.035) 22px 23px);-webkit-mask-image:linear-gradient(110deg,transparent 40%,#000 75%);mask-image:linear-gradient(110deg,transparent 40%,#000 75%);pointer-events:none}
+.stones .panel .txt{padding:70px 66px;position:relative}
+.stones .panel .txt .eyebrow{color:#a8b6c6;font-size:14px;letter-spacing:.24em}
+.stones .panel .txt .eyebrow em{font-style:normal;color:var(--coral);margin:0 6px}
+.stones .panel .txt h3{font-size:60px;margin:14px 0 26px;color:#f4f6f9}
+.stones .panel .txt p{font-size:19px;color:#d0d9e4;margin-bottom:40px}
+.stones .facts{gap:0;margin-bottom:44px;font-size:14px}
+.stones .facts div{padding:0 32px;border-left:1px solid rgba(233,238,245,.18)}.stones .facts div:first-child{padding-left:0;border-left:0}
+.stones .facts b{font-size:32px;margin-top:8px;white-space:nowrap}
+.stones .panel .btn.pri{height:62px;padding:0 34px;font-size:15px;font-weight:600;letter-spacing:.1em;border-radius:999px;background:linear-gradient(180deg,#ec6a52,#d9472f);box-shadow:0 0 0 2px rgba(255,255,255,.18),0 0 24px rgba(224,83,61,.45)}
+.stones .panel .btn.pri:after{content:"→";margin-left:6px}
+.stones .panel .img{min-height:540px;background-position:center 55%;border-left:1px solid rgba(201,214,230,.18)}
+.stones .panel .img:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(190,215,240,.14),transparent 70%),linear-gradient(90deg,rgba(12,20,34,.55),transparent 18%,transparent 82%,rgba(12,20,34,.55))}
+.stones .gl{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stones .gl path{fill:none;stroke:rgba(233,238,245,.7);stroke-width:1;vector-effect:non-scaling-stroke}.stones .gl circle{fill:#e9eef5}
+.stones .gcap{position:absolute;left:75%;top:13%;font-size:15px;line-height:1.55;color:#eef2f7;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* stones: fit one screen + background closer to her image */
+.stones{height:100vh;min-height:700px;max-height:1100px;padding:4.5vh 0 4vh;display:flex;align-items:center;background:radial-gradient(55% 65% at 50% 42%,#0b162a 0%,#0d1a30 45%,#132a42 78%,#1b3a52 100%)}
+.stones .wrap{width:min(1240px,88vw)}
+.stones .center .eyebrow{font-size:12px}
+.stones .center .h2{font-size:clamp(36px,5.6vh,64px);margin-top:1.2vh}
+.stones .row{margin-top:3.4vh;gap:28px}
+.stones .gem{width:130px;font-size:13px}
+.stones .gem i{width:min(120px,12vh);height:13vh;margin:0 auto 1.6vh}
+.stones .pin{height:6.5vh}
+.stones .pin span{top:.6vh}
+.stones .panel{height:47vh;min-height:380px;grid-template-columns:1.05fr 1fr}
+.stones .panel .txt{padding:4.6vh 56px;display:flex;flex-direction:column;justify-content:center}
+.stones .panel .txt .eyebrow{font-size:12px}
+.stones .panel .txt h3{font-size:clamp(34px,5.6vh,58px);margin:1.2vh 0 1.8vh}
+.stones .panel .txt p{font-size:16px;line-height:1.6;margin-bottom:2.8vh;max-width:460px}
+.stones .facts{margin-bottom:3.2vh;font-size:12px}.stones .facts b{font-size:clamp(22px,3.2vh,30px);margin-top:.6vh}
+.stones .panel .btn.pri{height:clamp(44px,5.6vh,58px);align-self:flex-start;font-size:14px}
+.stones .panel .img{min-height:0;height:100%}
+.stones .topo{stroke:rgba(160,200,225,.085);width:52%;height:85%}
+.stones .topo.t1{right:-10%;top:-12%}.stones .topo.t2{left:-12%;bottom:-14%}
+.stones .coral{width:170px;stroke:rgba(160,200,225,.16);stroke-width:2}
+.stones .coral.c1{right:9%;top:24%;transform:rotate(8deg) scale(1.15)}.stones .coral.c2{left:10%;top:60%;transform:rotate(-6deg) scale(1.05)}
+.stones .mote{width:var(--s,4px);height:var(--s,4px);background:rgba(120,200,225,.55);box-shadow:0 0 calc(var(--s,4px)*2) rgba(95,211,224,.45);filter:blur(calc((var(--s,4px) - 3px)/4))}
+.chap.c2{background:radial-gradient(70% 55% at 50% 38%,#16304f,#0a1528 75%)}
+.chap .certimg{position:absolute;left:50%;top:40%;width:82%;transform:translate(-50%,-50%);border-radius:4px;box-shadow:0 0 0 1px rgba(201,206,214,.35),0 30px 60px rgba(0,0,0,.6),0 0 40px rgba(95,211,224,.12)}
+#nav .wrap{width:min(1200px,92vw)}
+
+/* ===== TYPE SCALE (one system for every section) =====
+   H2 section title 56 · H3 panel title 40 · H4 card title 32 · lead 17 · body 15 · eyebrow 12 · caption ≥11 */
+:root{--t-h2:clamp(40px,3.9vw,56px);--t-h3:clamp(32px,2.8vw,40px);--t-h4:32px;--t-lead:17px;--t-body:15px;--t-eye:12px;--t-cap:11px}
+.h2,.yours2 h2{font-size:var(--t-h2);line-height:1.08;letter-spacing:0}
+.stones .center .h2{font-size:min(var(--t-h2),6.2vh)}
+.panel .txt h3,.stones .panel .txt h3{font-size:min(var(--t-h3),5vh)}
+.chap h4,.tile .lab b{font-size:var(--t-h4)}
+.lead,.yours2 .yp,.stones .panel .txt p{font-size:var(--t-lead);line-height:1.7}
+.chap p,.yours2 .info,.steps li,.yours2 .scr4 button,.yours2 .plc button,.specs div{font-size:var(--t-body)}
+.eyebrow,.yours2 .ey,.stones .center .eyebrow{font-size:var(--t-eye);letter-spacing:.3em;color:var(--aqua)}
+.stones .panel .txt .eyebrow{font-size:var(--t-eye);letter-spacing:.24em;color:#a8b6c6}
+.facts b,.stones .facts b{font-size:clamp(24px,3vh,28px)}
+.facts,.stones .facts,.yours2 .rl,.yours2 .field label,.stones .gem,.gem{font-size:12px}
+.minis span,.pin span,.stones .pin span,.ring .tag small,.strip span{font-size:var(--t-cap)}
+.film .lab{font-size:11px}.film .ch .n{font-size:11px}.film .read{font-size:10.5px}.film .gauge .tick{font-size:10px}.film .hint{font-size:11px}.film .vlink{font-size:11px}
+.film .ch p{font-size:15px}
+.chap .n{font-size:13px;letter-spacing:.2em}
+
+/* ===== SECTION 2: ivory sheet (NAIADE-style) ===== */
+.ivory{position:relative;z-index:5;margin-top:-12vh;border-radius:clamp(28px,4vw,64px) clamp(28px,4vw,64px) 0 0;background:#ece8e2;color:#0b1b33;padding:clamp(72px,12vh,140px) 0 clamp(64px,10vh,120px)}
+.iv-wrap{width:min(1240px,88vw);margin:0 auto}
+.iv-head{display:grid;grid-template-columns:2fr 1fr;align-items:end;gap:40px}
+.iv-lab{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#0a8fa0;margin:0}
+.iv-title{font-family:var(--serif);font-weight:400;font-size:clamp(64px,8.6vw,150px);line-height:.92;margin:18px 0 0;letter-spacing:-.01em}
+.iv-title span{text-transform:uppercase}.iv-title em{font-style:italic}
+.iv-body{max-width:40ch;justify-self:end;font-size:15px;line-height:1.7;color:rgba(11,27,51,.62);margin:0}
+.iv-grid{list-style:none;padding:0;margin:clamp(40px,8vh,96px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.iv-grid figure{margin:0;position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#cfcac5}
+.iv-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.1,1)}
+.iv-grid li:hover img{transform:scale(1.06)}
+.iv-grid figure span{position:absolute;top:16px;left:20px;font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.7)}
+.iv-cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
+.iv-cap p{font-family:var(--serif);font-size:clamp(28px,2.4vw,38px);margin:0}.iv-cap em{font-style:italic}
+.iv-cap small{font-size:14px;color:rgba(11,27,51,.7)}
+.iv-sub{margin:4px 0 0;font-size:13px;color:rgba(11,27,51,.66)}
+.iv-bar{margin-top:clamp(40px,7vh,80px);display:flex;align-items:center;justify-content:space-between;gap:24px;border-radius:28px;background:#0b1b33;color:#ece8e2;padding:26px 40px}
+.iv-who{display:flex;align-items:center;gap:20px}
+.iv-dots{display:flex}.iv-dots i{width:56px;height:56px;border-radius:50%;background-size:150%;background-position:center;box-shadow:0 0 0 2px #0b1b33;margin-left:-16px}.iv-dots i:first-child{margin-left:0}
+.iv-bar .iv-lab{color:rgba(236,232,226,.62)}
+.iv-name{font-family:var(--serif);font-size:28px;margin:4px 0 0}.iv-name em{font-style:italic}
+.iv-buy{display:flex;align-items:center;gap:22px}
+.iv-price{font-family:var(--serif);font-size:34px;margin:0;font-variant-numeric:tabular-nums}
+.iv-btn{display:inline-flex;align-items:center;height:52px;padding:0 32px;border-radius:999px;background:var(--aqua);color:#0b1b33;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;transition:transform .3s,box-shadow .3s}
+.iv-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(95,211,224,.35)}
+
+/* ===== GEM REEL (pinned, scroll through 7 stones) ===== */
+.reel{height:420vh;position:relative;background:#06101e}
+.rpin{position:sticky;top:0;height:100vh;overflow:hidden}
+.rbg{position:absolute;inset:0;background:radial-gradient(45% 55% at 50% 52%,color-mix(in srgb,var(--gc,#c2563a) 30%,transparent),transparent 70%),radial-gradient(120% 90% at 50% 50%,#0c1a2e,#050b16 80%);transition:background 1s}
+.rname{position:absolute;left:0;right:0;top:50%;height:20vw;transform:translateY(-50%);pointer-events:none}
+.rname span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:15vw;line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(233,238,245,.16);opacity:0;transform:translateY(40px);transition:opacity .8s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rname span.on{opacity:1;transform:none}
+.rhead{position:absolute;left:5.5vw;top:13vh}.rhead .h2{font-size:clamp(30px,2.6vw,40px);line-height:1.1;margin-top:12px}
+.rgem{position:absolute;left:50%;top:50%;width:34vh;height:40vh;transform:translate(-50%,-52%)}
+.rgem img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(.7) rotate(-14deg) translateY(30px);transition:opacity .7s,transform 1s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 40px color-mix(in srgb,var(--gc,#fff) 45%,transparent)) drop-shadow(0 30px 30px rgba(0,0,0,.55))}
+.rgem img.on{opacity:1;transform:none;animation:rbob 6s ease-in-out infinite}
+@keyframes rbob{50%{translate:0 -10px}}
+.rinfo{position:absolute;left:5.5vw;bottom:19vh;width:min(380px,28vw);transition:opacity .35s,transform .35s}
+.rinfo.out{opacity:0;transform:translateY(10px)}
+.ridx{font-family:var(--serif);font-size:15px;color:var(--mute)}.ridx b{font-weight:400;color:var(--aqua);font-size:22px}
+.rk{margin:14px 0 6px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#a8b6c6}
+.rinfo h3{font-family:var(--serif);font-weight:400;font-size:var(--t-h3);margin:0 0 12px}
+.rd{font-size:15px;line-height:1.7;color:#b8c4d3;margin:0 0 22px}
+.rfacts{display:flex;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.rfacts div{padding:0 22px;border-left:1px solid rgba(233,238,245,.16)}.rfacts div:first-child{padding-left:0;border:0}
+.rfacts b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;letter-spacing:0;text-transform:none;color:var(--ink);margin-top:4px}
+.rring{position:absolute;right:5.5vw;top:50%;transform:translateY(-50%);width:min(380px,26vw)}
+.rimgs{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(233,238,245,.14)}
+.rimgs i{position:absolute;inset:0;background-size:cover;background-position:45% 50%;opacity:0;transform:scale(1.08);transition:opacity .7s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.rimgs i.on{opacity:1;transform:none}
+.rcap{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+.rcap b{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:.02em;text-transform:none;color:var(--ink)}
+.rring .btn{width:100%;justify-content:center}
+.rrail{position:absolute;left:50%;bottom:4.5vh;transform:translateX(-50%);display:flex;gap:6px;padding:8px;border-radius:999px;background:rgba(10,20,36,.55);border:1px solid rgba(233,238,245,.12);backdrop-filter:blur(10px)}
+.rrail button{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;border:0;background:transparent;color:var(--mute);font:inherit;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.rrail button img{width:28px;height:28px;object-fit:contain}
+.rrail button span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .4s}
+.rrail button.on{background:rgba(233,238,245,.1);color:#fff}.rrail button.on span,.rrail button:hover span{max-width:140px}
+
+/* ===== COLLECTIONS: editorial hover list ===== */
+.coll2{position:relative;padding:150px 0 120px;background:var(--night)}
+.coll2 .head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px}
+.clist{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.clist li{display:grid;grid-template-columns:80px 1fr auto 60px;align-items:center;gap:20px;padding:26px 0;border-top:1px solid var(--line);cursor:pointer;transition:opacity .4s}
+.clist:hover li{opacity:.35}.clist li:hover{opacity:1}
+.clist .ci{font-family:var(--serif);font-size:15px;color:var(--aqua)}
+.clist b{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6vw,96px);line-height:1;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.clist b em{font-style:italic}
+.clist li:hover b{transform:translateX(28px)}
+.clist .cm{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.clist i{font-style:normal;font-size:26px;color:var(--mute);justify-self:end;transition:transform .5s,color .3s}
+.clist li:hover i{transform:translateX(6px) rotate(-45deg);color:var(--coral)}
+.coll2 .cats{margin-top:70px}
+.cfloat{position:fixed;left:0;top:0;width:300px;height:380px;pointer-events:none;z-index:40;opacity:0;transition:opacity .35s;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.cfloat.on{opacity:1}
+.cfloat i{position:absolute;inset:-6%;background-size:cover;background-position:center;transition:background-image .2s}
+/* ===== ENGRAVING · editorial restyle (matches reel / collections) ===== */
+.yours2{background:var(--night);border-top:1px solid var(--line)}
+.yours2 .yl{background:none;padding:130px 60px 130px 5.5vw}
+.yours2 .yr{background:radial-gradient(60% 55% at 52% 48%,rgba(16,40,74,.9),transparent 75%)}
+.yours2 .box img{-webkit-mask-image:radial-gradient(ellipse 58% 60% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 58% 60% at 50% 50%,#000 55%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}
+.yours2 .ey{color:var(--aqua)}.yours2 .ey svg{display:none}
+.yours2 h2{color:var(--ink);text-shadow:none;margin:22px 0 20px}
+.yours2 .yp{color:var(--mute);margin-bottom:44px}
+.yours2 .field{border:0;border-radius:0;padding:0;background:none;box-shadow:none}
+.yours2 .field label,.yours2 .rl{font-size:var(--t-eye);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.yours2 .fi{border:0;border-bottom:1px solid rgba(233,238,245,.5);border-radius:0;background:none;padding:0;height:60px;transition:border-color .3s}
+.yours2 .fi:focus-within{border-color:var(--coral)}
+.yours2 .fi input{font-family:var(--serif);font-size:28px;color:var(--ink)}
+.yours2 .fi input::placeholder{color:rgba(143,163,186,.55)}
+.yours2 .fi span{color:var(--silver);opacity:.7}
+.yours2 .row{margin-top:36px}
+.yours2 .scr4{display:flex;flex-wrap:wrap;gap:0 30px;grid-template-columns:none}
+.yours2 .scr4 button,.yours2 .plc button{height:auto;padding:8px 0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;box-shadow:none;color:var(--mute);font-family:var(--serif);font-size:20px;letter-spacing:0;text-transform:none}
+.yours2 .scr4 button:hover,.yours2 .plc button:hover{color:var(--ink);border-color:transparent}
+.yours2 .scr4 button.on,.yours2 .plc button.on{color:var(--ink);background:none;box-shadow:none;border-color:var(--coral)}
+.yours2 .row.inl{gap:28px;margin-top:28px}
+.yours2 .plc{gap:26px}
+.yours2 .plc button{font-family:var(--sans);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.yours2 .plc button i{display:none}
+.yours2 .info{border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0 0;margin-top:40px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);gap:14px}
+.yours2 .info svg{display:none}.yours2 .info b{color:var(--coral)}
+.yours2 .act{margin-top:38px;align-items:center}
+.yours2 .cta{height:50px;padding:0 30px;border-radius:999px;background:#c43f2b;color:#fff;font-size:13px;font-weight:500;letter-spacing:.18em;box-shadow:none}
+.yours2 .cta:hover{background:#ea6550;box-shadow:none}
+.yours2 .bes{text-align:left;padding-left:4px;color:var(--mute);font-size:11px;letter-spacing:.2em}
+.yours2 .ymini{border-left:1px solid var(--line)}
+.yours2 .ymini small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);text-align:left}
+.yours2 #minis button{border-radius:50%;width:58px;height:58px;background:none;border-color:var(--line);color:var(--silver)}
+.yours2 #minis button.on{border-color:var(--coral);box-shadow:none;color:var(--ink)}
+.yours2 .co{border:0;border-radius:0;background:none;backdrop-filter:none;padding:0 0 .4cqw;border-bottom:1px solid rgba(233,238,245,.5);font-size:max(11px,1.1cqw);letter-spacing:.18em;text-transform:uppercase;color:var(--silver)}
+.yours2.band .c2{border-color:var(--coral);box-shadow:none;color:var(--ink)}
+.yours2 .ytag i{background:var(--coral);box-shadow:0 0 0 .5cqw rgba(224,83,61,.18)}
+.yours2 .yr{background:none}
+.yours2 .box{width:min(100cqw,92cqh)}
+.yours2 .box img{-webkit-mask-image:radial-gradient(closest-side at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 50%,#000 62%,transparent 100%)}
+
+
+/* ===== MOBILE (≤760px) ===== */
+@media (hover:none){.cfloat{display:none!important}.clist:hover li{opacity:1}}
+@media (max-width:760px){
+.wrap,#nav .wrap{width:auto;margin:0 6vw}
+nav{height:64px}nav .wrap{flex:1}.menu{display:none}
+.film .ch .ctas{flex-wrap:wrap;gap:8px}.film .ch .ctas .btn{height:42px;padding:0 16px;font-size:10px;letter-spacing:.14em;white-space:nowrap}.logo{font-size:17px}.icons{gap:18px}
+/* ivory */
+.ivory{margin-top:-6vh;padding:64px 0 56px}
+.iv-head{grid-template-columns:1fr;gap:18px}.iv-body{justify-self:start}
+.iv-title{font-size:19vw}
+.iv-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-6vw;margin-right:-6vw;padding:0 6vw 6px;gap:14px;scrollbar-width:none}
+.iv-grid::-webkit-scrollbar{display:none}.iv-grid li{scroll-snap-align:start}
+.iv-grid figure{border-radius:18px}.iv-cap p{font-size:26px}
+.iv-bar{flex-direction:column;align-items:stretch;padding:22px;border-radius:22px;gap:18px}
+.iv-buy{justify-content:space-between}.iv-price{font-size:26px}.iv-btn{height:48px;padding:0 24px}
+.iv-dots i{width:44px;height:44px}.iv-name{font-size:22px}
+.values{height:auto}.values .wrap{margin:0;padding:18px 6vw;gap:26px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;font-size:10.5px}
+.values .wrap::-webkit-scrollbar{display:none}
+/* gem reel */
+.rhead{left:6vw;top:calc(64px + 3vh)}.rhead .h2{font-size:30px}
+.rname{height:30vw}.rname span{font-size:21vw}
+.rgem{top:35%;width:26vh;height:25vh}
+.rinfo{left:6vw;right:6vw;width:auto;bottom:calc(14vh + 56px)}
+.rk{margin:8px 0 4px}.rinfo h3{font-size:30px;margin-bottom:8px}
+.rd{font-size:14px;line-height:1.55;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rfacts b{font-size:20px}.rfacts div{padding:0 16px}
+.rring{left:6vw;right:6vw;top:auto;bottom:calc(3vh + 66px);width:auto;transform:none}
+.rimgs,.rcap{display:none}.rring .btn{height:46px}
+.rrail{bottom:3vh;max-width:92vw;overflow-x:auto;scrollbar-width:none}.rrail::-webkit-scrollbar{display:none}
+.rrail button{padding:0 6px;flex:none}.rrail button.on{padding-right:12px}
+/* collections */
+.coll2{padding:90px 0 70px}.coll2 .head{margin-bottom:26px;align-items:flex-end}
+.clist li{grid-template-columns:64px 1fr 22px;grid-template-rows:auto auto;column-gap:16px;row-gap:4px;padding:16px 0}
+.clist li:before{content:"";grid-row:1/3;grid-column:1;width:64px;height:80px;border-radius:12px;background:var(--img) center/cover #0b1b33}
+.clist .ci{display:none}.clist b{font-size:9vw;grid-column:2}.clist .cm{grid-column:2;font-size:10px}
+.clist i{grid-column:3;grid-row:1/3;font-size:20px}.clist li:hover b{transform:none}
+.coll2 .cats{margin-top:46px;gap:22px;flex-wrap:wrap}.cats svg{width:48px;height:48px}.cats a{font-size:10.5px}
+/* engraving */
+.yours2{grid-template-columns:1fr;min-height:0}
+.yours2 .yl{padding:80px 6vw 20px;justify-content:flex-start}
+.yours2 h2{font-size:38px}.yours2 .yp{font-size:15px;margin-bottom:30px}
+.yours2 .fi input{font-size:22px}.yours2 .scr4{gap:0 20px}.yours2 .scr4 button{font-size:17px}
+.yours2 .row.inl{flex-wrap:wrap;gap:10px 22px}.yours2 .plc{flex-wrap:wrap;gap:8px 22px}
+.yours2 .info{font-size:10.5px}
+.yours2 .act{flex-direction:column;align-items:flex-start;gap:26px}
+.yours2 .ymini{border-left:0;padding-left:0}.yours2 .ymini small{text-align:left}
+.yours2 .yr{min-height:0;height:96vw}
+.yours2 .co,.yours2 .lead2{display:none}
+.yours2 .ytag{left:54%;top:86%}
+/* gifting */
+.gift{height:190vh}
+.gift .stick{grid-template-columns:1fr;width:auto;margin:0;padding:calc(64px + 2vh) 6vw 3vh;gap:20px;align-content:center}
+.gstage{height:36vh;border-radius:18px}
+.gift .h2{font-size:32px}.steps{margin:14px 0 20px}.steps li{padding:10px 0;font-size:14px}
+/* journey */
+.journey{height:300vh}
+.journey .head{width:auto;margin:0 6vw 22px;flex-direction:column;align-items:flex-start;gap:8px}
+.journey .h2{font-size:32px}
+.track{padding-left:6vw;gap:14px}
+.chap{flex:0 0 80vw;height:56vh;border-radius:18px}
+.chap .lab{left:22px;right:22px;bottom:22px}.chap h4{font-size:26px}
+.progress{width:auto;margin:24px 6vw 0}
+/* wishing pool */
+.close{padding:90px 0 80px}.close .grid{grid-template-columns:1fr;gap:20px}
+.sheet{height:96vw}.sheet .img{inset:-20px -6vw}
+.sheet .tick{font-size:9.5px;gap:8px}.sheet .tick b{width:26px}.t2{right:0}
+.minis div{height:96px}
+/* worn */
+.worn{padding:90px 0 80px}
+.strip{overflow-x:auto;scroll-snap-type:x mandatory;margin:36px -6vw 0;padding:0 6vw;gap:12px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip div{flex:0 0 64vw;height:82vw;scroll-snap-align:start;border-radius:16px}.strip div:hover{flex:0 0 64vw}
+/* closing + footer */
+.closing{height:88svh;min-height:0}
+.word{font-size:15vw;letter-spacing:.3em;margin-right:-.3em}.ar{font-size:48px}.closing .tag{font-size:18px;margin:22px 0 32px}
+footer{padding:56px 0 34px}
+footer .cols{grid-template-columns:1fr 1fr;gap:30px 24px}
+footer .cols>div:first-child,footer .news{grid-column:1/-1}
+footer .bottom{flex-direction:column;gap:8px;margin-top:40px}
+}
+
+
+/* ===== MOBILE HERO: still image instead of the scroll film ===== */
+@media (max-width:760px){
+.film{height:100svh}
+.film .fpin{position:relative;height:100svh}
+.film .frame,.film .gauge,.film .read,.film .hint,.film .lab{display:none!important}
+.film .fpin:before{content:"";position:absolute;left:0;right:0;top:0;height:66%;background:url("assets/hero/F2.jpg") 40% 40%/cover no-repeat}
+.film .fpin:after{background:linear-gradient(180deg,rgba(3,7,15,.7) 0,rgba(3,7,15,0) 14%,rgba(3,7,15,0) 46%,rgba(3,7,15,.96) 64%,#03070f 100%)!important}
+.film .copy{left:6vw;right:6vw;bottom:5svh}
+.film .ch{display:none}
+.film .ch[data-c="5"]{display:block;opacity:1!important;position:relative}
+.film .ch[data-c="5"] h2{font-size:7.6vw!important}
+.film .ch[data-c="5"] .n{display:none}
+.film .copy{bottom:calc(5svh + 30px)}
+.ivory{margin-top:-28px}
+.film .ch[data-c="5"] p{display:block}
+}
+
+/* a11y: keyboard focus */
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">MARJAN</a>
+  <div class="menu"><a href="#">Her</a><a href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a><a href="#">Our Story</a></div>
+  <div class="icons">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>
+    <a href="checkout.html" aria-label="Bag" style="position:relative;display:flex"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><b data-bagn style="position:absolute;top:-6px;right:-9px;font-size:9px;font-weight:400"></b></a>
+  </div>
+</div></nav>
+
+<!-- 1 HERO: the science of depth (scroll film) -->
+<section class="film" id="film"><div class="fpin">
+  <div class="frame" id="frame">
+    <div class="shot" id="s1" style="background-image:url('assets/hero/F1.jpg')"></div>
+    <div id="stage"><canvas class="shot" id="cv"></canvas>
+    <svg class="hud" viewBox="0 0 1344 756" preserveAspectRatio="none">
+      <defs><linearGradient id="spec" x1="0" x2="1"><stop offset="0" stop-color="#1c4f8a"/><stop offset=".45" stop-color="#5FD3E0"/><stop offset=".7" stop-color="#bff6ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+      <!-- ch2: light beam into the drop + width bracket (F2) -->
+      <g id="h2" fill="none" stroke="#e8fbff" stroke-width="1">
+        <path class="dr" d="M432,152 L432,134 L926,134 L926,152" stroke-opacity=".7"/>
+        <circle class="dr" cx="710" cy="508" r="66"/><path class="dr rawl" d="M770,480 L830,470 L900,470"/>
+      </g>
+      <!-- ch3: stone pins (F3) -->
+      <g id="h3" fill="none" stroke="#e8fbff" stroke-width="1">
+        <circle class="dr" cx="716" cy="540" r="62"/><path class="dr" d="M672,584 L620,630 L500,630"/>
+        <circle class="dr" cx="898" cy="645" r="54"/><path class="dr" d="M846,652 L742,652"/>
+        <circle class="dr" cx="945" cy="452" r="42"/><path class="dr" d="M928,414 L900,360 L836,360"/>
+        <circle class="dr" cx="541" cy="426" r="50"/><path class="dr" d="M566,383 L610,312 L720,312"/>
+      </g>
+      <!-- ch4: drop outline + refracted light + spectrum (F4) -->
+      <g id="h4" fill="none" stroke="#e8fbff" stroke-width="1">
+        <circle class="dr" cx="748" cy="430" r="22" stroke="#bff6ff"/><path class="dr spl" d="M727,437 L560,486 L384,486" stroke="#5FD3E0"/>
+        <g class="fadein" stroke="none">
+          <rect x="260" y="600" width="8" height="40" fill="#1c4f8a"/><rect x="272" y="590" width="8" height="50" fill="#27689f"/><rect x="284" y="570" width="8" height="70" fill="#3a8fbf"/><rect x="296" y="548" width="8" height="92" fill="#4fb7d6"/><rect x="308" y="530" width="8" height="110" fill="#5FD3E0"/><rect x="320" y="540" width="8" height="100" fill="#7fe0ea"/><rect x="332" y="560" width="8" height="80" fill="#a6eef4"/><rect x="344" y="585" width="8" height="55" fill="#cdf7fb"/><rect x="356" y="605" width="8" height="35" fill="#e9fdff"/>
+          <rect x="260" y="641" width="104" height="1" fill="#8d9bb0"/>
+        </g>
+      </g>
+    </svg>
+    <!-- labels positioned in frame % (1344x756) -->
+    <div class="lab lcol" data-c="2" style="left:46%;top:9%">Collar width<b>42 cm</b></div>
+    <div class="lab lraw" data-c="2" style="left:67.4%;top:57%">Raw aquamarine<b>38 ct · uncut</b></div>
+    <div class="lab" data-c="3" style="left:37.4%;top:76%">Paraiba<b>Brazil · neon</b></div>
+    <div class="lab" data-c="3" style="left:55.3%;top:81.5%">Turquoise<b>Iran · natural</b></div>
+    <div class="lab" data-c="3" style="left:62.2%;top:42%">Baroque pearl<b>Arabian Gulf</b></div>
+    <div class="lab" data-c="3" style="left:46%;top:33%">Aquamarine<b>Santa Maria</b></div>
+    <div class="lab" data-c="4" style="left:30%;top:24%">Refraction<b>1.577</b></div>
+    <div class="lab lspec" data-c="4" style="left:19%;top:62%">Blue spectrum<b>Aquamarine · 92%</b></div>
+    <div class="lab" data-c="4" style="left:30%;top:33%">Hardness<b>7.5 – 8</b></div>
+    </div>
+    <div class="shot" id="s5" style="background-image:url('assets/hero/F2.jpg')"></div>
+  </div>
+
+  <div class="copy">
+    <div class="ch" data-c="1"><div class="n">01 / 06 &nbsp;·&nbsp; THE DEEP</div><h2>Born in<br>the dark.</h2><p>Forty metres down, where the light barely reaches, the stone waited.</p></div>
+    <div class="ch" data-c="2"><div class="n">02 / 06 &nbsp;·&nbsp; LIGHT</div><h2>Light finds<br>its way down.</h2><p>One ray enters the aquamarine, and the whole piece wakes up.</p></div>
+    <div class="ch" data-c="3"><div class="n">03 / 06 &nbsp;·&nbsp; THE REEF</div><h2>Every stone,<br>placed by hand.</h2><p>Silver sculpted like coral. Each stone set where the reef would hold it.</p></div>
+    <div class="ch" data-c="4"><div class="n">04 / 06 &nbsp;·&nbsp; THE STONE</div><h2>What the<br>deep kept.</h2><p>Raw aquamarine, uncut and untreated. The blue is the sea it grew in.</p></div>
+    <div class="ch" data-c="6"><div class="n">05 / 06 &nbsp;·&nbsp; PROOF</div><h2>Natural.<br>Verified.</h2><p>Every stone is tested by an independent gem lab. Its certificate travels with the piece.</p>
+      <div class="cert"><img src="assets/certificate.jpg" alt="Marjan certificate of authenticity No. 48231"></div>
+      <a class="vlink" href="verify.html#48231">◇ Verify this certificate →</a></div>
+    <div class="ch" data-c="5"><div class="n">06 / 06 &nbsp;·&nbsp; CORAL TIDE</div><h2 class="h1x">Some things need<br>the dark to become<br><i>beautiful.</i></h2><p>Natural stones, set in silver by hand.</p><div class="ctas"><a class="btn pri" href="shop.html">Explore the collection</a><a class="btn ghost" href="#">Shop her</a><a class="btn ghost" href="#">Shop him</a></div></div>
+  </div>
+
+  <div class="gauge"><div class="rail"></div>
+    <div class="tick" style="top:0%">Surface</div><div class="tick" style="top:33%">10 m</div><div class="tick" style="top:66%">40 m</div><div class="tick" style="top:100%">The deep</div>
+    <div class="mk" id="mk"></div></div>
+
+  <div class="read">
+    <div>Depth<b id="dep">−40.0 m</b></div>
+    <div>Light returned<b id="lgt">3%</b><div class="bar"><i id="bar"></i></div></div>
+    <div style="text-align:right">Coral Tide<b>925 · Aquamarine</b></div>
+  </div>
+  <div class="hint" id="hint">SCROLL TO DIVE</div>
+</div></section>
+
+
+<!-- 2 UP CLOSE -->
+<section class="ivory" id="piece">
+  <div class="iv-wrap">
+    <div class="iv-head">
+      <div>
+        <p class="iv-lab reveal">N°01 &nbsp;·&nbsp; The piece from the film</p>
+        <h2 class="iv-title reveal"><span>Coral</span><br><em>Tide</em></h2>
+      </div>
+      <p class="iv-body reveal">Silver sculpted like a reef, set with the stones the sea would keep: aquamarine, turquoise, Paraíba and pearl. At its heart, a raw aquamarine left exactly as the earth made it.</p>
+    </div>
+    <ul class="iv-grid">
+      <li class="reveal"><figure><img src="assets/ct-collar.jpg" alt="Coral Tide collar on a velvet bust" loading="lazy"><span>N°01</span></figure><div class="iv-cap"><p>The <em>collar</em></p><small>42 cm</small></div><p class="iv-sub">Hand-sculpted 925 sterling silver</p></li>
+      <li class="reveal"><figure><img src="assets/ct-reef.jpg" alt="Coral Tide reef detail with set stones" loading="lazy"><span>N°02</span></figure><div class="iv-cap"><p>The <em>reef</em></p><small>31 stones</small></div><p class="iv-sub">Aquamarine, turquoise, Paraíba, pearl</p></li>
+      <li class="reveal"><figure><img src="assets/ct-drop.jpg" alt="Raw aquamarine drop" loading="lazy"><span>N°03</span></figure><div class="iv-cap"><p>The <em>drop</em></p><small>38 ct</small></div><p class="iv-sub">Raw aquamarine, uncut and untreated</p></li>
+    </ul>
+    <div class="iv-bar reveal">
+      <div class="iv-who"><div class="iv-dots"><i style="background-image:url('assets/ct-collar.jpg')"></i><i style="background-image:url('assets/ct-reef.jpg')"></i><i style="background-image:url('assets/ct-drop.jpg')"></i></div>
+        <div><p class="iv-lab">Certificate N° 48231 included</p><p class="iv-name">Coral Tide <em>collar</em></p></div></div>
+      <div class="iv-buy"><p class="iv-price">SAR 4,850</p><a class="iv-btn" href="#">Add to bag</a></div>
+    </div>
+  </div>
+</section>
+<div class="values"><div class="wrap"><span>Natural gemstones</span><span>Handcrafted silver</span><span>Your name on it</span><span>Gift-wrapped</span><a href="verify.html">Verify a certificate →</a></div></div>
+
+<!-- 3 STONES -->
+<section class="reel" id="reel"><div class="rpin">
+  <div class="rbg" id="rbg"></div>
+  <div class="rname" id="rname"><span>Yemeni Agate</span><span>Turquoise</span><span>Black Agate</span><span>Red Agate</span><span>Pearl</span><span>Amber</span><span>Paraiba</span></div>
+  <div class="rhead"><div class="eyebrow">Explore</div><h2 class="h2">The World<br>of Gemstones</h2></div>
+  <div class="rgem" id="rgem"><img src="assets/gems/yemeni-agate.png" alt="Yemeni Agate"><img src="assets/gems/turquoise.png" alt="Turquoise"><img src="assets/gems/black-agate.png" alt="Black Agate"><img src="assets/gems/red-agate.png" alt="Red Agate"><img src="assets/gems/pearl.png" alt="Pearl"><img src="assets/gems/amber.png" alt="Amber"><img src="assets/gems/paraiba.png" alt="Paraiba"></div>
+  <div class="rinfo" id="rinfo"><div class="ridx"><b id="ri">01</b> / 07</div><p class="rk" id="rk">Yemen · Agate</p><h3 id="rn">Yemeni Agate</h3><p class="rd" id="rd"></p>
+    <div class="rfacts"><div>Hardness<b id="rh">7</b></div><div>Origin<b id="ro">Yemen</b></div><div>Pieces<b id="rp">18</b></div></div></div>
+  <div class="rring"><div class="rimgs" id="rimgs"><i style="background-image:url('assets/rings/old/yemeni-agate.jpg')"></i><i style="background-image:url('assets/rings/old/turquoise.jpg')"></i><i style="background-image:url('assets/rings/old/black-agate.jpg')"></i><i style="background-image:url('assets/rings/old/red-agate.jpg')"></i><i style="background-image:url('assets/rings/old/pearl.jpg')"></i><i style="background-image:url('assets/rings/old/amber.jpg')"></i><i style="background-image:url('assets/rings/old/paraiba.jpg')"></i></div><div class="rcap"><span>See its ring</span><b id="rrn">Yemeni Agate · 925 silver</b></div><a class="btn pri" href="shop.html">Shop this stone</a></div>
+  <div class="rrail" id="rrail"><button data-i="0"><img src="assets/gems/yemeni-agate.png" alt=""><span>Yemeni Agate</span></button><button data-i="1"><img src="assets/gems/turquoise.png" alt=""><span>Turquoise</span></button><button data-i="2"><img src="assets/gems/black-agate.png" alt=""><span>Black Agate</span></button><button data-i="3"><img src="assets/gems/red-agate.png" alt=""><span>Red Agate</span></button><button data-i="4"><img src="assets/gems/pearl.png" alt=""><span>Pearl</span></button><button data-i="5"><img src="assets/gems/amber.png" alt=""><span>Amber</span></button><button data-i="6"><img src="assets/gems/paraiba.png" alt=""><span>Paraiba</span></button></div>
+</div></section>
+
+<!-- 4 COLLECTIONS -->
+<section class="coll2"><div class="wrap">
+  <div class="head reveal"><div><div class="eyebrow">Collections</div><h2 class="h2">New Collection</h2></div><a class="link" href="shop.html">View all</a></div>
+  <ul class="clist reveal" id="clist">
+    <li data-img="assets/water-gems.jpg"><span class="ci">01</span><b>Into the <em>Blue</em></b><span class="cm">The edit · 24 pieces</span><i>→</i></li>
+    <li data-img="assets/coll-her.jpg"><span class="ci">02</span><b>For <em>Her</em></b><span class="cm">Necklaces · rings · earrings</span><i>→</i></li>
+    <li data-img="assets/coll-him.jpg"><span class="ci">03</span><b>For <em>Him</em></b><span class="cm">Signet rings · cufflinks</span><i>→</i></li>
+    <li data-img="assets/rough-aqua.jpg"><span class="ci">04</span><b>Raw &amp; <em>Rare</em></b><span class="cm">Curated · one of a kind</span><i>→</i></li>
+  </ul>
+  <div class="cats reveal">
+    <a href="shop.html"><svg viewBox="0 0 64 64"><circle cx="32" cy="38" r="16"/><path d="M24 22l8-8 8 8-8 6z"/></svg>Rings</a>
+    <a href="#"><svg viewBox="0 0 64 64"><path d="M12 10c4 22 36 22 40 0"/><path d="M32 30v8"/><path d="M26 44l6-6 6 6-6 8z"/></svg>Necklaces</a>
+    <a href="#"><svg viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="22" ry="12"/><ellipse cx="32" cy="32" rx="16" ry="7"/></svg>Bracelets</a>
+    <a href="#"><svg viewBox="0 0 64 64"><circle cx="22" cy="18" r="3"/><path d="M22 21v8"/><path d="M17 34l5-5 5 5-5 10z"/><circle cx="42" cy="18" r="3"/><path d="M42 21v8"/><path d="M37 34l5-5 5 5-5 10z"/></svg>Earrings</a>
+  </div>
+</div>
+  <div class="cfloat" id="cfloat"><i></i></div>
+</section>
+
+
+<!-- 5 MADE YOURS -->
+<section class="yours2">
+  <div class="yl"><div class="yin reveal">
+    <div class="ey"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/><path d="M3 22h8"/></svg>Engraving &amp; craftsmanship</div>
+    <h2>A piece that<br>carries your name</h2>
+    <p class="yp">Hand-carved directly onto the stone itself, or inside the band. See a live preview of your engraving before you order.</p>
+    <div class="field"><label for="nm">Engraving text</label><div class="fi"><input id="nm" maxlength="12" placeholder="Type a name (e.g. فهد / Fahad)" autocomplete="off"><span id="nmhint">فهد</span></div></div>
+    <div class="row"><div class="rl">Script style</div>
+      <div class="scr4" id="scr"><button class="on" data-k="thu">Thuluth</button><button data-k="mod">Arabic Modern</button><button data-k="eng">English Script</button><button data-k="diw">Diwani</button></div></div>
+    <div class="row inl"><div class="rl">Placement:</div>
+      <div class="plc" id="plc"><button class="on" data-p="stone"><i></i>On stone (top)</button><button data-p="band"><i></i>Inside ring band</button></div></div>
+    <div class="info"><span><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>Hand-carved by master artisans</span><b>·</b><span><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="7.5" r="1.3"/></svg>+ SAR 45</span><b>·</b><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ready in 7 days</span></div>
+    <div class="act">
+      <div><a class="cta" href="product.html#studio">Preview &amp; add to cart <span>→</span></a><a class="bes" href="#">or request bespoke calligraphy</a></div>
+      <div class="ymini"><small>Quick preview</small><div id="minis"><button data-k="thu"></button><button data-k="mod"></button><button data-k="diw"></button></div></div>
+    </div>
+  </div></div>
+  <div class="yr"><div class="box" id="ybox">
+    <img src="assets/rings/engrave-ring.jpg" alt="Yemeni agate ring in 925 silver">
+    <div class="eng2" id="eng2"><span id="nmv">فهد</span></div>
+    <div class="band2" id="band2"><span id="nmb">فهد</span></div>
+    <svg class="lead2" viewBox="0 0 1468 1404" preserveAspectRatio="none">
+      <path id="ln1" d="M855,318 L825,318 L700,470"/><circle id="dt1" cx="700" cy="470" r="6"/>
+      <path id="ln2" d="M925,508 L880,508 L700,900"/><circle id="dt2" cx="700" cy="900" r="6"/>
+    </svg>
+    <div class="co c1" id="co1">Hand-engraved calligraphy</div>
+    <div class="co c2" id="co2">Inside band option available</div>
+    <div class="ytag"><i></i><div>Hand-carved<small>Yemeni agate · 925 silver</small></div></div>
+  </div></div>
+</section>
+
+<!-- 6 GIFTING (sticky unboxing) -->
+<section class="gift" id="gift"><div class="stick">
+  <div class="gstage"><div class="gimg closed" id="gc"></div><div class="gimg open" id="go2"></div></div>
+  <div>
+    <div class="eyebrow">The art of gifting</div>
+    <h2 class="h2">Unwrapped the way<br>it deserves</h2>
+    <ul class="steps" id="gsteps"><li><b>01</b>Wrapped in deep navy, tied in coral</li><li><b>02</b>A card in your own words</li><li><b>03</b>Sent straight to them, with its certificate</li></ul>
+    <a class="btn pri" href="shop.html">Shop gifts</a>
+  </div>
+</div></section>
+
+<!-- 7 JOURNEY (horizontal) -->
+<section class="journey" id="journey"><div class="stick">
+  <div class="head"><div><div class="eyebrow">Our story</div><h2 class="h2">From the earth to your hand</h2></div><div class="note">Scroll to follow the stone</div></div>
+  <div class="track" id="track">
+    <div class="chap" style="background-image:url('assets/journey-01-source.jpg');background-position:center 15%"><div class="lab"><div class="n">01</div><h4>At its source</h4><p>Every stone starts rough, chosen by eye in the place it was found.</p></div></div>
+    <div class="chap c2"><img class="certimg" src="assets/certificate.jpg" alt="Marjan certificate of authenticity"><div class="lab"><div class="n">02</div><h4>Tested &amp; certified</h4><p>An independent lab confirms it is natural. The certificate travels with your piece.</p></div></div>
+    <div class="chap" style="background-image:url('assets/journey-03-silversmith.jpg');background-position:center 30%"><div class="lab"><div class="n">03</div><h4>With the silversmith</h4><p>Set by hand in 925 silver. Days of work for a single piece.</p></div></div>
+    <div class="chap" style="background-image:url('assets/journey-04-hand.jpg');background-position:center 25%"><div class="lab"><div class="n">04</div><h4>In your hand</h4><p>From the dark of the earth to the light of the day you wear it.</p></div></div>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+</div></section>
+
+<!-- UP CLOSE: Wishing Pool (moved) -->
+<section class="close"><div class="sea"><div class="caustics"></div></div><div class="wrap grid">
+  <div class="sheet reveal"><div class="img"></div><div class="glow"></div><div class="tick t1"><i></i><b></b><div><span>Rococo frame</span><small>Cherubs · 925 silver</small></div></div><div class="tick t2"><i></i><b></b><div><span>Baroque pearl</span><small>Natural · 12–14 mm</small></div></div></div>
+  <div class="reveal">
+    <div class="eyebrow">Up close · The piece</div>
+    <h2 class="h2">Wishing Pool</h2>
+    <p class="lead" style="margin-top:18px">A pool of wishes, held in silver. Where light gathers on the water, and a single pearl falls like a drop. Drawn on paper before it was ever cast.</p>
+    <div class="specs"><div><span>Material</span><b>925 silver · enamel · baroque pearl</b></div><div><span>Technique</span><b>Hand-cast, enamel inlay</b></div><div><span>Pendant</span><b>55 × 42 mm · chain 45 + 5 cm</b></div></div>
+    <div class="minis"><div style="background-image:url('assets/wp-sketch.jpg')"><span>Sketch</span></div><div style="background-image:url('assets/wp-detail.jpg')"><span>Enamel detail</span></div><div style="background-image:url('assets/wp-worn.jpg');background-position:center 62%"><span>Worn</span></div></div>
+    <a class="link" href="#">Discover the piece</a>
+  </div>
+</div></section>
+
+
+<!-- 8 WORN -->
+<section class="worn"><div class="wrap">
+  <div class="center reveal"><div class="eyebrow">#WornByYou</div><h2 class="h2">On their hands</h2></div>
+  <div class="strip reveal">
+    <div style="background-image:url('assets/worn-04.jpg');background-position:58% center"><span>@reem · Riyadh</span></div>
+    <div style="background-image:url('assets/worn-01.jpg');background-position:52% center"><span>@lina.k</span></div>
+    <div style="background-image:url('assets/worn-03.jpg');background-position:55% 60%"><span>@abufahad</span></div>
+    <div style="background-image:url('assets/worn-02.jpg');background-position:54% center"><span>@sara.m · Jeddah</span></div>
+    <div style="background-image:url('assets/worn-05.jpg');background-position:56% center"><span>@noura</span></div>
+  </div>
+</div></section>
+
+<!-- 9 CLOSING -->
+<section class="closing"><div class="in reveal">
+  <div class="word">MARJAN</div><div class="lightline"></div><div class="ar">مرجان</div>
+  <div class="tag">Brought to light.</div>
+  <a class="btn pri" href="shop.html">Explore the collection</a>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><div class="logo" style="font-size:18px">MARJAN</div><p style="line-height:1.8;margin-top:18px">Natural gemstones in hand-made silver.<br>Riyadh, Saudi Arabia.</p></div>
+    <div><h5>Shop</h5><a href="#">Her</a><a href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a></div>
+    <div><h5>Help</h5><a href="#">Size guide</a><a href="#">Shipping</a><a href="#">Returns</a><a class="verify" href="verify.html">Verify a certificate</a></div>
+    <div><h5>About</h5><a href="#">Our story</a><a href="#">Craft</a><a href="#">Contact</a></div>
+    <div class="news"><h5>Stay close</h5><input placeholder="Your email"><p style="font-size:12px;margin-top:12px">New stones, before anyone else.</p></div>
+  </div>
+  <div class="bottom"><span>© 2026 Marjan · concept project by Najla</span><span>Mada · Apple Pay · Tabby · Tamara</span></div>
+</div></footer>
+
+<script>
+try{
+  if(location.hash==='#qa')document.documentElement.classList.add('qa');
+  var nav=document.getElementById('nav');
+
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  var G=[
+    ['Yemeni Agate','Yemen · Agate','Worn for centuries across Arabia, often carved with a name or a verse. Warm, earthy, and never two alike.','7','Yemen','18','radial-gradient(circle at 35% 30%,#b8735c,#6e2c1c 55%,#2a0f08)','assets/rings/yemeni-agate.jpg',['#3a0f08','#8e3a22','#e8a088','#c2563a'],'agate'],
+    ['Turquoise','Iran · Turquoise','The colour of shallow water. Soft, matte and calm, set close to the skin.','6','Iran','12','radial-gradient(circle at 35% 30%,#9ee6e0,#2fa3a3 55%,#0e4e55)','assets/rings/turquoise.jpg',['#155e60','#45b8b2','#c4f3ec','#5fd3e0'],'turq'],
+    ['Black Agate','Brazil · Agate','Deep and quiet. A classic for him, always polished to a mirror.','7','Brazil','9','radial-gradient(circle at 35% 30%,#5a6270,#16191f 55%,#050608)','assets/rings/black-agate.jpg',['#020305','#20252e','#aab4c4','#8fa0b8'],'emerald'],
+    ['Red Agate','India · Agate','A brighter red with soft bands of light running through it.','7','India','11','radial-gradient(circle at 35% 30%,#f08a6a,#c23b22 55%,#5a130a)','assets/rings/red-agate.jpg',['#5a1208','#d6482a','#ffbe98','#ff6a3d'],'pear'],
+    ['Pearl','Gulf · Pearl','From the waters of the Gulf. Each one grown slowly, layer over layer.','3','Arabian Gulf','7','radial-gradient(circle at 35% 30%,#ffffff,#e7dfd6 50%,#a99f96)','assets/rings/pearl.jpg',['#9c928a','#e9e2da','#ffffff','#f3e9ff'],'pearl'],
+    ['Amber','Baltic · Amber','Light held still for millions of years.','2.5','Baltic','6','radial-gradient(circle at 35% 30%,#ffd27a,#d98a1c 55%,#6b3a06)','assets/rings/amber.jpg',['#5a2c04','#e39a24','#ffe6a6','#ffb53d'],'round'],
+    ['Paraiba','Brazil · Tourmaline','A neon blue that glows even in low light. Rare, and our most electric stone.','7','Brazil','4','radial-gradient(circle at 35% 30%,#b9fbff,#2fd0e0 50%,#0a5f78)','assets/rings/paraiba.jpg',['#063a52','#25c9df','#dcffff','#3fe6f5'],'crystal']];
+
+  var GF=['yemeni-agate','turquoise','black-agate','red-agate','pearl','amber','paraiba'];
+  var reel=document.getElementById('reel'),rinfo=document.getElementById('rinfo'),rbg=document.getElementById('rbg'),ridx=-1;
+  var RN=reel.querySelectorAll('.rname span'),RG=reel.querySelectorAll('.rgem img'),RI=reel.querySelectorAll('.rimgs i'),RB=reel.querySelectorAll('.rrail button');
+  function setGem(i){if(i===ridx)return;ridx=i;var g=G[i],c=g[8][3];reel.style.setProperty('--gc',c);
+    [RN,RG,RI,RB].forEach(function(L){L.forEach(function(e,k){e.classList.toggle('on',k===i)})});
+    rinfo.classList.add('out');clearTimeout(rinfo._t);rinfo._t=setTimeout(function(){
+      document.getElementById('ri').textContent='0'+(i+1);document.getElementById('rk').textContent=g[1];document.getElementById('rn').textContent=g[0];
+      document.getElementById('rd').textContent=g[2];document.getElementById('rh').textContent=g[3];document.getElementById('ro').textContent=g[4];document.getElementById('rp').textContent=g[5];
+      document.getElementById('rrn').textContent=g[0]+' · 925 silver';rinfo.classList.remove('out')},300)}
+  function reelScroll(){var r=reel.getBoundingClientRect(),p=Math.min(.9999,Math.max(0,-r.top/(r.height-innerHeight)));var m=location.hash.match(/gem=(\d)/);setGem(m?+m[1]:Math.floor(p*7))}
+  RB.forEach(function(b){b.onclick=function(){var i=+b.dataset.i,top=reel.offsetTop+(reel.offsetHeight-innerHeight)*((i+.5)/7);scrollTo({top:top,behavior:'smooth'})}});
+  addEventListener('scroll',reelScroll,{passive:true});reelScroll();
+  G.forEach(function(g){new Image().src=g[7]});
+  // collections: floating preview follows the cursor
+  var cl=document.getElementById('clist'),cf=document.getElementById('cfloat'),cfi=cf.querySelector('i'),mx=0,my=0,fx=0,fy=0,vx=0;
+  cl.querySelectorAll('li').forEach(function(li){new Image().src=li.dataset.img;li.style.setProperty('--img','url("'+li.dataset.img+'")');li.onmouseenter=function(){cfi.style.backgroundImage='url('+li.dataset.img+')';cf.classList.add('on')}});
+  cl.onmouseleave=function(){cf.classList.remove('on')};
+  addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY});
+  (function loop(){var nx=fx+(mx-fx)*.14;vx=nx-fx;fx=nx;fy+=(my-fy)*.14;cf.style.transform='translate('+(fx+40)+'px,'+(fy-190)+'px) rotate('+Math.max(-8,Math.min(8,vx*.4))+'deg)';requestAnimationFrame(loop)})();
+
+  var FONTS={thu:["'Diwan Thuluth'",2.1,0],mod:["'SF Arabic','Geeza Pro'",1,0],eng:["'Snell Roundhand'",1.1,1],diw:["Farisi",1.7,0]};
+  var nm=document.getElementById('nm'),nv=document.getElementById('nmv'),nb=document.getElementById('nmb'),scr=document.getElementById('scr'),plc=document.getElementById('plc'),y2=document.querySelector('.yours2'),mins=document.querySelectorAll('#minis button'),fk='thu';
+  function isAr(t){return /[\u0600-\u06FF]/.test(t)}
+  function eng(re){var raw=nm.value.trim(),F=FONTS[fk],v=raw||(F[2]?'Fahad':'فهد');
+    if(F[2]&&!raw)v='Fahad';if(!F[2]&&!raw)v='فهد';
+    var len=Math.max(2,v.length),fs=Math.min(5.2*F[1],(F[2]?26:19)/len*F[1]);
+    nv.textContent=v;nv.style.fontFamily=F[0]+',serif';nv.style.fontSize=fs.toFixed(2)+'cqw';
+    nb.textContent=v;nb.style.fontFamily=F[0]+',serif';nb.style.fontSize=Math.min(3.6*F[1],20/len*F[1]).toFixed(2)+'cqw';
+    var mv=raw||'فهد';mins.forEach(function(m){var f=FONTS[m.dataset.k];m.textContent=mv;m.style.fontFamily=f[0]+',serif';m.style.fontSize=Math.min(24*f[1]/1.4,120/Math.max(2,mv.length)*f[1]/1.4)+'px';m.classList.toggle('on',m.dataset.k===fk)});
+    if(re){[nv,nb].forEach(function(e){e.classList.remove('cut2');void e.offsetWidth;e.classList.add('cut2')})}}
+  function pick(k){fk=k;scr.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.k===k)});eng(1)}
+  var et;nm.addEventListener('input',function(){clearTimeout(et);et=setTimeout(function(){eng(1)},250)});
+  scr.querySelectorAll('button').forEach(function(b){b.onclick=function(){pick(b.dataset.k)}});
+  mins.forEach(function(b){b.onclick=function(){pick(b.dataset.k)}});
+  plc.querySelectorAll('button').forEach(function(b){b.onclick=function(){plc.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});y2.classList.toggle('band',b.dataset.p==='band');eng(1)}});
+  eng(0);
+
+  var gc=document.getElementById('gc'),go2=document.getElementById('go2'),gift=document.getElementById('gift'),gl=document.querySelectorAll('#gsteps li');
+  var journey=document.getElementById('journey'),track=document.getElementById('track'),prog=document.getElementById('prog');
+  function onScroll(){
+    nav.classList.toggle('solid',window.scrollY>40);
+    var r=gift.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));var m=location.hash.match(/^#p=([\d.]+)/);if(m)p=+m[1];
+    var k=Math.min(1,Math.max(0,(p-.3)/.3));k=k*k*(3-2*k);
+    gc.style.transform='scale('+(1+p*.06)+')';go2.style.opacity=k;go2.style.transform='scale('+(1.06-.06*k)+')';
+    gl.forEach(function(li,i){li.classList.toggle('on',p>[.15,.45,.7][i])});
+    var j=journey.getBoundingClientRect(),q=Math.min(1,Math.max(0,-j.top/(j.height-innerHeight)));
+    var max=track.scrollWidth-innerWidth+(parseFloat(getComputedStyle(track).paddingLeft)||0);
+    track.style.transform='translateX('+(-q*max)+'px)';prog.style.width=(q*100)+'%';
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+}catch(e){console.error(e)}
+</script>
+<script>
+
+(function(){try{
+  var CFG={h:60,s:100,d:5};(location.hash.match(/(h|s|d)=(\d+)/g)||[]).forEach(function(kv){var a=kv.split('=');CFG[a[0]]=+a[1]});
+  var stage=document.getElementById('stage');
+  var film=document.getElementById('film'),S=[document.getElementById('s1'),document.getElementById('cv'),document.getElementById('s5')];
+  var cv=S[1],cx=cv.getContext('2d'),N=259,IM=[],last=-1;
+  for(var i=0;i<N;i++){(function(i){var im=new Image();im.onload=function(){if(i===0||Math.abs(i-want)<3){last=-1;f()}};im.src='assets/film/f'+('00'+(i+1)).slice(-3)+'.jpg';IM[i]=im})(i)}
+  var want=0;
+  function size(){var d=Math.min(2,devicePixelRatio||1),b=cv.getBoundingClientRect();cv.width=Math.round(b.width*d);cv.height=Math.round(b.height*d);last=-1}
+  function draw(n){var j=n;while(j>0&&!(IM[j].complete&&IM[j].naturalWidth))j--;if(j===last)return;var im=IM[j];if(!(im.complete&&im.naturalWidth))return;last=j;cx.drawImage(im,0,0,cv.width,cv.height)}
+  // scroll -> frame: hold on F2, glide to the reef, hold, dive into the drop, hold
+  var B=[[0,0],[.30,0],[.44,127],[.56,127],[.66,258],[1,258]];
+  function fr(p){for(var k=1;k<B.length;k++){if(p<=B[k][0]){var a=B[k-1],b=B[k],t=(p-a[0])/(b[0]-a[0]);t=t*t*(3-2*t);return Math.round(a[1]+(b[1]-a[1])*t)}}return N-1}
+  var chs=film.querySelectorAll('.ch'),labs=film.querySelectorAll('.lab');
+  var G={2:document.getElementById('h2'),3:document.getElementById('h3'),4:document.getElementById('h4')};
+  // prep stroke drawing
+  film.querySelectorAll('.dr').forEach(function(p){var L=p.getTotalLength?p.getTotalLength():400;p.style.strokeDasharray=p.getAttribute('stroke-dasharray')||L;p.dataset.L=L;if(!p.getAttribute('stroke-dasharray')){p.style.strokeDasharray=L;p.style.strokeDashoffset=L}});
+  function ss(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
+  // chapter windows [start,end] in progress
+  var W={1:[0,.16],2:[.16,.38],3:[.38,.6],4:[.6,.82],6:[.82,.92],5:[.92,1]};
+  var H={2:[.18,.31],3:[.43,.57],4:[.65,.82]};
+  function f(){
+    var r=film.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+    var m=location.hash.match(/p=([\d.]+)/);if(m)p=+m[1];
+    // shots: crossfade + slow push
+    var o=[1-ss(.14,.22,p), ss(.14,.22,p)*(1-ss(.8,.88,p)), ss(.8,.88,p)];
+    var z=[1.08-.06*ss(0,.2,p), 1, 1.04-.04*ss(.82,1,p)];
+    want=fr(p);draw(want);
+    S.forEach(function(s,i){s.style.opacity=o[i];s.style.transform='scale('+z[i]+')'});
+    // slow push while the film holds, so a pause never looks frozen
+    var DR=CFG.d/100,HW=[[.18,.31,'53% 67%'],[.43,.57,'53% 71%'],[.65,.81,'56% 57%']],sc=1,org='50% 50%';
+    HW.forEach(function(h){var a=ss(h[0],h[1],p)*(1-ss(h[1],h[1]+.05,p));if(p>h[0]-.02&&p<h[1]+.06){sc=1+DR*a;org=h[2]}});
+    stage.style.transformOrigin=org;stage.style.transform='scale('+sc.toFixed(4)+')';
+    var cur=1;for(var k in W){if(p>=W[k][0]&&p<=W[k][1])cur=+k}
+    chs.forEach(function(c){var on=+c.dataset.c===cur;c.classList.toggle('on',on);c.style.transform='translateY(calc(-50% + '+(on?0:16)+'px))'});
+    labs.forEach(function(l){var c=+l.dataset.c,w=H[c];l.classList.toggle('on',p>w[0]+.05&&p<w[1]-.015)});
+    // hud lines draw with progress inside their chapter (HUD follows the shot's push via same scale)
+    [2,3,4].forEach(function(c){var w=H[c],t=ss(w[0]+.01,w[0]+.06,p)*(1-ss(w[1]-.025,w[1],p));G[c].style.opacity=t>0?1:0;
+      G[c].querySelectorAll('.dr').forEach(function(d,i){var L=+d.dataset.L;if(d.getAttribute('stroke-dasharray'))d.style.opacity=t;else d.style.strokeDashoffset=L*(1-Math.min(1,Math.max(0,t*1.3-i*.04)))});
+      G[c].querySelectorAll('.fadein').forEach(function(e){e.style.opacity=t})});
+    labs.forEach(function(l){var c=+l.dataset.c;l.style.transform='scale(1)'});
+    // gauge + readouts: from the deep (−40 m) up toward the light
+    var d=40-38*ss(.1,.9,p);document.getElementById('dep').textContent='−'+d.toFixed(1)+' m';
+    document.getElementById('mk').style.top=(100-(98*ss(.1,.9,p)))+'%';
+    var L=Math.round(3+93*ss(.12,.86,p));document.getElementById('lgt').textContent=L+'%';document.getElementById('bar').style.width=L+'%';
+    document.getElementById('hint').style.opacity=p>.03?0:1;
+  }
+  // ---- timeline (same one the video recorder uses) ----
+  var SEG=[[0,0,'h',1.6],[0,.2,'m',2],[.2,.27,'h',1.8],[.27,.44,'m',2.2],[.44,.53,'h',2],[.53,.67,'m',2.2],[.67,.79,'h',2.2],[.79,.86,'m',1.6],[.86,.91,'h',2.8],[.91,.965,'m',1.4],[.965,1,'h',2.7]];
+  function keys(){var K=[[0,0]],t=0;SEG.forEach(function(g){var d=g[2]=='h'?Math.max(.15,g[3]*CFG.h/100):g[3]*100/CFG.s;t+=d;K.push([t,g[1]])});return K}
+  function curve(K){var n=K.length,dx=[],m=[],sl=[];for(var i=0;i<n-1;i++){dx[i]=K[i+1][0]-K[i][0];sl[i]=(K[i+1][1]-K[i][1])/dx[i]}
+    m[0]=sl[0];m[n-1]=sl[n-2];for(i=1;i<n-1;i++)m[i]=sl[i-1]*sl[i]<=0?0:3*(dx[i-1]+dx[i])/((2*dx[i]+dx[i-1])/sl[i-1]+(dx[i]+2*dx[i-1])/sl[i]);
+    return function(t){if(t>=K[n-1][0])return 1;if(t<=0)return 0;var i=0;while(t>K[i+1][0])i++;var h=dx[i],s=(t-K[i][0])/h,s2=s*s,s3=s2*s;
+      return Math.min(1,Math.max(0,(2*s3-3*s2+1)*K[i][1]+(s3-2*s2+s)*h*m[i]+(-2*s3+3*s2)*K[i+1][1]+(s3-s2)*h*m[i+1]))}}
+  window.__tl=function(){var K=keys();return{T:K[K.length-1][0],P:curve(K)}};
+  window.__maxY=function(){return film.offsetTop+film.offsetHeight-innerHeight};
+  addEventListener('scroll',f,{passive:true});addEventListener('resize',function(){size();f()});size();f();
+}catch(e){console.error(e)}})();
+
+</script>
+<script>try{document.querySelectorAll("#clist li").forEach(function(li){li.addEventListener("click",function(){location.href="shop.html"})})}catch(e){}</script>
+<script src="assets/marjan-proto.js"></script>
+</body>
+</html>

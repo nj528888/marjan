@@ -1,0 +1,118 @@
+/* MARJAN · inner pages (Shop · Product · Checkout · Verify)
+   NAÏADE pattern: night film on top, an ivory sheet rises over it with rounded top corners,
+   display serif (UPPER + italic), mono micro labels, ink pill buttons with an aqua glint. */
+:root{
+  --night:#050b16;--navy:#0b1b33;--navy2:#10284a;--silver:#c9ced6;--ink:#e9eef5;--mute:#8fa3ba;
+  --aqua:#5fd3e0;--aqua-d:#0a8fa0;--coral:#e0533d;--coral-btn:#c43f2b;--bone:#ece8e2;--bone2:#e3ded7;--stone:#d6d1cb;
+  --line:rgba(201,206,214,.16);--iline:rgba(11,27,51,.12);
+  --serif:Didot,"Bodoni 72","Times New Roman",serif;
+  --sans:-apple-system,"SF Pro Text","Helvetica Neue",sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,monospace;
+  --silk:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--aqua);color:var(--navy)}
+
+/* type */
+.display{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:.88;margin:0}
+.display .up{text-transform:uppercase}
+.display em{font-style:italic;letter-spacing:-.03em}
+.label{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--aqua);margin:0}
+.on-bone .eyebrow{color:var(--aqua-d)}
+
+/* reveal (NAÏADE one-shot entrance with blur) */
+[data-reveal]{opacity:0;transform:translate3d(0,28px,0);filter:blur(8px);transition:opacity 1.1s var(--silk),transform 1.1s var(--silk),filter 1.1s var(--silk);transition-delay:var(--d,0ms)}
+[data-reveal].is-in{opacity:1;transform:none;filter:none}
+
+/* buttons */
+.pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 32px;border-radius:999px;border:0;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:background .5s,transform .3s}
+.pill.ink{background:var(--navy);color:var(--bone)}.pill.ink:hover{background:#18335a}
+.pill.bone{background:var(--bone);color:var(--navy)}.pill.bone:hover{background:#fff}
+.pill.coral{background:var(--coral-btn);color:#fff}.pill.coral:hover{background:#b93a27}
+.pill.ghost{background:none;border:1px solid currentColor;opacity:.8}
+.pill::after{content:"";position:absolute;inset:0 auto 0 0;width:35%;background:linear-gradient(90deg,transparent,rgba(95,211,224,.38),transparent);transform:translateX(-120%) skewX(-18deg);pointer-events:none}
+.pill:hover::after{animation:glint 1.2s var(--silk)}
+@keyframes glint{0%{transform:translateX(-120%) skewX(-18deg)}60%,100%{transform:translateX(320%) skewX(-18deg)}}
+.pill .dot{width:6px;height:6px;border-radius:50%;background:var(--aqua)}
+.ulink{border-bottom:1px solid var(--coral);padding-bottom:3px}
+
+/* grain */
+.grain{position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:grain .6s steps(3) infinite}
+@keyframes grain{33%{transform:translate3d(-3%,2%,0)}66%{transform:translate3d(2%,-3%,0)}}
+
+/* nav: one white bar, difference blend so it reads on night and on ivory */
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 4.5vw;mix-blend-mode:difference;color:#fff}
+.nav .logo{font-family:var(--serif);letter-spacing:.42em;font-size:22px}
+.nav .menu{display:flex;gap:36px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.nav .menu a{opacity:.8}.nav .menu a:hover,.nav .menu a.cur{opacity:1}
+.nav .icons{display:flex;gap:22px;align-items:center}
+.nav svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.3}
+.nav .bag{position:relative}.nav .bag b{position:absolute;top:-6px;right:-9px;font-family:var(--mono);font-size:9px;font-weight:400}
+
+/* the sheet */
+.sheet{position:relative;z-index:5;background:var(--bone);color:var(--navy);border-radius:clamp(28px,4vw,64px) clamp(28px,4vw,64px) 0 0}
+.wrap{width:min(1240px,88vw);margin:0 auto}
+.crumbs{color:rgba(233,238,245,.6)}.crumbs a:hover{color:#fff}.crumbs i{font-style:normal;margin:0 8px;opacity:.5}
+
+/* product tile (shared by shop + complete the look) */
+.tile{position:relative;list-style:none}
+.tile figure{margin:0;position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:radial-gradient(70% 70% at 50% 45%,#e2ded9,#cbc6c1)}
+.tile figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--silk),opacity .6s}
+.tile figure img.alt{opacity:0}
+.tile:hover figure img.alt{opacity:1}
+.tile:hover figure img{transform:scale(1.05)}
+.tile figure .n{position:absolute;top:14px;left:18px;color:rgba(255,255,255,.75);z-index:2}
+.tile figure .tag{position:absolute;top:12px;right:14px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(236,232,226,.85);color:var(--navy);backdrop-filter:blur(6px)}
+.tile figure .tag i{width:6px;height:6px;border-radius:50%;background:var(--aqua-d)}
+.tile figure .tag.warn i{background:#b9842d}
+.tile .quick{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;opacity:0;transform:translateY(10px);transition:.5s var(--silk)}
+.tile:hover .quick{opacity:1;transform:none}
+.tile .quick .pill{width:100%;height:46px}
+.tile .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
+.tile .cap h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.2vw,34px);margin:0;line-height:1}
+.tile .cap h3 em{font-style:italic}
+.tile .cap .price{font-family:var(--serif);font-size:22px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tile .spec{margin:8px 0 0;color:rgba(11,27,51,.66)}
+
+/* dark set bar */
+.setbar{display:flex;align-items:center;justify-content:space-between;gap:24px;border-radius:28px;background:var(--navy);color:var(--bone);padding:26px 40px}
+.setbar .display{font-size:clamp(26px,2.4vw,36px);line-height:1}
+.setbar .label{color:rgba(236,232,226,.62)}
+
+/* footer */
+.foot{background:var(--night);color:#9fb0c4;padding:80px 0 40px;font-size:14px}
+.foot .big{font-family:var(--serif);font-size:clamp(70px,13vw,220px);letter-spacing:.2em;line-height:.8;color:rgba(233,238,245,.08);margin:0 0 60px;white-space:nowrap;overflow:hidden}
+.foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1.4fr;gap:40px}
+.foot h5{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:400;margin:0 0 18px}
+.foot a{display:block;margin-bottom:10px}.foot a:hover{color:#fff}
+.foot .verify{color:var(--ink);border-bottom:1px solid var(--coral);display:inline-block}
+.foot input{width:100%;height:46px;border:0;border-bottom:1px solid rgba(233,238,245,.5);background:transparent;color:#fff;font-size:14px;font-family:var(--sans);outline:0}
+.foot .bottom{display:flex;justify-content:space-between;margin-top:60px;color:#6f8297}
+
+@media (max-width:900px){
+  .nav .menu{display:none}
+  .foot .cols{grid-template-columns:1fr 1fr}
+  .setbar{flex-direction:column;align-items:flex-start;padding:24px}
+}
+@media (prefers-reduced-motion:reduce){.grain{animation:none}[data-reveal]{transition:none;opacity:1;transform:none;filter:none}}
+
+/* a11y: keyboard focus */
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+
+/* ===== MOBILE (≤600px) · shared ===== */
+@media (max-width:600px){
+  .nav{height:64px;padding:0 6vw}.nav .logo{font-size:17px}.nav .icons{gap:16px}
+  .wrap{width:88vw}
+  .tile .cap{flex-wrap:wrap;gap:2px 10px}.tile .cap h3{font-size:22px}.tile .cap .price{font-size:17px}
+  .tile figure{border-radius:16px}.tile figure .tag{padding:4px 8px;font-size:8.5px}.tile figure .n{left:12px;top:12px}
+  .tile .quick{display:none}
+  .setbar{border-radius:22px}
+  .foot{padding:60px 0 34px}.foot .cols{gap:28px 22px}.foot .cols>div:first-child{grid-column:1/-1}
+  .foot .bottom{flex-direction:column;gap:8px;margin-top:40px}
+}

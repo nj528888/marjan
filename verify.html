@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify a certificate · MARJAN</title>
+<meta name="description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:title" content="Verify a certificate · MARJAN">
+<meta property="og:description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:image" content="assets/hero/F2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/marjan-pages.css">
+<style>
+.vfilm{position:relative;min-height:100vh;padding:150px 0 calc(14vh + 90px);background:radial-gradient(60% 60% at 75% 40%,#10284a,var(--night) 70%);overflow:hidden}
+.vfilm .gem{position:absolute;right:6vw;top:50%;width:min(34vw,520px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(95,211,224,.16),transparent);display:grid;place-items:center}
+.vfilm .gem img{width:62%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6));animation:float 7s ease-in-out infinite alternate}
+.vfilm .gem:before{content:"";position:absolute;inset:8%;border-radius:50%;border:1px solid rgba(233,238,245,.12)}
+.vfilm .gem:after{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(95,211,224,.25);animation:spin 60s linear infinite}
+@keyframes float{to{transform:translateY(-14px) rotate(3deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.vfilm .copy{position:relative;z-index:2;max-width:620px}
+.vfilm .display{font-size:clamp(76px,9vw,160px)}
+.vfilm .lede{margin:28px 0 0;max-width:44ch;color:#b8c4d3;font-size:16px;line-height:1.7}
+.look{margin-top:46px;max-width:560px}
+.look .in{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(233,238,245,.5);padding-bottom:10px;transition:border-color .3s}
+.look .in:focus-within{border-color:var(--coral)}
+.look .in span{font-family:var(--serif);font-size:34px;color:rgba(233,238,245,.6)}
+.look input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font-family:var(--serif);font-size:40px;letter-spacing:.04em}
+.look input::placeholder{color:rgba(143,163,186,.45)}
+.look .acts{display:flex;align-items:center;gap:24px;margin-top:22px}
+.look .acts .label{color:rgba(233,238,245,.55)}
+.look .acts .label:hover{color:#fff}
+
+/* result sheet */
+.res{margin-top:-14vh;padding:clamp(60px,9vh,100px) 0 110px;min-height:60vh}
+.state{display:none}.state.on{display:block}
+.idle{text-align:center;color:rgba(11,27,51,.66);padding:40px 0}
+.idle .display{font-size:clamp(40px,4vw,64px);color:var(--navy)}
+.ok{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.ok .badge{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px;border-radius:999px;background:rgba(10,143,160,.12);color:var(--aqua-d)}
+.ok .badge i{width:8px;height:8px;border-radius:50%;background:var(--aqua-d);box-shadow:0 0 0 4px rgba(10,143,160,.18)}
+.ok h2{font-size:clamp(56px,6vw,104px);margin-top:20px}
+.ok dl{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:34px 0 0}
+.ok dl div{padding:16px 0;border-top:1px solid var(--iline)}
+.ok dt{color:rgba(11,27,51,.66)}.ok dd{margin:6px 0 0;font-family:var(--serif);font-size:22px;text-transform:none;letter-spacing:0}
+.hc{display:none;aspect-ratio:1.42;padding:7% 8%;background:radial-gradient(80% 80% at 50% 40%,#13284a,#0b1b33);color:#e9e2d2;text-align:center;font-family:var(--serif);box-shadow:inset 0 0 0 10px #0b1b33,inset 0 0 0 11px rgba(233,226,210,.45)}
+.hc .m{width:44px;height:44px;margin:0 auto;border-radius:50%;border:1px solid rgba(233,226,210,.6);display:grid;place-items:center;font-size:20px}
+.hc .b{letter-spacing:.3em;font-size:20px;margin-top:8px}.hc .t{font-size:19px;letter-spacing:.08em;margin-top:14px}.hc .no{font-size:26px;margin-top:10px}
+.hc table{width:100%;margin-top:14px;font-size:14px;border-collapse:collapse;text-align:left}.hc td{padding:6px 4px;border-bottom:1px solid rgba(233,226,210,.25)}.hc td:nth-child(odd){font-family:var(--sans);font-size:11px;opacity:.6;width:18%}
+.paper.html img{display:none}.paper.html .hc{display:block}
+.ok .match{display:flex;align-items:center;gap:16px;margin-top:30px;padding:14px;border-radius:20px;background:var(--bone2)}
+.ok .match figure{margin:0;width:70px;height:70px;border-radius:14px;background-size:cover;background-position:center;flex:none}
+.ok .match p{margin:0;font-size:13.5px;color:rgba(11,27,51,.7)}.ok .match b{font-weight:500;color:var(--navy)}
+.ok .match a{margin-left:auto}
+.paper{position:relative;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 40px 80px rgba(11,27,51,.18);transform:rotate(1.2deg)}
+.paper img{width:100%}
+.paper .label{position:absolute;left:18px;top:16px;color:rgba(11,27,51,.66);background:rgba(255,255,255,.8);padding:6px 10px;border-radius:999px}
+.paper .pdf{position:absolute;right:16px;bottom:16px}
+.no{max-width:760px}
+.no .badge{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px;border-radius:999px;background:rgba(224,83,61,.12);color:var(--coral)}
+.no h2{font-size:clamp(52px,5.4vw,92px);margin-top:20px}
+.no p{margin:22px 0 0;font-size:15px;line-height:1.7;color:rgba(11,27,51,.65);max-width:52ch}
+.no .acts{display:flex;gap:14px;margin-top:30px}
+
+.types{margin-top:clamp(70px,10vh,120px)}
+.types .head .display{font-size:clamp(44px,4.6vw,76px)}
+.types ul{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.types li{border-radius:22px;padding:28px;background:var(--bone2)}
+.types li .display{font-size:38px}
+.types li p{margin:12px 0 0;font-size:14px;line-height:1.65;color:rgba(11,27,51,.62)}
+.types li .label{display:block;margin-top:18px;color:rgba(11,27,51,.66)}
+.types li:first-child{background:var(--navy);color:var(--bone)}.types li:first-child p{color:rgba(236,232,226,.7)}.types li:first-child .label{color:var(--aqua)}
+@media (max-width:1000px){.vfilm .gem{opacity:.35;right:-10vw}.ok{grid-template-columns:1fr}.types ul{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="logo" href="index.html">MARJAN</a>
+  <div class="menu"><a href="#">Her</a><a href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a><a class="cur" href="#">Verify</a></div>
+  <div class="icons">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <a class="bag" href="checkout.html"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg></a>
+  </div>
+</nav>
+
+<header class="vfilm">
+  <div class="gem" aria-hidden="true"><img src="assets/gems/yemeni-agate.png" alt=""></div>
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow" data-reveal>Authenticity</p>
+      <h1 class="display" style="margin-top:20px"><span class="up" data-reveal style="--d:80ms">Verify</span><br><em data-reveal style="--d:160ms">your stone</em></h1>
+      <p class="lede" data-reveal style="--d:240ms">Every Marjan piece comes with a lab certificate. Type its number to see what the lab found, before or after you buy.</p>
+      <form class="look" id="f" data-reveal style="--d:320ms">
+        <div class="in"><span>N°</span><input id="num" inputmode="numeric" maxlength="8" placeholder="48213" autocomplete="off"><button class="pill bone" type="submit">Verify</button></div>
+        <div class="acts"><a class="label" href="#" id="qr">📷 Scan the QR on your certificate</a><a class="label" href="#" id="demo">Try N° 48213</a></div>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="sheet res on-bone">
+  <div class="wrap">
+    <div class="state idle on" id="s-idle"><p class="display"><em>Your result</em> shows here.</p><p class="label" style="margin-top:14px">The same number is on the product page, so you can check before you pay</p></div>
+
+    <div class="state" id="s-ok"><div class="ok">
+      <div>
+        <span class="badge label"><i></i>Valid certificate</span>
+        <h2 class="display" id="okName"><span class="up">Yemeni</span><br><em>agate</em></h2>
+        <dl class="label" id="okDl"></dl>
+        <div class="match"><figure id="okImg"></figure><p>Matches piece <b id="okPiece">«SABA»</b><br>925 silver · handmade in Riyadh</p><a class="label ulink" id="okLink" href="product.html">View piece →</a></div>
+      </div>
+      <div class="paper" id="paper"><div class="hc" id="hc"></div><img src="assets/certificate.jpg" alt="Certificate preview"><span class="label" id="okNo">Certificate N° 48213</span><a class="pill bone pdf" href="#">Download PDF</a></div>
+    </div></div>
+
+    <div class="state" id="s-no"><div class="no">
+      <span class="badge label">✕ No certificate found</span>
+      <h2 class="display"><span class="up">We can't find</span><br><em id="noNum">N° 48000</em></h2>
+      <p>Check the number on your card (it has 5 digits, under the lab's seal), or scan the QR code. If it still doesn't show, talk to us and we'll check it by hand.</p>
+      <div class="acts"><a class="pill ink" href="#" id="again">Try again</a><a class="pill ghost" href="#">💬 Talk to us</a></div>
+    </div></div>
+
+    <section class="types">
+      <div class="head"><p class="eyebrow" data-reveal>What the lab tells you</p><h2 class="display" data-reveal style="margin-top:14px"><span class="up">Natural ·</span> <em>treated · synthetic</em></h2></div>
+      <ul>
+        <li data-reveal><p class="display"><em>Natural</em></p><p>As the earth made it. Only cut and polished, nothing added. Every Marjan stone marked “natural” is this.</p><span class="label">What we sell · always marked</span></li>
+        <li data-reveal style="--d:100ms"><p class="display"><em>Treated</em></p><p>A real stone whose colour was improved with heat or dye. Common and honest, as long as it's said.</p><span class="label">We tell you · e.g. black agate</span></li>
+        <li data-reveal style="--d:200ms"><p class="display"><em>Synthetic</em></p><p>Grown in a lab with the same chemistry. Beautiful, but not what we sell.</p><span class="label">Never at Marjan</span></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="big" aria-hidden="true">MARJAN</p>
+    <div class="cols">
+      <div><p style="line-height:1.8;margin:0">Natural gemstones in hand-made silver.<br>Riyadh, Saudi Arabia.</p></div>
+      <div><h5>Shop</h5><a href="#">Her</a><a href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a></div>
+      <div><h5>Help</h5><a href="#">Size guide</a><a href="#">Shipping</a><a href="#">Returns</a><a class="verify" href="#">Verify a certificate</a></div>
+      <div><h5>About</h5><a href="#">Our story</a><a href="#">Craft</a><a href="#">Contact</a></div>
+      <div><h5>Stay close</h5><input placeholder="Your email"><p style="font-size:12px;margin-top:12px">New stones, before anyone else.</p></div>
+    </div>
+    <div class="bottom label"><span>© 2026 Marjan · concept project by Najla</span><span>Mada · Apple Pay · Tabby · Tamara</span></div>
+  </div>
+</footer>
+
+<script>
+try{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.1});
+  document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el)});
+  var DB={
+    '48213':{n:['Yemeni','agate'],kind:'Natural, untreated',ct:'6.1 ct',size:'14 × 10 mm',origin:'Yemen',lab:'MT Lab · Riyadh',date:'Dec 2, 2026',piece:'«SABA»',img:'assets/rings/old/yemeni-agate.jpg',link:'product.html',photo:1,cert:'assets/certificate-saba.jpg'},
+    '48231':{n:['Raw','aquamarine'],kind:'Natural, uncut',ct:'38 ct',size:'31 × 22 mm',origin:'Brazil',lab:'MT Lab · Riyadh',date:'Nov 18, 2026',piece:'«CORAL TIDE» collar',img:'assets/ct-drop.jpg',link:'index.html#piece',photo:1}
+  };
+  function show(id){['idle','ok','no'].forEach(function(s){document.getElementById('s-'+s).classList.toggle('on',s===id)})}
+  function check(v){v=(v||'').replace(/\D/g,'');if(!v)return;var c=DB[v];
+    if(c){document.getElementById('okName').innerHTML='<span class="up">'+c.n[0]+'</span><br><em>'+c.n[1]+'</em>';
+      document.getElementById('okDl').innerHTML='<div><dt>Result</dt><dd>'+c.kind+'</dd></div><div><dt>Weight</dt><dd>'+c.ct+'</dd></div><div><dt>Size</dt><dd>'+c.size+'</dd></div><div><dt>Origin</dt><dd>'+c.origin+'</dd></div><div><dt>Lab</dt><dd>'+c.lab+'</dd></div><div><dt>Issued</dt><dd>'+c.date+'</dd></div>';
+      document.getElementById('okPiece').textContent=c.piece;document.getElementById('okImg').style.backgroundImage="url('"+c.img+"')";
+      document.getElementById('okLink').href=c.link;document.getElementById('okNo').textContent='Certificate N° '+v;
+      var pp=document.getElementById('paper');pp.querySelector('img').src=c.cert||'assets/certificate.jpg';pp.classList.toggle('html',!c.photo);
+      if(!c.photo)document.getElementById('hc').innerHTML='<div class="m">M</div><div class="b">MARJAN</div><div style="font-size:15px">مرجان</div><div class="t">CERTIFICATE OF AUTHENTICITY · شهادة أصالة</div><div class="no">No. '+v+'</div><table><tr><td>Stone</td><td>'+c.n.join(' ')+'</td><td>Origin</td><td>'+c.origin+'</td></tr><tr><td>Treatment</td><td>None</td><td>Metal</td><td>925 sterling silver</td></tr><tr><td>Weight</td><td>'+c.ct+'</td><td>Size</td><td>'+c.size+'</td></tr></table>';
+      show('ok')}
+    else{document.getElementById('noNum').textContent='N° '+v;show('no')}
+    document.querySelectorAll('.res [data-reveal]').forEach(function(el){el.classList.add('is-in')});
+    window.scrollTo({top:document.querySelector('.res').offsetTop-80,behavior:'smooth'})}
+  var num=document.getElementById('num');
+  document.getElementById('f').onsubmit=function(e){e.preventDefault();check(num.value)};
+  document.getElementById('demo').onclick=function(e){e.preventDefault();num.value='48213';check('48213')};
+  document.getElementById('qr').onclick=function(e){e.preventDefault();num.value='48231';check('48231')};
+  document.getElementById('again').onclick=function(e){e.preventDefault();num.value='';num.focus();show('idle');scrollTo({top:0,behavior:'smooth'})};
+  var h=location.hash.replace('#','');if(/^\d+$/.test(h)){num.value=h;setTimeout(function(){check(h)},400)}
+}catch(e){console.error(e)}
+</script>
+<script src="assets/marjan-proto.js"></script>
+</body></html>

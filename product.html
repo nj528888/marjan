@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saba · Yemeni agate ring · MARJAN</title>
+<meta name="description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:title" content="Saba · Yemeni agate ring · MARJAN">
+<meta property="og:description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:image" content="assets/hero/F2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/marjan-pages.css">
+<style>
+/* ---- 1 · film + ivory buy panel (NAÏADE ProductCard) ---- */
+.pdp{display:grid;grid-template-columns:1fr clamp(440px,40vw,620px);min-height:100vh}
+.gal{position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(70% 70% at 50% 45%,#2a0f0c,#0d0a10 60%,var(--night))}
+.gal .stage{position:absolute;inset:0}
+.gal .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s var(--silk),transform 1.6s var(--silk)}
+.gal .stage img.on{opacity:1;transform:none}
+.gal .stage:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,11,22,.8),transparent 35%),linear-gradient(180deg,rgba(5,11,22,.6),transparent 20%);pointer-events:none}
+.gal .thumbs{position:absolute;left:4.5vw;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:3}
+.gal .thumbs button{display:flex;align-items:center;gap:14px;background:none;border:0;padding:0;color:rgba(233,238,245,.6);transition:color .3s}
+.gal .thumbs button i{width:54px;height:54px;border-radius:14px;background-size:cover;background-position:center;box-shadow:0 0 0 1px rgba(233,238,245,.2);transition:box-shadow .3s,transform .4s var(--silk)}
+.gal .thumbs button span{opacity:0;transform:translateX(-6px);transition:.4s var(--silk)}
+.gal .thumbs button:hover span,.gal .thumbs button.on span{opacity:1;transform:none}
+.gal .thumbs button.on{color:#fff}.gal .thumbs button.on i{box-shadow:0 0 0 1.5px #fff;transform:scale(1.06)}
+.gal .crumbs{position:absolute;left:4.5vw;top:104px;z-index:3}
+.gal .note{position:absolute;left:4.5vw;right:4.5vw;bottom:34px;z-index:3;display:flex;justify-content:space-between;color:rgba(233,238,245,.65)}
+.gal .tools{display:flex;gap:18px}.gal .tools span{display:flex;align-items:center;gap:6px}
+
+.buy{background:var(--bone);color:var(--navy);padding:112px clamp(28px,3vw,52px) 40px;display:flex;flex-direction:column}
+.buy .top{display:flex;justify-content:space-between;color:rgba(11,27,51,.66)}
+.buy .eye{color:var(--aqua-d);margin:clamp(18px,3vh,30px) 0 0}
+.buy h1{font-size:clamp(64px,6vw,108px);margin-top:10px}
+.buy .mat{margin:12px 0 0;font-size:13px;font-weight:500;color:rgba(11,27,51,.7)}
+.buy .desc{margin:14px 0 0;max-width:46ch;font-size:13.5px;line-height:1.6;color:rgba(11,27,51,.66)}
+.buy dl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 0;padding-top:14px;border-top:1px solid var(--iline)}
+.buy dt{color:rgba(11,27,51,.66)}.buy dd{margin:6px 0 0;font-size:13px;font-weight:500}
+.cert{display:flex;align-items:center;gap:12px;margin-top:20px;padding:14px 16px;border-radius:16px;background:var(--bone2);font-size:12.5px;color:rgba(11,27,51,.7)}
+.cert svg{width:22px;height:22px;stroke:var(--aqua-d);fill:none;stroke-width:1.4;flex:none}
+.cert b{font-weight:500;color:var(--navy)}.cert a{margin-left:auto;white-space:nowrap}
+.blk{margin-top:24px}
+.blk .hd{display:flex;justify-content:space-between;color:rgba(11,27,51,.66);margin-bottom:12px}
+.blk .hd a{color:var(--navy)}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}
+.sizes button{height:44px;min-width:52px;padding:0 14px;border-radius:999px;border:1px solid rgba(11,27,51,.5);background:none;font-family:var(--mono);font-size:12px;transition:.3s}
+.sizes button:hover{border-color:var(--navy)}
+.sizes button.on{background:var(--navy);color:var(--bone);border-color:var(--navy)}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid var(--iline);font-size:13.5px}
+.opt:last-child{border-bottom:1px solid var(--iline)}
+.opt small{color:rgba(11,27,51,.66);font-size:12px}
+.opt .label{color:rgba(11,27,51,.66)}
+.opt a{display:flex;align-items:center;gap:10px}
+.sw2{width:34px;height:20px;border-radius:999px;background:rgba(11,27,51,.15);position:relative;border:0;transition:.3s}
+.sw2:after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:.3s var(--silk)}
+.sw2.on{background:var(--navy)}.sw2.on:after{left:17px}
+.cta{display:flex;align-items:center;gap:14px;margin-top:22px}
+.cta .pill{flex:1;height:56px}
+.cta .price{font-family:var(--serif);font-size:clamp(30px,2.4vw,40px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.small{display:flex;justify-content:space-between;margin-top:14px;color:rgba(11,27,51,.66)}
+.small a:hover{color:var(--navy)}
+
+/* ---- 2 · story ---- */
+.story{padding:clamp(110px,18vh,200px) 0;background:var(--night)}
+.story .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+.story .display{font-size:clamp(54px,6.4vw,112px)}
+.story p.t{margin:30px 0 0;max-width:44ch;font-size:16px;line-height:1.75;color:#b8c4d3}
+.story .pics{position:relative;aspect-ratio:4/5}
+.story .pics figure{position:absolute;margin:0;border-radius:22px;overflow:hidden;background-size:cover;background-position:center}
+.story .p1{inset:0;background-image:url("assets/saba-smith.jpg")}
+.story .pics .label{position:absolute;left:18px;bottom:16px;color:rgba(255,255,255,.75)}
+.story .facts{display:flex;gap:40px;margin-top:40px;color:rgba(233,238,245,.6)}
+.story .facts b{display:block;margin-top:8px;font-family:var(--serif);font-weight:400;font-size:32px;color:var(--ink);text-transform:none;letter-spacing:0}
+
+/* ---- 3 · engraving studio ---- */
+.studio{padding:clamp(90px,14vh,150px) 0 150px;background:radial-gradient(60% 55% at 50% 45%,#10284a,var(--night) 75%);text-align:center;overflow:hidden}
+.studio .display{font-size:clamp(54px,6vw,104px)}
+.studio .sub{margin:18px auto 0;max-width:46ch;color:#b8c4d3;font-size:15px;line-height:1.7}
+.ring{position:relative;width:min(760px,82vw);margin:10px auto 0;aspect-ratio:1468/1404;container-type:inline-size}
+.ring img{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:radial-gradient(closest-side,#000 64%,transparent);mask-image:radial-gradient(closest-side,#000 64%,transparent)}
+.ring .eng,.ring .band{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .4s}
+.ring .eng{left:43.6%;top:37.4%;width:22cqw;height:14cqw;transform:translate(-50%,-50%) rotate(-8deg) skewX(-6deg)}
+.ring .eng span{white-space:nowrap;color:rgba(250,226,196,.9);text-shadow:0 1px 0 rgba(90,0,0,.7),0 -1px 0 rgba(255,240,220,.35),0 0 8px rgba(255,200,160,.35);line-height:1.1}
+.ring .band{left:46%;top:64.8%;width:18cqw;height:5cqw;transform:translate(-50%,-50%) rotate(17deg) skewX(-18deg);opacity:0}
+.ring .band span{white-space:nowrap;color:rgba(38,42,52,.88);text-shadow:0 1px 0 rgba(255,255,255,.6);line-height:1}
+.studio.inband .eng{opacity:0}.studio.inband .band{opacity:1}
+.ring .sweep{position:absolute;left:30%;top:22%;width:30%;height:30%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,240,220,.35),transparent);opacity:0;pointer-events:none}
+.ring .sweep.go{animation:sweep .9s var(--silk)}
+@keyframes sweep{0%{opacity:0;transform:translateX(-40%)}40%{opacity:1}100%{opacity:0;transform:translateX(60%)}}
+.ring .rot{position:absolute;right:4%;bottom:12%;color:rgba(233,238,245,.6)}
+.glass{position:relative;z-index:3;width:min(980px,92vw);margin:-60px auto 0;border-radius:28px;padding:20px 22px;background:rgba(16,40,74,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(233,238,245,.12);display:grid;grid-template-columns:auto minmax(160px,1fr) auto auto;gap:18px;width:min(1080px,94vw);align-items:center;text-align:left}
+.seg{display:flex;border-radius:999px;padding:4px;background:rgba(5,11,22,.5)}
+.seg button{height:40px;padding:0 16px;white-space:nowrap;border-radius:999px;border:0;background:none;color:rgba(233,238,245,.6);font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;transition:.3s}
+.seg button.on{background:var(--bone);color:var(--navy)}
+.nm{display:flex;align-items:center;border-bottom:1px solid rgba(233,238,245,.5);height:48px}
+.nm input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font-family:var(--serif);font-size:24px}
+.nm input::placeholder{color:rgba(143,163,186,.6)}
+.nm .label{color:rgba(233,238,245,.6)}
+.fonts{display:flex;gap:16px}
+.fonts button{background:none;border:0;padding:6px 0;border-bottom:1px solid transparent;color:rgba(233,238,245,.55);font-family:var(--serif);font-size:17px}
+.fonts button.on{color:#fff;border-color:var(--coral)}
+.glass .pill{height:48px;white-space:nowrap;padding:0 26px}
+.warn{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:22px;color:rgba(233,238,245,.55)}
+.warn b{color:#e7b97a;font-weight:400}
+
+/* ---- 4 · sheet: trust · specs · complete the look ---- */
+.det{padding:clamp(70px,11vh,120px) 0 120px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--iline);border-bottom:1px solid var(--iline)}
+.trust div{padding:28px 24px;border-left:1px solid var(--iline)}.trust div:first-child{border-left:0;padding-left:0}
+.trust .display{font-size:28px;line-height:1}.trust .display em{font-size:28px}
+.trust .label{display:block;margin-top:10px;color:rgba(11,27,51,.66)}
+.specs{display:grid;grid-template-columns:1fr 1.6fr;gap:6vw;margin-top:clamp(70px,10vh,120px)}
+.specs h2{font-size:clamp(48px,5vw,84px)}
+.acc details{border-top:1px solid var(--iline)}.acc details:last-child{border-bottom:1px solid var(--iline)}
+.acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:22px 0;cursor:pointer;font-family:var(--serif);font-size:24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"+";font-family:var(--mono);font-size:16px;transition:transform .4s var(--silk)}
+.acc details[open] summary:after{transform:rotate(45deg)}
+.acc .in{padding:0 0 24px;font-size:14px;line-height:1.7;color:rgba(11,27,51,.65)}
+.acc table{width:100%;border-collapse:collapse}
+.acc td{padding:10px 0;border-top:1px solid var(--iline);vertical-align:top}
+.acc td:first-child{width:30%;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(11,27,51,.66)}
+.look{margin-top:clamp(80px,12vh,140px)}
+.look .head{display:flex;justify-content:space-between;align-items:end}
+.look .head .display{font-size:clamp(48px,5vw,84px)}
+.look ul{padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.look .setbar{margin-top:56px}
+
+.toast{position:fixed;left:50%;top:96px;transform:translate(-50%,-20px);opacity:0;z-index:70;background:var(--navy);color:var(--bone);border-radius:999px;padding:14px 22px;display:flex;align-items:center;gap:12px;transition:.5s var(--silk);box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast a{color:var(--aqua)}
+
+@media (max-width:1000px){
+  .pdp{grid-template-columns:1fr}.gal{position:relative;height:70vh}
+  .story .wrap,.specs{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}
+  .glass{grid-template-columns:1fr}.look ul{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:600px){
+  .gal{height:62vh}
+  .buy{padding:40px 6vw 34px}
+  .look ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+  .look ul>*{min-width:0}
+  .look .head{flex-wrap:wrap;gap:14px}
+  .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glass{width:92vw}
+  .buy dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+@media (max-width:600px){.warn{flex-direction:column;align-items:center;gap:10px;padding:0 6vw;text-align:center}.warn span{white-space:normal;line-height:1.6}}
+.nm.bad{border-bottom-color:var(--coral);animation:nshake .45s}
+.nm.bad input::placeholder{color:#f08a76}
+@keyframes nshake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="logo" href="index.html">MARJAN</a>
+  <div class="menu"><a href="#">Her</a><a class="cur" href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a><a href="#">Our Story</a></div>
+  <div class="icons">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>
+    <a class="bag" href="checkout.html"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><b id="bagn">0</b></a>
+  </div>
+</nav>
+
+<!-- 1 · gallery film + ivory buy panel -->
+<section class="pdp">
+  <div class="gal">
+    <div class="stage" id="stage">
+      <img class="on" src="assets/rings/old/yemeni-agate.jpg" alt="Saba ring, front view">
+      <img src="assets/rings/yemeni-agate.jpg" alt="Saba ring, three-quarter view on a pedestal">
+      <img src="assets/saba-hand.jpg" alt="Saba ring on hand" data-hand>
+      <img src="assets/certificate-saba.jpg" alt="Saba lab certificate N° 48213" style="object-fit:contain;background:#0b1b33;padding:16vh 4vw 14vh 240px">
+          </div>
+    <p class="label crumbs"><a href="index.html">Home</a><i>/</i><a href="shop.html">Him</a><i>/</i><a href="shop.html">Agate rings</a><i>/</i>Saba</p>
+    <div class="thumbs label" id="thumbs">
+      <button class="on"><i style="background-image:url('assets/rings/old/yemeni-agate.jpg')"></i><span>Front</span></button>
+      <button><i style="background-image:url('assets/rings/yemeni-agate.jpg')"></i><span>Side</span></button>
+      <button data-hand><i style="background-image:url('assets/saba-hand.jpg')"></i><span>On hand</span></button>
+      <button><i style="background-image:url('assets/certificate-saba.jpg')"></i><span>Certificate</span></button>
+    </div>
+    <div class="note label"><span>“The exact piece you'll receive.” · Stone 14 × 10 mm · Ring 9.2 g</span><span class="tools"><span>⌕ Zoom</span><span>↻ 360°</span></span></div>
+  </div>
+
+  <aside class="buy" aria-label="Saba ring, add to bag">
+    <div class="top label"><span>N°01 <span style="opacity:.5">/ 07</span></span><span>Agate rings</span></div>
+    <p class="eye label">For Him · Yemeni Agate</p>
+    <h1 class="display"><span class="up">Saba</span></h1>
+    <p class="mat">Natural Yemeni agate · 925 sterling silver</p>
+    <p class="desc">A warm, red-brown agate from Yemen, cut as a smooth cabochon and held by eleven hand-filed claws. Never two alike.</p>
+    <dl class="label"><div><dt>Stone</dt><dd>14 × 10 mm</dd></div><div><dt>Weight</dt><dd>9.2 g</dd></div><div><dt>Carat</dt><dd>6.1 ct</dd></div></dl>
+
+    <div class="cert">
+      <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      <span><b>Natural · Untreated</b> · MT Lab · Certificate #48213</span>
+      <a class="label ulink" href="verify.html#48213">Verify →</a>
+    </div>
+
+    <div class="blk">
+      <div class="hd label"><span>Size</span><a class="ulink" href="#">Size guide</a></div>
+      <div class="sizes" id="sizes"><button>8</button><button class="on">9</button><button>10</button><button>11</button><button data-gift>Not sure · it's a gift</button></div>
+    </div>
+
+    <div class="blk">
+      <div class="opt"><a href="#studio"><span>✍</span><span>Add engraving <small>· preview it before you order</small></span></a><span class="label" id="engsum">+ SAR 45 →</span></div>
+      <div class="opt"><span>🎁 Gift wrap &amp; card <small>+ SAR 15</small></span><button class="sw2" id="wrap" aria-label="Gift wrap"></button></div>
+      <div class="opt"><span>🚚 Arrives <b style="font-weight:500">Tue, Dec 15</b> <small>· engraved: Tue, Dec 22</small></span><span class="label">Riyadh ▾</span></div>
+    </div>
+
+    <div class="cta">
+      <button class="pill ink" id="add"><span>Add to bag</span></button>
+      <span class="price" id="price">SAR 385</span>
+    </div>
+    <div class="small label"><a href="#">💬 Talk to us</a><span>↩ Free size adjust for gifts</span><a href="#">♡ Save</a></div>
+  </aside>
+</section>
+
+<!-- 2 · the story of this piece -->
+<section class="story">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" data-reveal>The story</p>
+      <h2 class="display" data-reveal style="--d:100ms;margin-top:20px"><span class="up">From the</span><br><span class="up">mountains of</span><br><em>Yemen</em></h2>
+      <p class="t" data-reveal style="--d:200ms">This agate was mined by hand in the highlands near Sana'a, where the stone has been cut for rings for more than a thousand years. Our silversmith in Riyadh shaped the setting around this one stone, so no two Saba rings are the same.</p>
+      <div class="facts label" data-reveal style="--d:300ms"><span>Origin<b>Yemen</b></span><span>Handmade in<b>Riyadh</b></span><span>Hours at the bench<b>14</b></span></div>
+    </div>
+    <div class="pics" data-reveal style="--d:150ms">
+      <figure class="p1"><span class="label">The silversmith</span></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · engraving studio -->
+<section class="studio" id="studio">
+  <p class="eyebrow" data-reveal>Make it yours</p>
+  <h2 class="display" data-reveal style="--d:100ms;margin-top:18px"><span class="up">The engraving</span> <em>studio</em></h2>
+  <p class="sub" data-reveal style="--d:200ms">Type a name and watch it carved onto the stone, or hidden inside the band.</p>
+  <div class="ring" id="ring">
+    <img src="assets/rings/engrave-ring.jpg" alt="Saba ring with a live engraving preview">
+    <div class="sweep" id="sweep"></div>
+    <div class="eng"><span id="ev">فهد</span></div>
+    <div class="band"><span id="bv">فهد</span></div>
+    <span class="rot label">Live preview · carved on the stone</span>
+  </div>
+  <div class="glass">
+    <div class="seg" id="place"><button class="on" data-p="stone">On the stone</button><button data-p="band">Inside the band</button></div>
+    <div class="nm"><input id="nm" maxlength="14" placeholder="Your name · فهد" autocomplete="off"><span class="label" id="cnt">0 / 14</span></div>
+    <div class="fonts" id="fonts"><button class="on" data-k="thu">Thuluth</button><button data-k="mod">Modern</button><button data-k="eng">English</button></div>
+    <button class="pill coral" id="confirm">Confirm · + SAR 45</button>
+  </div>
+  <div class="warn label"><span><b>⚠ Engraved pieces can't be returned</b></span><span>You'll see this exact preview again before you pay</span><span>Ready in 7 days</span></div>
+</section>
+
+<!-- 4 · the sheet rises: trust · specifications · complete the look -->
+<main class="sheet det on-bone" style="margin-top:-56px">
+  <div class="wrap">
+    <div class="trust" data-reveal>
+      <div><p class="display"><em>Natural</em></p><span class="label">Stones, never synthetic</span></div>
+      <div><p class="display"><em>Certified</em></p><span class="label">By an accredited lab</span></div>
+      <div><p class="display"><em>Wrapped</em></p><span class="label">Luxury packaging</span></div>
+      <div><p class="display"><em>Adjusted</em></p><span class="label">Free size change</span></div>
+    </div>
+
+    <div class="specs">
+      <div><p class="eyebrow" data-reveal>Details &amp; policies</p><h2 class="display" data-reveal style="margin-top:16px"><span class="up">The</span> <em>fine print</em></h2></div>
+      <div class="acc" data-reveal>
+        <details open><summary>Specifications</summary><div class="in"><table>
+          <tr><td>Stone</td><td>Yemeni agate (red-brown) · Yemen · natural, untreated · 6.1 ct</td></tr>
+          <tr><td>Metal</td><td>925 silver · hallmarked · 9.2 g</td></tr>
+          <tr><td>Dimensions</td><td>Stone 14 × 10 mm · band 6 mm</td></tr>
+          <tr><td>Craft</td><td>Handmade · 7–10 days if engraved</td></tr>
+          <tr><td>Certificate</td><td>MT Lab · included free · #48213</td></tr></table></div></details>
+        <details><summary>Shipping &amp; delivery</summary><div class="in">Free delivery across Saudi Arabia. Riyadh in 1–2 days, other cities in 2–4 days. Engraved pieces leave the workshop after 7 days.</div></details>
+        <details><summary>Returns &amp; size adjustment</summary><div class="in">Return within 14 days in original condition. Engraved pieces can't be returned. Bought it as a gift? We adjust the size for free.</div></details>
+        <details><summary>Care for your silver &amp; stone</summary><div class="in">Keep away from perfume and water. Wipe with the soft cloth in your box. Store in the pouch to stop the silver darkening.</div></details>
+        <details><summary>Natural vs treated vs synthetic</summary><div class="in"><b>Natural</b>: as the earth made it, only cut and polished. <b>Treated</b>: a real stone with its colour improved by heat or dye. <b>Synthetic</b>: made in a lab. Every certificate says which one you have.</div></details>
+      </div>
+    </div>
+
+    <div class="look">
+      <div class="head"><div><p class="eyebrow" data-reveal>Complete the look</p><h2 class="display" data-reveal style="margin-top:16px"><span class="up">Worn</span> <em>together</em></h2></div><a class="label ulink" href="shop.html">See all agate →</a></div>
+      <ul>
+        <li class="tile" data-reveal><a href="#"><figure><img src="assets/rings/old/red-agate.jpg" alt="Ember ring"><span class="n label">Same stone family</span></figure></a><div class="cap"><h3><span style="text-transform:uppercase">Ember</span></h3><span class="price">SAR 420</span></div><p class="spec label">Red agate · 925 silver</p></li>
+        <li class="tile" data-reveal style="--d:100ms"><a href="#"><figure><img src="assets/coll-her.jpg" alt="Coral pendant for her"><span class="n label">For her</span></figure></a><div class="cap"><h3><span style="text-transform:uppercase">Marea</span> <em>pendant</em></h3><span class="price">SAR 510</span></div><p class="spec label">Coral · 925 silver · 45 cm</p></li>
+        <li class="tile" data-reveal style="--d:200ms"><a href="#"><figure><img src="assets/gift-closed.jpg" alt="Marjan gift box"><span class="n label">Gift box</span></figure></a><div class="cap"><h3><span style="text-transform:uppercase">The</span> <em>box</em></h3><span class="price">SAR 15</span></div><p class="spec label">Navy velvet · handwritten card</p></li>
+      </ul>
+      <div class="setbar" data-reveal>
+        <div style="display:flex;align-items:center;gap:20px"><div class="iv-dots" style="display:flex"><i style="width:56px;height:56px;border-radius:50%;background:url('assets/rings/old/yemeni-agate.jpg') center/150%;box-shadow:0 0 0 2px var(--navy)"></i><i style="width:56px;height:56px;border-radius:50%;margin-left:-16px;background:url('assets/coll-her.jpg') center/150%;box-shadow:0 0 0 2px var(--navy)"></i></div>
+          <div><p class="label">His &amp; hers · save SAR 60</p><p class="display" style="margin-top:6px">Saba <em>&amp; Marea</em></p></div></div>
+        <div style="display:flex;align-items:center;gap:22px"><p class="display" style="font-size:34px">SAR 835</p><a class="pill bone" href="#">Add the set</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="big" aria-hidden="true">MARJAN</p>
+    <div class="cols">
+      <div><p style="line-height:1.8;margin:0">Natural gemstones in hand-made silver.<br>Riyadh, Saudi Arabia.</p></div>
+      <div><h5>Shop</h5><a href="#">Her</a><a href="#">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a></div>
+      <div><h5>Help</h5><a href="#">Size guide</a><a href="#">Shipping</a><a href="#">Returns</a><a class="verify" href="verify.html">Verify a certificate</a></div>
+      <div><h5>About</h5><a href="#">Our story</a><a href="#">Craft</a><a href="#">Contact</a></div>
+      <div><h5>Stay close</h5><input placeholder="Your email"><p style="font-size:12px;margin-top:12px">New stones, before anyone else.</p></div>
+    </div>
+    <div class="bottom label"><span>© 2026 Marjan · concept project by Najla</span><span>Mada · Apple Pay · Tabby · Tamara</span></div>
+  </div>
+</footer>
+
+<div class="toast label" id="toast"><span class="pill-dot" style="width:6px;height:6px;border-radius:50%;background:var(--aqua)"></span><span id="tmsg">Added to bag</span><a href="checkout.html">Checkout →</a></div>
+
+<script>
+try{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el)});
+  var bag=[];try{bag=JSON.parse(localStorage.getItem('marjanBag')||'[]')}catch(e){}
+  var bagn=document.getElementById('bagn');bagn.textContent=bag.length;
+
+  // gallery (the on-hand view hides itself until assets/saba-hand.jpg exists)
+  var hi=document.querySelector('#stage img[data-hand]');function noHand(){hi.remove();var hb=document.querySelector('#thumbs [data-hand]');if(hb)hb.remove();bindGal()}
+  if(hi.complete&&!hi.naturalWidth)setTimeout(noHand,0);else hi.addEventListener('error',noHand);
+  function bindGal(){var imgs=document.querySelectorAll('#stage img'),tb=document.querySelectorAll('#thumbs button');
+  tb.forEach(function(b,i){b.onclick=function(){tb.forEach(function(x,j){x.classList.toggle('on',j===i);imgs[j].classList.toggle('on',j===i)})}})}
+  bindGal();
+
+  // buy panel state
+  var st={size:'9',wrap:false,eng:'',font:'thu',place:'stone'};
+  function price(){return 385+(st.wrap?15:0)+(st.eng?45:0)}
+  function upd(){document.getElementById('price').textContent='SAR '+price();
+    document.getElementById('engsum').textContent=st.eng?('«'+st.eng+'» · '+(st.place==='band'?'in band':'on stone')+' ✓'):'+ SAR 45 →'}
+  document.querySelectorAll('#sizes button').forEach(function(b){b.onclick=function(){document.querySelector('#sizes .on').classList.remove('on');b.classList.add('on');st.size=b.dataset.gift!==undefined?'gift (we\'ll help)':b.textContent}});
+  var wrap=document.getElementById('wrap');wrap.onclick=function(){st.wrap=!st.wrap;wrap.classList.toggle('on',st.wrap);upd()};
+
+  // engraving studio
+  var FONTS={thu:"'Diwan Thuluth',serif",mod:"'SF Arabic','Geeza Pro',sans-serif",eng:"'Snell Roundhand',cursive"};
+  var SIZE={thu:'5.6cqw',mod:'4.6cqw',eng:'4.4cqw'};
+  var studio=document.getElementById('studio'),nm=document.getElementById('nm'),ev=document.getElementById('ev'),bv=document.getElementById('bv'),cnt=document.getElementById('cnt'),sweep=document.getElementById('sweep');
+  function draw(){var v=nm.value.trim()||'فهد';ev.textContent=bv.textContent=v;ev.style.fontFamily=bv.style.fontFamily=FONTS[st.font];ev.style.fontSize=SIZE[st.font];bv.style.fontSize='2.2cqw';cnt.textContent=nm.value.length+' / 14'}
+  nm.oninput=function(){draw();sweep.classList.remove('go');void sweep.offsetWidth;sweep.classList.add('go')};
+  document.querySelectorAll('#fonts button').forEach(function(b){b.onclick=function(){document.querySelector('#fonts .on').classList.remove('on');b.classList.add('on');st.font=b.dataset.k;draw()}});
+  document.querySelectorAll('#place button').forEach(function(b){b.onclick=function(){document.querySelector('#place .on').classList.remove('on');b.classList.add('on');st.place=b.dataset.p;studio.classList.toggle('inband',st.place==='band')}});
+  draw();
+
+  var toast=document.getElementById('toast'),tt;
+  function show(m){document.getElementById('tmsg').textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3200)}
+  function add(){var it={id:'saba',name:'Saba',stone:'Yemeni agate',size:st.size,eng:st.eng,place:st.place,font:st.font,wrap:st.wrap,price:385,img:'assets/rings/old/yemeni-agate.jpg'};
+    var k=bag.findIndex(function(x){return x.id==='saba'}),had=k>=0;if(had)bag[k]=it;else bag.push(it);
+    try{localStorage.setItem('marjanBag',JSON.stringify(bag))}catch(e){}bagn.textContent=bag.length;return had}
+  document.getElementById('add').onclick=function(){var had=add();show('Saba · size '+st.size+(st.eng?' · «'+st.eng+'»':'')+(had?' · updated in your bag':' · added to bag'))};
+  document.getElementById('confirm').onclick=function(){var v=nm.value.trim();if(!v){nm.closest('.nm').classList.add('bad');nm.placeholder='Type the name first';nm.focus();setTimeout(function(){nm.closest('.nm').classList.remove('bad')},900);return}st.eng=v;upd();var had=add();show('Saba with «'+st.eng+'»'+(had?' · updated in your bag':' · added to bag'))};
+  upd();
+}catch(e){console.error(e)}
+</script>
+<script src="assets/marjan-proto.js"></script>
+</body></html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your order · MARJAN</title>
+<meta name="description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:title" content="Your order · MARJAN">
+<meta property="og:description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:image" content="assets/hero/F2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/marjan-pages.css">
+<style>
+.cfilm{position:relative;padding:150px 0 calc(14vh + 70px);background:radial-gradient(70% 90% at 80% 0%,#10284a,var(--night) 70%);overflow:hidden}
+.cfilm .wrap{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.cfilm .display{font-size:clamp(70px,8.6vw,150px)}
+.cfilm .arr{text-align:right}
+.cfilm .arr .label{color:rgba(233,238,245,.6)}
+.cfilm .arr .display{font-size:clamp(44px,4.4vw,76px);margin-top:10px}
+.cfilm .arr small{display:block;margin-top:12px;color:#b8c4d3;font-size:13px}
+.lock{display:inline-flex;align-items:center;gap:8px;color:rgba(233,238,245,.6);margin-bottom:22px}
+
+.co{margin-top:-14vh;padding:clamp(56px,8vh,96px) 0 120px}
+.co .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(30px,4vw,70px);align-items:start}
+.step{padding:34px 0;border-top:1px solid var(--iline)}
+.step:first-child{border-top:0;padding-top:0}
+.step .hd{display:flex;align-items:baseline;gap:18px;margin-bottom:22px}
+.step .hd .label{color:rgba(11,27,51,.66)}
+.step h2{font-size:clamp(38px,3.4vw,56px)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld .label{color:rgba(11,27,51,.66)}
+.fld input,.fld select{height:48px;border:0;border-bottom:1px solid rgba(11,27,51,.5);background:none;font-family:var(--serif);font-size:20px;color:var(--navy);outline:0;padding:0;border-radius:0;-webkit-appearance:none}
+.fld input:focus{border-color:var(--coral)}
+.fld.full{grid-column:span 2}
+.date{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding:16px 20px;border-radius:16px;background:var(--bone2);font-size:13.5px}
+.date b{font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;border-radius:999px;border:1px solid rgba(11,27,51,.5);background:none;font-size:13.5px;color:var(--navy);transition:.3s}
+.chip small{color:rgba(11,27,51,.66);font-size:12px}
+.chip:hover{border-color:var(--navy)}
+.chip.on{background:var(--navy);color:var(--bone);border-color:var(--navy)}.chip.on small{color:rgba(236,232,226,.6)}
+.chip i{width:14px;height:14px;border-radius:50%;border:1px solid currentColor;opacity:.6}
+.chip.on i{background:var(--aqua);border-color:var(--aqua);opacity:1}
+.msg{display:none;margin-top:16px}.msg.on{display:block}
+.msg textarea{width:100%;height:90px;border:1px solid rgba(11,27,51,.5);border-radius:16px;background:none;padding:14px 16px;font-family:var(--serif);font-size:18px;color:var(--navy);resize:none;outline:0}
+.pay{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.pay button{height:64px;border-radius:16px;border:1px solid rgba(11,27,51,.5);background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:500;color:var(--navy);transition:.3s}
+.pay button small{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(11,27,51,.66);font-weight:400}
+.pay button.on{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:#fff}
+
+/* order: dark drawer card, sticky */
+.order{position:sticky;top:96px;border-radius:28px;background:var(--navy);color:var(--bone);padding:30px 30px 26px}
+.order .top{display:flex;justify-content:space-between;color:rgba(236,232,226,.62)}
+.item{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:start;padding:22px 0;border-bottom:1px solid rgba(236,232,226,.12)}
+.item figure{margin:0;aspect-ratio:4/5;border-radius:14px;background-size:cover;background-position:center}
+.item .display{font-size:30px;line-height:1}
+.item p{margin:6px 0 0;font-size:12.5px;color:rgba(236,232,226,.6);line-height:1.6}
+.item .eng{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:var(--aqua)}
+.item .pr{font-family:var(--serif);font-size:20px}
+.prev{display:none;margin-top:12px;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:1468/1404;container-type:inline-size;background:#0a1528}
+.prev.on{display:block}
+.prev img{position:absolute;inset:0;width:100%;height:100%}
+.prev span{position:absolute;left:43.6%;top:37.4%;transform:translate(-50%,-50%) rotate(-8deg) skewX(-6deg);font-family:'Diwan Thuluth',serif;font-size:7cqw;color:rgba(250,226,196,.9);text-shadow:0 1px 0 rgba(90,0,0,.7);white-space:nowrap}
+.sum{margin:18px 0 0;display:grid;grid-template-columns:1fr auto;gap:10px;font-size:13.5px;color:rgba(236,232,226,.7)}
+.sum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;padding-top:18px;border-top:1px solid rgba(236,232,226,.12)}
+.tot .display{font-size:44px}
+.order .pill{width:100%;margin-top:22px;height:58px}
+.order .fine{display:flex;flex-direction:column;gap:8px;margin-top:18px;color:rgba(236,232,226,.62)}
+.done{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(5,11,22,.7);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:.5s var(--silk)}
+.done.on{opacity:1;pointer-events:auto}
+.done div{background:var(--bone);color:var(--navy);border-radius:28px;padding:50px 56px;text-align:center;max-width:520px}
+.done .display{font-size:64px}
+.done p{color:rgba(11,27,51,.66);line-height:1.7}
+@media (max-width:1000px){.co .wrap{grid-template-columns:1fr}.order{position:relative;top:0}.pay{grid-template-columns:repeat(3,1fr)}.cfilm .wrap{flex-direction:column;align-items:flex-start}.cfilm .arr{text-align:left}}
+
+@media (max-width:600px){
+  .co .wrap{grid-template-columns:minmax(0,1fr)}
+  .row2{grid-template-columns:minmax(0,1fr)}.fld.full{grid-column:auto}
+  .fld input,.fld select{width:100%;min-width:0}
+  .pay{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .chip{max-width:100%}
+  .date{flex-wrap:wrap;gap:8px}
+  .order{padding:24px 20px 22px;border-radius:22px}
+  .item{grid-template-columns:72px minmax(0,1fr) auto;gap:12px}
+  .tot .display{font-size:36px}
+  .cfilm{padding:120px 0 calc(8vh + 60px)}
+}
+
+/* prototype states: errors · loading · empty bag */
+.fld .err{font-style:normal;font-size:12.5px;line-height:1.4;color:#b93a27;min-height:0}
+.fld.bad input{border-bottom-color:#b93a27}
+.rm{display:block;margin-top:12px;background:none;border:0;padding:0;color:rgba(236,232,226,.62);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#paybtn.busy{opacity:.85;cursor:progress}
+.spin{display:inline-block;width:14px;height:14px;margin-right:10px;border-radius:50%;border:1.5px solid rgba(11,27,51,.25);border-top-color:var(--navy);animation:spin .8s linear infinite;vertical-align:-2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.emptybag{display:none;position:relative;z-index:5;background:var(--bone);color:var(--navy);border-radius:clamp(28px,4vw,64px) clamp(28px,4vw,64px) 0 0;padding:clamp(70px,12vh,130px) 0 clamp(90px,14vh,150px);text-align:center}
+.emptybag .display{font-size:clamp(44px,6vw,90px)}.emptybag p:not(.label){color:rgba(11,27,51,.66);margin:18px auto 30px;max-width:40ch;line-height:1.7}
+body.empty .emptybag{display:block}body.empty main.co{display:none}body.empty .cfilm .arr{visibility:hidden}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="logo" href="index.html">MARJAN</a>
+  <div class="menu"><span class="label" style="opacity:.7">🔒 Secure checkout</span></div>
+  <div class="icons"><a class="label" href="shop.html" style="font-size:10.5px">← Keep shopping</a></div>
+</nav>
+
+<header class="cfilm">
+  <div class="wrap">
+    <div>
+      <p class="label lock" data-reveal>One page · no surprises</p>
+      <h1 class="display"><span class="up" data-reveal>Your</span><br><em data-reveal style="--d:120ms">order</em></h1>
+    </div>
+    <div class="arr" data-reveal style="--d:240ms">
+      <p class="label">📅 Arrives</p>
+      <p class="display" id="arrive">Tue, Dec 22</p>
+      <small id="arrwhy">Engraved · 7 days at the bench + delivery to Riyadh</small>
+    </div>
+  </div>
+</header>
+
+<section class="emptybag"><div class="wrap"><p class="label" style="color:var(--aqua-d)">Your bag</p><h2 class="display" style="margin-top:14px"><span class="up">Nothing</span> <em>here yet</em></h2><p>Pick a stone first. Every piece shows its certificate before you pay.</p><a class="pill ink" href="shop.html">Shop agate rings</a></div></section>
+<main class="sheet co on-bone">
+  <div class="wrap">
+    <div>
+      <section class="step" data-reveal>
+        <div class="hd"><span class="label">01</span><h2 class="display"><span class="up">Delivery</span></h2></div>
+        <div class="row2">
+          <label class="fld"><span class="label">Full name</span><input id="fName" placeholder="Fahad Al-Qahtani" autocomplete="name"><em class="err" id="eName"></em></label>
+          <label class="fld"><span class="label">Mobile</span><input id="fMob" type="tel" inputmode="tel" autocomplete="tel" placeholder="05x xxx xxxx"><em class="err" id="eMob"></em></label>
+          <label class="fld"><span class="label">City</span><select><option>Riyadh</option><option>Jeddah</option><option>Dammam</option><option>Abha</option></select></label>
+          <label class="fld"><span class="label">District · street</span><input id="fAddr" placeholder="Al Malqa · King Fahd Rd" autocomplete="street-address"><em class="err" id="eAddr"></em></label>
+        </div>
+        <div class="date"><span>📅 Arrives <b>Tue, Dec 22</b> · shown before you pay</span><a class="label ulink" href="#" id="need">I need it by…</a></div>
+      </section>
+
+      <section class="step" data-reveal>
+        <div class="hd"><span class="label">02</span><h2 class="display"><span class="up">Is it a</span> <em>gift?</em></h2></div>
+        <div class="chips">
+          <button class="chip" data-g="wrap"><i></i>Gift wrap <small>+ SAR 15</small></button>
+          <button class="chip" data-g="card"><i></i>Card with your words <small>+ SAR 10</small></button>
+          <button class="chip" data-g="send"><i></i>Send straight to them</button>
+        </div>
+        <div class="msg" id="msg"><textarea placeholder="Your words, in your handwriting style…"></textarea></div>
+      </section>
+
+      <section class="step" data-reveal>
+        <div class="hd"><span class="label">03</span><h2 class="display"><span class="up">Payment</span></h2></div>
+        <div class="pay" id="pay">
+          <button class="on">Mada<small>Debit</small></button>
+          <button> Pay<small>Apple Pay</small></button>
+          <button>Tabby<small>4 payments</small></button>
+          <button>Tamara<small>Split</small></button>
+          <button>Card<small>Visa · MC</small></button>
+        </div>
+      </section>
+    </div>
+
+    <aside class="order" data-reveal style="--d:150ms">
+      <div class="top label"><span>Your bag</span><span id="cnt">1 piece</span></div>
+      <div id="items"></div>
+      <dl class="sum" id="sum"></dl>
+      <div class="tot"><span class="label" style="color:rgba(236,232,226,.62)">Total · VAT incl.</span><span class="display" id="tot">SAR 400</span></div>
+      <button class="pill bone" id="paybtn">Pay SAR 400</button>
+      <div class="fine label"><span>↩ Free size adjustment for gifts</span><span>🛡 Certificate ships with your piece</span></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="bottom label" style="margin-top:0"><span>© 2026 Marjan · concept project by Najla</span><span><a class="verify" href="verify.html" style="display:inline">Verify a certificate</a></span><span>Mada · Apple Pay · Tabby · Tamara</span></div>
+  </div>
+</footer>
+
+<div class="done" id="done"><div><p class="label" style="color:var(--aqua-d)">Order N° MJ-20418</p><p class="display" style="margin-top:12px"><span class="up">Thank</span> <em>you</em></p><p>Your piece is on the bench. You'll get the engraving photo before it ships, and its certificate number to verify any time.</p><p class="label" style="margin:6px 0 22px"><a class="ulink" href="verify.html#48213">Verify your certificate N° 48213 →</a></p><a class="pill ink" href="index.html" style="margin-top:14px">Back to Marjan</a></div></div>
+
+<script>
+try{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.08});
+  document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el)});
+
+  var bag=[];try{bag=JSON.parse(localStorage.getItem('marjanBag')||'[]')}catch(e){}
+  if(!bag.length&&location.hash==='#demo')bag=[{id:'saba',name:'Saba',stone:'Yemeni agate',size:"gift (we'll help)",eng:'Fahad',place:'stone',wrap:true,price:385,img:'assets/rings/old/yemeni-agate.jpg'}];
+  if(!bag.length){document.body.classList.add('empty')}
+  var gift={wrap:bag.some(function(b){return b.wrap}),card:false,send:false};
+  var items=document.getElementById('items');
+  items.innerHTML=bag.map(function(b,i){return '<div class="item"><figure style="background-image:url(\''+b.img+'\')"></figure><div><p class="label" style="margin:0;color:rgba(236,232,226,.62)">Ring</p><p class="display" style="margin-top:6px;color:var(--bone)"><span class="up">'+b.name+'</span></p><p>'+b.stone+' · Size: '+b.size+'</p>'+
+    (b.eng?'<a href="#" class="eng label" data-i="'+i+'">✍ «'+b.eng+'» '+(b.place==='band'?'in the band':'on the stone')+' · view preview</a><div class="prev" id="pv'+i+'"><img src="assets/rings/engrave-ring.jpg" alt="Engraving preview"><span>'+b.eng+'</span></div>':'')+
+    '<button class="rm label" data-i="'+i+'">Remove</button></div><span class="pr">'+b.price+'</span></div>'}).join('');
+  items.querySelectorAll('.rm').forEach(function(r){r.onclick=function(){bag.splice(+r.dataset.i,1);try{localStorage.setItem('marjanBag',JSON.stringify(bag))}catch(e){}location.reload()}});
+  items.querySelectorAll('.eng').forEach(function(a){a.onclick=function(e){e.preventDefault();document.getElementById('pv'+a.dataset.i).classList.toggle('on')}});
+  var hasEng=bag.some(function(b){return b.eng});
+  if(!hasEng){document.getElementById('arrive').textContent='Tue, Dec 15';document.getElementById('arrwhy').textContent='Ready to ship · delivery to Riyadh in 1–2 days'}
+  document.getElementById('cnt').textContent=bag.length+(bag.length>1?' pieces':' piece');
+
+  function total(){var s=0;bag.forEach(function(b){s+=b.price+(b.eng?45:0)});return s+(gift.wrap?15:0)+(gift.card?10:0)}
+  function render(){
+    var sub=bag.reduce(function(a,b){return a+b.price},0),eng=bag.filter(function(b){return b.eng}).length*45;
+    document.getElementById('sum').innerHTML='<dt>Pieces</dt><dd>'+sub+'</dd>'+(hasEng?'<dt>Engraving</dt><dd>'+eng+'</dd>':'')+'<dt>Shipping</dt><dd>Free</dd>'+(gift.wrap?'<dt>Gift wrap</dt><dd>15</dd>':'')+(gift.card?'<dt>Card</dt><dd>10</dd>':'');
+    var t=total();document.getElementById('tot').textContent='SAR '+t.toLocaleString('en');document.getElementById('paybtn').textContent='Pay SAR '+t.toLocaleString('en');
+    document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',!!gift[c.dataset.g])});
+    document.getElementById('msg').classList.toggle('on',gift.card)}
+  document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){gift[c.dataset.g]=!gift[c.dataset.g];render()}});
+  document.querySelectorAll('#pay button').forEach(function(b){b.onclick=function(){document.querySelector('#pay .on').classList.remove('on');b.classList.add('on')}});
+  var pb=document.getElementById('paybtn');
+  function chk(id,eid,ok,msg){var el=document.getElementById(id),er=document.getElementById(eid),v=el.value.trim(),good=ok(v);er.textContent=good?'':msg;el.closest('.fld').classList.toggle('bad',!good);return good}
+  function valid(){
+    var a=chk('fName','eName',function(v){return v.split(/\s+/).length>=2&&v.length>=5},'Add your first and last name, so the courier can find you.');
+    var b=chk('fMob','eMob',function(v){return /^(\+?966|0)?5\d{8}$/.test(v.replace(/[\s-]/g,''))},'A Saudi mobile, like 05x xxx xxxx. We send the delivery updates here.');
+    var c=chk('fAddr','eAddr',function(v){return v.length>=4},'Add the district and street.');
+    return a&&b&&c}
+  ['fName','fMob','fAddr'].forEach(function(id){document.getElementById(id).addEventListener('blur',function(){if(document.querySelector('.fld.bad'))valid()})});
+  pb.onclick=function(){
+    if(pb.classList.contains('busy'))return;
+    if(!valid()){var f=document.querySelector('.fld.bad input');f.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(function(){f.focus({preventScroll:true})},400);return}
+    pb.classList.add('busy');var txt=pb.textContent;pb.innerHTML='<i class="spin"></i>Confirming payment…';
+    setTimeout(function(){pb.classList.remove('busy');pb.textContent=txt;document.getElementById('done').classList.add('on');try{localStorage.removeItem('marjanBag')}catch(e){}},1700)};
+  document.getElementById('need').onclick=function(e){e.preventDefault();window.marjanNote&&marjanNote('<b>Need it sooner?</b> Engraving takes 7 days at the bench. Skip the engraving and it ships <b>Tue, Dec 15</b>, or message us and we\'ll try.')};
+  render();
+}catch(e){console.error(e)}
+</script>
+<script src="assets/marjan-proto.js"></script>
+</body></html>
