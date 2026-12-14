@@ -1,3 +1,6 @@
+/* Arabic engraving fonts, shipped with the site so every device shows the name (OFL, see fonts/OFL.txt) */
+@font-face{font-family:'Marjan Ruqaa';src:url(fonts/aref-ruqaa.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Marjan Kufi';src:url(fonts/reem-kufi.woff2) format('woff2');font-weight:400 700;font-display:swap}
 /* MARJAN · inner pages (Shop · Product · Checkout · Verify)
    NAÏADE pattern: night film on top, an ivory sheet rises over it with rounded top corners,
    display serif (UPPER + italic), mono micro labels, ink pill buttons with an aqua glint. */

@@ -155,7 +155,7 @@ try{
   function show(id){['idle','ok','no'].forEach(function(s){document.getElementById('s-'+s).classList.toggle('on',s===id)})}
   function check(v){v=(v||'').replace(/\D/g,'');if(!v)return;var c=DB[v];
     if(c){document.getElementById('okName').innerHTML='<span class="up">'+c.n[0]+'</span><br><em>'+c.n[1]+'</em>';
-      document.getElementById('okDl').innerHTML='<div><dt>Result</dt><dd>'+c.kind+'</dd></div><div><dt>Weight</dt><dd>'+c.ct+'</dd></div><div><dt>Size</dt><dd>'+c.size+'</dd></div><div><dt>Origin</dt><dd>'+c.origin+'</dd></div><div><dt>Lab</dt><dd>'+c.lab+'</dd></div><div><dt>Issued</dt><dd>'+c.date+'</dd></div>';
+      document.getElementById('okDl').innerHTML='<div><dt>Result</dt><dd>'+c.kind+'</dd></div><div><dt>Weight</dt><dd>'+c.ct+'</dd></div><div><dt>Size</dt><dd>'+c.size+'</dd></div><div><dt>Origin</dt><dd>'+c.origin+'</dd></div><div><dt>Lab</dt><dd>'+c.lab+'</dd></div><div><dt>Issued</dt><dd>'+c.date+'</dd></div><p style="grid-column:1/-1;margin:6px 0 0;font-size:12.5px;line-height:1.6;opacity:.75;text-transform:none;letter-spacing:0">MT Lab is an independent gem-testing lab in Riyadh. It tests every stone before it\'s set, and isn\'t paid per result.</p>';
       document.getElementById('okPiece').textContent=c.piece;document.getElementById('okImg').style.backgroundImage="url('"+c.img+"')";
       document.getElementById('okLink').href=c.link;document.getElementById('okNo').textContent='Certificate N° '+v;
       var pp=document.getElementById('paper');pp.querySelector('img').src=c.cert||'assets/certificate.jpg';pp.classList.toggle('html',!c.photo);

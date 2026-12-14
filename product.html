@@ -193,18 +193,18 @@
 
     <div class="cert">
       <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-      <span><b>Natural · Untreated</b> · MT Lab · Certificate #48213</span>
+      <span><b>Natural · Untreated</b> · MT Lab · Certificate #48213<small style="display:block;margin-top:4px;opacity:.75">MT Lab: an independent gem-testing lab in Riyadh. It tests every stone before it's set, and isn't paid per result.</small></span>
       <a class="label ulink" href="verify.html#48213">Verify →</a>
     </div>
 
     <div class="blk">
-      <div class="hd label"><span>Size</span><a class="ulink" href="#">Size guide</a></div>
+      <div class="hd label"><span>Size</span><a class="ulink" href="#" id="sizeguide">Size guide</a></div>
       <div class="sizes" id="sizes"><button>8</button><button class="on">9</button><button>10</button><button>11</button><button data-gift>Not sure · it's a gift</button></div>
     </div>
 
     <div class="blk">
       <div class="opt"><a href="#studio"><span>✍</span><span>Add engraving <small>· preview it before you order</small></span></a><span class="label" id="engsum">+ SAR 45 →</span></div>
-      <div class="opt"><span>🎁 Gift wrap &amp; card <small>+ SAR 15</small></span><button class="sw2" id="wrap" aria-label="Gift wrap"></button></div>
+      <div class="opt"><span>🎁 Gift wrap &amp; card <small>+ SAR 15 · both together</small></span><button class="sw2" id="wrap" aria-label="Gift wrap"></button></div>
       <div class="opt"><span>🚚 Arrives <b style="font-weight:500">Tue, Dec 15</b> <small>· engraved: Tue, Dec 22</small></span><span class="label">Riyadh ▾</span></div>
     </div>
 
@@ -212,6 +212,7 @@
       <button class="pill ink" id="add"><span>Add to bag</span></button>
       <span class="price" id="price">SAR 385</span>
     </div>
+    <p class="label" id="pbreak" style="margin:10px 0 0;opacity:.7">Ring 385 · free delivery</p>
     <div class="small label"><a href="#">💬 Talk to us</a><span>↩ Free size adjust for gifts</span><a href="#">♡ Save</a></div>
   </aside>
 </section>
@@ -235,7 +236,7 @@
 <section class="studio" id="studio">
   <p class="eyebrow" data-reveal>Make it yours</p>
   <h2 class="display" data-reveal style="--d:100ms;margin-top:18px"><span class="up">The engraving</span> <em>studio</em></h2>
-  <p class="sub" data-reveal style="--d:200ms">Type a name and watch it carved onto the stone, or hidden inside the band.</p>
+  <p class="sub" data-reveal style="--d:200ms">Type a name and watch it carved onto the stone, or hidden inside the band. <b style="font-weight:500">SAR 45, for one place: you pick the stone or the band.</b></p>
   <div class="ring" id="ring">
     <img src="assets/rings/engrave-ring.jpg" alt="Saba ring with a live engraving preview">
     <div class="sweep" id="sweep"></div>
@@ -267,8 +268,8 @@
       <div class="acc" data-reveal>
         <details open><summary>Specifications</summary><div class="in"><table>
           <tr><td>Stone</td><td>Yemeni agate (red-brown) · Yemen · natural, untreated · 6.1 ct</td></tr>
-          <tr><td>Metal</td><td>925 silver · hallmarked · 9.2 g</td></tr>
-          <tr><td>Dimensions</td><td>Stone 14 × 10 mm · band 6 mm</td></tr>
+          <tr><td>Metal</td><td>925 silver · hallmarked · 9.2 g with the stone (silver ≈ 8 g)</td></tr>
+          <tr><td>Dimensions</td><td>Stone 14 × 10 mm · band 6 mm wide, 1.8 mm thick</td></tr>
           <tr><td>Craft</td><td>Handmade · 7–10 days if engraved</td></tr>
           <tr><td>Certificate</td><td>MT Lab · included free · #48213</td></tr></table></div></details>
         <details><summary>Shipping &amp; delivery</summary><div class="in">Free delivery across Saudi Arabia. Riyadh in 1–2 days, other cities in 2–4 days. Engraved pieces leave the workshop after 7 days.</div></details>
@@ -328,12 +329,13 @@ try{
   var st={size:'9',wrap:false,eng:'',font:'thu',place:'stone'};
   function price(){return 385+(st.wrap?15:0)+(st.eng?45:0)}
   function upd(){document.getElementById('price').textContent='SAR '+price();
+    document.getElementById('pbreak').textContent='Ring 385'+(st.eng?' + engraving 45':'')+(st.wrap?' + gift wrap & card 15':'')+' · free delivery';
     document.getElementById('engsum').textContent=st.eng?('«'+st.eng+'» · '+(st.place==='band'?'in band':'on stone')+' ✓'):'+ SAR 45 →'}
   document.querySelectorAll('#sizes button').forEach(function(b){b.onclick=function(){document.querySelector('#sizes .on').classList.remove('on');b.classList.add('on');st.size=b.dataset.gift!==undefined?'gift (we\'ll help)':b.textContent}});
   var wrap=document.getElementById('wrap');wrap.onclick=function(){st.wrap=!st.wrap;wrap.classList.toggle('on',st.wrap);upd()};
 
   // engraving studio
-  var FONTS={thu:"'Diwan Thuluth',serif",mod:"'SF Arabic','Geeza Pro',sans-serif",eng:"'Snell Roundhand',cursive"};
+  var FONTS={thu:"'Diwan Thuluth','Marjan Ruqaa',serif",mod:"'SF Arabic','Geeza Pro','Marjan Kufi',sans-serif",eng:"'Snell Roundhand','Marjan Ruqaa',cursive"};
   var SIZE={thu:'5.6cqw',mod:'4.6cqw',eng:'4.4cqw'};
   var studio=document.getElementById('studio'),nm=document.getElementById('nm'),ev=document.getElementById('ev'),bv=document.getElementById('bv'),cnt=document.getElementById('cnt'),sweep=document.getElementById('sweep');
   function draw(){var v=nm.value.trim()||'فهد';ev.textContent=bv.textContent=v;ev.style.fontFamily=bv.style.fontFamily=FONTS[st.font];ev.style.fontSize=SIZE[st.font];bv.style.fontSize='2.2cqw';cnt.textContent=nm.value.length+' / 14'}
@@ -341,6 +343,7 @@ try{
   document.querySelectorAll('#fonts button').forEach(function(b){b.onclick=function(){document.querySelector('#fonts .on').classList.remove('on');b.classList.add('on');st.font=b.dataset.k;draw()}});
   document.querySelectorAll('#place button').forEach(function(b){b.onclick=function(){document.querySelector('#place .on').classList.remove('on');b.classList.add('on');st.place=b.dataset.p;studio.classList.toggle('inband',st.place==='band')}});
   draw();
+  document.getElementById('sizeguide').onclick=function(e){e.preventDefault();window.marjanNote&&marjanNote('<b>Find your size in a minute.</b> Wrap a strip of paper around your finger, mark where it meets, and measure it in mm. <b>57 mm = 8 · 59.5 = 9 · 62 = 10 · 64.5 = 11.</b> A gift? Pick «Not sure», and we adjust the size for free.')};
 
   var toast=document.getElementById('toast'),tt;
   function show(m){document.getElementById('tmsg').textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3200)}

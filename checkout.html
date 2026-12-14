@@ -59,7 +59,7 @@
 .prev{display:none;margin-top:12px;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:1468/1404;container-type:inline-size;background:#0a1528}
 .prev.on{display:block}
 .prev img{position:absolute;inset:0;width:100%;height:100%}
-.prev span{position:absolute;left:43.6%;top:37.4%;transform:translate(-50%,-50%) rotate(-8deg) skewX(-6deg);font-family:'Diwan Thuluth',serif;font-size:7cqw;color:rgba(250,226,196,.9);text-shadow:0 1px 0 rgba(90,0,0,.7);white-space:nowrap}
+.prev span{position:absolute;left:43.6%;top:37.4%;transform:translate(-50%,-50%) rotate(-8deg) skewX(-6deg);font-family:'Diwan Thuluth','Marjan Ruqaa',serif;font-size:7cqw;color:rgba(250,226,196,.9);text-shadow:0 1px 0 rgba(90,0,0,.7);white-space:nowrap}
 .sum{margin:18px 0 0;display:grid;grid-template-columns:1fr auto;gap:10px;font-size:13.5px;color:rgba(236,232,226,.7)}
 .sum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
 .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;padding-top:18px;border-top:1px solid rgba(236,232,226,.12)}
@@ -96,6 +96,21 @@
 .emptybag{display:none;position:relative;z-index:5;background:var(--bone);color:var(--navy);border-radius:clamp(28px,4vw,64px) clamp(28px,4vw,64px) 0 0;padding:clamp(70px,12vh,130px) 0 clamp(90px,14vh,150px);text-align:center}
 .emptybag .display{font-size:clamp(44px,6vw,90px)}.emptybag p:not(.label){color:rgba(11,27,51,.66);margin:18px auto 30px;max-width:40ch;line-height:1.7}
 body.empty .emptybag{display:block}body.empty main.co{display:none}body.empty .cfilm .arr{visibility:hidden}
+/* Moyasar test payment sheet */
+.psheet{position:fixed;inset:0;z-index:85;display:grid;place-items:center;padding:20px;background:rgba(5,11,22,.7);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:.4s var(--silk)}
+.psheet.on{opacity:1;pointer-events:auto}
+.psheet>div{position:relative;width:min(460px,100%);max-height:calc(100dvh - 40px);overflow:auto;background:var(--bone);color:var(--navy);border-radius:28px;padding:34px 30px 26px}
+.psheet .x{position:absolute;top:16px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(11,27,51,.5);background:none;color:var(--navy);font-size:18px;cursor:pointer}
+.psheet .display{font-size:44px;margin:8px 0 4px}
+.psheet .test{margin:14px 0 18px;padding:12px 14px;border-radius:14px;background:var(--bone2);font-size:12.5px;line-height:1.7;color:rgba(11,27,51,.78)}
+.psheet .test code{font-family:var(--mono);font-size:12px;color:var(--navy)}
+.psheet .mysr-form{min-height:120px}
+.psheet .mysr-form .mysr-form-button{background:var(--navy)!important;border-radius:999px!important;height:54px}
+.psheet .mysr-form .mysr-form-button:hover{background:#13294a!important}
+.psheet .mysr-form input:focus{border-color:var(--coral)!important;box-shadow:none!important}
+.psheet .nofail{font-size:12.5px;color:rgba(11,27,51,.66);line-height:1.6}
+.done .pid{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:rgba(11,27,51,.66);word-break:break-all}
+@media (max-width:600px){.psheet>div{padding:28px 20px 22px;border-radius:22px}.psheet .display{font-size:36px}}
 </style>
 </head>
 <body>
@@ -139,8 +154,7 @@ body.empty .emptybag{display:block}body.empty main.co{display:none}body.empty .c
       <section class="step" data-reveal>
         <div class="hd"><span class="label">02</span><h2 class="display"><span class="up">Is it a</span> <em>gift?</em></h2></div>
         <div class="chips">
-          <button class="chip" data-g="wrap"><i></i>Gift wrap <small>+ SAR 15</small></button>
-          <button class="chip" data-g="card"><i></i>Card with your words <small>+ SAR 10</small></button>
+          <button class="chip" data-g="wrap"><i></i>Gift wrap &amp; card with your words <small>+ SAR 15</small></button>
           <button class="chip" data-g="send"><i></i>Send straight to them</button>
         </div>
         <div class="msg" id="msg"><textarea placeholder="Your words, in your handwriting style…"></textarea></div>
@@ -175,7 +189,15 @@ body.empty .emptybag{display:block}body.empty main.co{display:none}body.empty .c
   </div>
 </footer>
 
-<div class="done" id="done"><div><p class="label" style="color:var(--aqua-d)">Order N° MJ-20418</p><p class="display" style="margin-top:12px"><span class="up">Thank</span> <em>you</em></p><p>Your piece is on the bench. You'll get the engraving photo before it ships, and its certificate number to verify any time.</p><p class="label" style="margin:6px 0 22px"><a class="ulink" href="verify.html#48213">Verify your certificate N° 48213 →</a></p><a class="pill ink" href="index.html" style="margin-top:14px">Back to Marjan</a></div></div>
+<div class="psheet" id="psheet" role="dialog" aria-modal="true" aria-labelledby="pshT"><div>
+  <button class="x" id="pshX" aria-label="Close">✕</button>
+  <p class="label" style="color:var(--aqua-d)">🔒 Secure payment · Moyasar</p>
+  <p class="display" id="pshT">SAR 400</p>
+  <p class="test"><b>Test mode, no real money.</b> Card <code>4111 1111 1111 1111</code> · any future date · CVC <code>123</code> · any two-word name. Mada: <code>4201 3201 1111 1010</code></p>
+  <div class="mysr-form"></div>
+  <p class="nofail" id="pshErr" hidden>The payment form didn't load. Check your connection and try again.</p>
+</div></div>
+<div class="done" id="done"><div><p class="label" style="color:var(--aqua-d)" id="doneNo">Order N° MJ-20418</p><p class="display" style="margin-top:12px"><span class="up">Thank</span> <em>you</em></p><p>Your piece is on the bench. You'll get the engraving photo before it ships, and its certificate number to verify any time.</p><p class="pid" id="donePid"></p><p class="label" style="margin:6px 0 22px"><a class="ulink" href="verify.html#48213">Verify your certificate N° 48213 →</a></p><a class="pill ink" href="index.html" style="margin-top:14px">Back to Marjan</a></div></div>
 
 <script>
 try{
@@ -196,13 +218,13 @@ try{
   if(!hasEng){document.getElementById('arrive').textContent='Tue, Dec 15';document.getElementById('arrwhy').textContent='Ready to ship · delivery to Riyadh in 1–2 days'}
   document.getElementById('cnt').textContent=bag.length+(bag.length>1?' pieces':' piece');
 
-  function total(){var s=0;bag.forEach(function(b){s+=b.price+(b.eng?45:0)});return s+(gift.wrap?15:0)+(gift.card?10:0)}
+  function total(){var s=0;bag.forEach(function(b){s+=b.price+(b.eng?45:0)});return s+(gift.wrap?15:0)}
   function render(){
     var sub=bag.reduce(function(a,b){return a+b.price},0),eng=bag.filter(function(b){return b.eng}).length*45;
-    document.getElementById('sum').innerHTML='<dt>Pieces</dt><dd>'+sub+'</dd>'+(hasEng?'<dt>Engraving</dt><dd>'+eng+'</dd>':'')+'<dt>Shipping</dt><dd>Free</dd>'+(gift.wrap?'<dt>Gift wrap</dt><dd>15</dd>':'')+(gift.card?'<dt>Card</dt><dd>10</dd>':'');
+    document.getElementById('sum').innerHTML='<dt>Pieces</dt><dd>'+sub+'</dd>'+(hasEng?'<dt>Engraving</dt><dd>'+eng+'</dd>':'')+'<dt>Shipping</dt><dd>Free</dd>'+(gift.wrap?'<dt>Gift wrap &amp; card</dt><dd>15</dd>':'');
     var t=total();document.getElementById('tot').textContent='SAR '+t.toLocaleString('en');document.getElementById('paybtn').textContent='Pay SAR '+t.toLocaleString('en');
     document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',!!gift[c.dataset.g])});
-    document.getElementById('msg').classList.toggle('on',gift.card)}
+    document.getElementById('msg').classList.toggle('on',gift.wrap)}
   document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){gift[c.dataset.g]=!gift[c.dataset.g];render()}});
   document.querySelectorAll('#pay button').forEach(function(b){b.onclick=function(){document.querySelector('#pay .on').classList.remove('on');b.classList.add('on')}});
   var pb=document.getElementById('paybtn');
@@ -216,8 +238,57 @@ try{
   pb.onclick=function(){
     if(pb.classList.contains('busy'))return;
     if(!valid()){var f=document.querySelector('.fld.bad input');f.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(function(){f.focus({preventScroll:true})},400);return}
+    var m=document.querySelector('#pay .on small'),mt=m?m.textContent:'';
+    if(/Apple|4 payments|Split/.test(mt)&&window.marjanNote)marjanNote('<b>In this demo</b> you pay by card: Mada, Visa or Mastercard.');
+    if(LOCAL){openPay();return}
     pb.classList.add('busy');var txt=pb.textContent;pb.innerHTML='<i class="spin"></i>Confirming payment…';
     setTimeout(function(){pb.classList.remove('busy');pb.textContent=txt;document.getElementById('done').classList.add('on');try{localStorage.removeItem('marjanBag')}catch(e){}},1700)};
+  /* Moyasar test payment (publishable test key only; never a secret key here) */
+  /* Moyasar test payment runs only on this computer (localhost). The published site keeps the simulated payment. */
+  var LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  if(LOCAL){var mcss=document.createElement('link');mcss.rel='stylesheet';mcss.href='https://cdn.moyasar.com/mpf/1.19.0/moyasar.css';document.head.appendChild(mcss);var mjs=document.createElement('script');mjs.src='https://cdn.moyasar.com/mpf/1.19.0/moyasar.js';document.head.appendChild(mjs)}
+  var MOYASAR_PK='pk_test_UFS97ne9xrK4p8t51myKxByrQTBdwizK2Gaft7Bk';
+  var sheet=document.getElementById('psheet'),inited=false;
+  function closePay(){sheet.classList.remove('on');pb.focus()}
+  document.getElementById('pshX').onclick=closePay;
+  sheet.addEventListener('click',function(e){if(e.target===sheet)closePay()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('on'))closePay()});
+  function openPay(){
+    var t=total(),no='MJ-'+String(Date.now()).slice(-5);
+    document.getElementById('pshT').textContent='SAR '+t.toLocaleString('en');
+    sheet.classList.add('on');
+    if(inited)return;
+    if(!window.Moyasar){document.getElementById('pshErr').hidden=false;return}
+    inited=true;
+    try{sessionStorage.setItem('marjanOrder',JSON.stringify({no:no,total:t,f:['fName','fMob','fAddr'].map(function(i){return document.getElementById(i).value})}))}catch(e){}
+    Moyasar.init({
+      element:'.mysr-form',
+      amount:t*100,
+      currency:'SAR',
+      description:'Marjan order '+no+' (test)',
+      publishable_api_key:MOYASAR_PK,
+      callback_url:location.origin+location.pathname,
+      methods:['creditcard'],
+      supported_networks:['mada','visa','mastercard'],
+      language:'en',
+      metadata:{order_no:no,name:document.getElementById('fName').value.trim()}
+    });
+  }
+  /* back from Moyasar: ?id=…&status=paid|failed&message=… */
+  var q=new URLSearchParams(location.search);
+  if(q.get('id')&&q.get('status')){
+    var od={};try{od=JSON.parse(sessionStorage.getItem('marjanOrder')||'{}')}catch(e){}
+    history.replaceState(null,'',location.pathname);
+    if(q.get('status')==='paid'){
+      try{localStorage.removeItem('marjanBag');sessionStorage.removeItem('marjanOrder')}catch(e){}
+      if(od.no)document.getElementById('doneNo').textContent='Order N° '+od.no+' · paid (test)';
+      document.getElementById('donePid').textContent='Payment '+q.get('id');
+      document.getElementById('done').classList.add('on');
+    }else{
+      if(od.f)['fName','fMob','fAddr'].forEach(function(i,k){document.getElementById(i).value=od.f[k]||''});
+      setTimeout(function(){window.marjanNote&&marjanNote('<b>The card was declined.</b> Nothing was charged. Your bag and details are still here, try another card.')},600);
+    }
+  }
   document.getElementById('need').onclick=function(e){e.preventDefault();window.marjanNote&&marjanNote('<b>Need it sooner?</b> Engraving takes 7 days at the bench. Skip the engraving and it ships <b>Tue, Dec 15</b>, or message us and we\'ll try.')};
   render();
 }catch(e){console.error(e)}

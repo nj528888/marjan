@@ -44,6 +44,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .menu a:hover{color:#fff}
 .icons{display:flex;gap:22px;align-items:center;font-size:12px;letter-spacing:.14em;color:#c3cdd9}
 .icons svg{width:19px;height:19px;stroke:#dfe6ee;fill:none;stroke-width:1.3}
+.navshop{display:inline-flex;align-items:center;height:34px;padding:0 16px;border:1px solid rgba(233,238,245,.5);border-radius:999px;color:#fff;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;transition:.3s}.navshop:hover{background:#fff;color:#0b1b33}
+@media (max-width:760px){.navshop{height:30px;padding:0 12px;font-size:9.5px}}
 
 /* 1 HERO */
 .hero{height:100vh;min-height:820px;overflow:hidden;background:radial-gradient(70% 70% at 70% 40%,#163861 0%,#0b1b33 45%,#050b16 100%)}
@@ -198,7 +200,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .closing .in{position:relative}
 .word{font-family:var(--serif);font-size:150px;letter-spacing:.38em;margin-right:-.38em;line-height:1;text-shadow:0 0 50px rgba(95,211,224,.25)}
 .lightline{width:220px;height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,var(--aqua),transparent)}
-.ar{font-family:"Diwan Thuluth";font-size:70px;color:var(--silver);direction:rtl;line-height:1.2}
+.ar{font-family:"Diwan Thuluth","Marjan Ruqaa";font-size:70px;color:var(--silver);direction:rtl;line-height:1.2}
 .closing .tag{font-family:var(--serif);font-style:italic;font-size:22px;color:#b8c4d3;margin:30px 0 44px}
 
 /* FOOTER */
@@ -320,7 +322,7 @@ html.qa .stick{position:relative;height:900px}
 .yours2 .fi{display:flex;align-items:center;border:1px solid rgba(233,238,245,.16);border-radius:8px;background:rgba(3,8,18,.45);padding:0 14px;height:48px}
 .yours2 .fi input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:17px;font-family:var(--sans)}
 .yours2 .fi input::placeholder{color:#8696aa}
-.yours2 .fi span{font-family:'Diwan Thuluth',serif;font-size:20px;color:#d8c49a}
+.yours2 .fi span{font-family:'Diwan Thuluth','Marjan Ruqaa',serif;font-size:20px;color:#d8c49a}
 .yours2 .row{margin-top:26px}.row.inl{display:flex;align-items:center;gap:16px;margin-top:20px}
 .yours2 .rl{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#a9b6c6;margin-bottom:12px}.row.inl .rl{margin:0}
 .yours2 .scr4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -688,6 +690,7 @@ footer .bottom{flex-direction:column;gap:8px;margin-top:40px}
   <a class="logo" href="#top">MARJAN</a>
   <div class="menu"><a href="#">Her</a><a href="shop.html">Him</a><a href="#">Gifts</a><a href="#">Gemstones</a><a href="#">Our Story</a></div>
   <div class="icons">
+    <a class="navshop" href="shop.html">Shop rings</a>
     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
     <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>
     <a href="checkout.html" aria-label="Bag" style="position:relative;display:flex"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><b data-bagn style="position:absolute;top:-6px;right:-9px;font-size:9px;font-weight:400"></b></a>
@@ -952,7 +955,7 @@ try{
   addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY});
   (function loop(){var nx=fx+(mx-fx)*.14;vx=nx-fx;fx=nx;fy+=(my-fy)*.14;cf.style.transform='translate('+(fx+40)+'px,'+(fy-190)+'px) rotate('+Math.max(-8,Math.min(8,vx*.4))+'deg)';requestAnimationFrame(loop)})();
 
-  var FONTS={thu:["'Diwan Thuluth'",2.1,0],mod:["'SF Arabic','Geeza Pro'",1,0],eng:["'Snell Roundhand'",1.1,1],diw:["Farisi",1.7,0]};
+  var FONTS={thu:["'Diwan Thuluth','Marjan Ruqaa'",2.1,0],mod:["'SF Arabic','Geeza Pro','Marjan Kufi'",1,0],eng:["'Snell Roundhand','Marjan Ruqaa'",1.1,1],diw:["Farisi,'Marjan Ruqaa'",1.7,0]};
   var nm=document.getElementById('nm'),nv=document.getElementById('nmv'),nb=document.getElementById('nmb'),scr=document.getElementById('scr'),plc=document.getElementById('plc'),y2=document.querySelector('.yours2'),mins=document.querySelectorAll('#minis button'),fk='thu';
   function isAr(t){return /[\u0600-\u06FF]/.test(t)}
   function eng(re){var raw=nm.value.trim(),F=FONTS[fk],v=raw||(F[2]?'Fahad':'فهد');
