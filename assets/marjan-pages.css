@@ -1,5 +1,7 @@
 /* Arabic engraving fonts, shipped with the site so every device shows the name (OFL, see fonts/OFL.txt) */
 @font-face{font-family:'Marjan Ruqaa';src:url(fonts/aref-ruqaa.woff2) format('woff2');font-display:swap}
+/* a typed name inside a spaced-out label: keep Arabic letters joined */
+bdi.nm{letter-spacing:0;text-transform:none;font-family:'SF Arabic','Geeza Pro','Marjan Kufi',system-ui,sans-serif}
 @font-face{font-family:'Marjan Kufi';src:url(fonts/reem-kufi.woff2) format('woff2');font-weight:400 700;font-display:swap}
 /* MARJAN · inner pages (Shop · Product · Checkout · Verify)
    NAÏADE pattern: night film on top, an ivory sheet rises over it with rounded top corners,

@@ -210,7 +210,7 @@ try{
   var gift={wrap:bag.some(function(b){return b.wrap}),card:false,send:false};
   var items=document.getElementById('items');
   items.innerHTML=bag.map(function(b,i){return '<div class="item"><figure style="background-image:url(\''+b.img+'\')"></figure><div><p class="label" style="margin:0;color:rgba(236,232,226,.62)">Ring</p><p class="display" style="margin-top:6px;color:var(--bone)"><span class="up">'+b.name+'</span></p><p>'+b.stone+' · Size: '+b.size+'</p>'+
-    (b.eng?'<a href="#" class="eng label" data-i="'+i+'">✍ «'+b.eng+'» '+(b.place==='band'?'in the band':'on the stone')+' · view preview</a><div class="prev" id="pv'+i+'"><img src="assets/rings/engrave-ring.jpg" alt="Engraving preview"><span>'+b.eng+'</span></div>':'')+
+    (b.eng?'<a href="#" class="eng label" data-i="'+i+'">✍ «<bdi class="nm">'+String(b.eng).replace(/[<>&"]/g,'')+'</bdi>» '+(b.place==='band'?'in the band':'on the stone')+' · view preview</a><div class="prev" id="pv'+i+'"><img src="assets/rings/engrave-ring.jpg" alt="Engraving preview"><span>'+b.eng+'</span></div>':'')+
     '<button class="rm label" data-i="'+i+'">Remove</button></div><span class="pr">'+b.price+'</span></div>'}).join('');
   items.querySelectorAll('.rm').forEach(function(r){r.onclick=function(){bag.splice(+r.dataset.i,1);try{localStorage.setItem('marjanBag',JSON.stringify(bag))}catch(e){}location.reload()}});
   items.querySelectorAll('.eng').forEach(function(a){a.onclick=function(e){e.preventDefault();document.getElementById('pv'+a.dataset.i).classList.toggle('on')}});

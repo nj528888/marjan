@@ -330,7 +330,7 @@ try{
   function price(){return 385+(st.wrap?15:0)+(st.eng?45:0)}
   function upd(){document.getElementById('price').textContent='SAR '+price();
     document.getElementById('pbreak').textContent='Ring 385'+(st.eng?' + engraving 45':'')+(st.wrap?' + gift wrap & card 15':'')+' · free delivery';
-    document.getElementById('engsum').textContent=st.eng?('«'+st.eng+'» · '+(st.place==='band'?'in band':'on stone')+' ✓'):'+ SAR 45 →'}
+    document.getElementById('engsum').innerHTML=st.eng?('«<bdi class="nm">'+st.eng.replace(/[<>&"]/g,'')+'</bdi>» · '+(st.place==='band'?'in band':'on stone')+' ✓'):'+ SAR 45 →'}
   document.querySelectorAll('#sizes button').forEach(function(b){b.onclick=function(){document.querySelector('#sizes .on').classList.remove('on');b.classList.add('on');st.size=b.dataset.gift!==undefined?'gift (we\'ll help)':b.textContent}});
   var wrap=document.getElementById('wrap');wrap.onclick=function(){st.wrap=!st.wrap;wrap.classList.toggle('on',st.wrap);upd()};
 

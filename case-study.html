@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trust you can check · MARJAN case study</title>
+<meta name="description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:title" content="Trust you can check · MARJAN case study">
+<meta property="og:description" content="MARJAN: a concept jewellery store by Najla. Natural gemstones in hand-made 925 silver, each with a lab certificate you can verify.">
+<meta property="og:image" content="assets/hero/F2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/marjan-pages.css">
+<style>
+:root{--gut:clamp(40px,6vw,110px)}
+body{background:var(--bone);color:var(--navy)}
+.ar,[dir=rtl]{font-family:'SF Arabic','Geeza Pro','Marjan Kufi',system-ui,sans-serif}
+.wrap{width:min(1180px,88vw);margin:0 auto}
+/* hero */
+.hero{position:relative;color:var(--ink);background:linear-gradient(180deg,rgba(5,11,22,.72),rgba(5,11,22,.62) 40%,rgba(5,11,22,.97) 92%),url("assets/hero/F2.jpg") 50% 30%/cover no-repeat,var(--night);padding:150px 0 70px}
+.hero .kick{color:var(--aqua)}
+.hero h1{margin:22px 0 0;font-weight:400;font-family:var(--serif);font-size:clamp(60px,10.4vw,168px);line-height:.88;letter-spacing:-.025em;word-spacing:.12em;text-transform:uppercase}
+.hero h1 em{text-transform:none;color:var(--aqua)}
+.hrow{display:grid;grid-template-columns:minmax(0,560px) auto;justify-content:space-between;align-items:end;gap:40px;margin-top:40px}
+.hero .lede{margin:0;font-size:19px;line-height:1.65;color:#d5dde7}
+.hero .ctas{margin:0;display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:64px 0 0;border-top:1px solid rgba(233,238,245,.22)}
+.facts div{padding:20px 24px 0 0}
+.facts div+div{padding-left:24px;border-left:1px solid rgba(233,238,245,.12)}
+.facts dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(233,238,245,.6)}
+.facts dd{margin:10px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.pill.ghost{color:var(--ink);border:1px solid rgba(233,238,245,.5);background:none}
+/* bilingual columns */
+.bi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:var(--gut);position:relative}
+.bi:before{content:"";position:absolute;top:4px;bottom:4px;left:50%;width:1px;background:currentColor;opacity:.12}
+.bi .ar{text-align:right}
+.kick{margin:0;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(11,27,51,.62)}
+.ar .kick,[dir=rtl] .kick{font-family:'SF Arabic','Geeza Pro',sans-serif;letter-spacing:0;font-size:13px}
+/* sections */
+section.cs{padding:clamp(80px,12vh,140px) 0;border-top:1px solid var(--iline)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:var(--gut);align-items:end;margin-bottom:44px}
+.sh .ar{text-align:right}
+.sh h2{margin:14px 0 0}
+.sh .en h2{font-size:clamp(36px,4vw,60px);line-height:.95}
+.sh .ar h2{font-size:clamp(30px,3.1vw,46px);line-height:1.25;font-weight:400;color:var(--navy)}
+.sh .ar h2 em{font-style:normal;color:var(--coral-btn)}
+.txt p,.txt li{font-size:16.5px;line-height:1.75;color:rgba(11,27,51,.82);margin:0 0 14px}
+.txt .ar p,.txt .ar li{font-size:17px;line-height:1.95}
+.txt ul{margin:0 0 14px;padding:0;list-style:none}
+.txt li{position:relative;padding-left:18px}
+.txt .ar li{padding-left:0;padding-right:18px}
+.txt li:before{content:"";position:absolute;left:0;top:.75em;width:6px;height:6px;border-radius:50%;background:var(--coral-btn)}
+.txt .ar li:before{left:auto;right:0}
+.txt b{font-weight:600;color:var(--navy)}
+.note{font-size:14px!important;color:rgba(11,27,51,.62)!important}
+.method{display:inline-block;margin:0 0 16px;padding:7px 14px;border-radius:999px;background:var(--bone2);font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(11,27,51,.75)}
+.ar .method{font-family:'SF Arabic',sans-serif;letter-spacing:0;font-size:13px}
+.method.real{background:#d9efe9;color:#0b5d52}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 44px}
+.stat{padding:24px;border-radius:20px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.stat b{font-family:var(--serif);font-weight:400;font-size:clamp(40px,4vw,60px);line-height:1}
+.stat span{display:flex;justify-content:space-between;gap:16px;font-size:13.5px;line-height:1.5;color:rgba(11,27,51,.72)}
+.stat span i{font-style:normal;text-align:right}
+/* boards: artifacts shown big */
+.boards{display:grid;gap:28px;margin-top:52px}
+.boards.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.board{margin:0}
+.board .frame{border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(11,27,51,.08),0 40px 70px -40px rgba(11,27,51,.5)}
+.board .frame:before{content:"";display:block;height:26px;background:#f3f0eb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='26'%3E%3Ccircle cx='16' cy='13' r='4' fill='%23d6d1cb'/%3E%3Ccircle cx='28' cy='13' r='4' fill='%23d6d1cb'/%3E%3Ccircle cx='40' cy='13' r='4' fill='%23d6d1cb'/%3E%3C/svg%3E") no-repeat 4px 0;border-bottom:1px solid rgba(11,27,51,.07)}
+.board img{display:block;width:100%;height:auto}
+.board figcaption{display:flex;justify-content:space-between;gap:20px;margin-top:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(11,27,51,.62)}
+.board figcaption [dir=rtl]{font-family:'SF Arabic',sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:52px}
+.phones .frame{border-radius:28px;background:#0b1b33;padding:8px;box-shadow:0 40px 70px -40px rgba(11,27,51,.6)}
+.phones .frame:before{display:none}
+.phones img{border-radius:22px}
+/* the journey: a spine down the middle */
+.journey{background:var(--navy);color:var(--ink);padding:clamp(90px,13vh,150px) 0}
+.journey .sh .kick{color:var(--aqua)}
+.journey .sh .en h2,.journey .sh .ar h2{color:#fff}
+.journey .sh .ar h2 em{color:var(--aqua)}
+.journey .intro{color:#c3cdd9}
+.journey .intro p{color:#c3cdd9}
+.spine{position:relative;margin-top:60px}
+.spine:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;background:linear-gradient(180deg,transparent,rgba(95,211,224,.5) 4%,rgba(95,211,224,.5) 96%,transparent)}
+.phase{position:relative;display:flex;justify-content:center;margin:34px 0 22px}
+.phase span{position:relative;z-index:1;display:inline-flex;gap:14px;align-items:center;padding:9px 18px;border-radius:999px;background:var(--navy);box-shadow:inset 0 0 0 1px rgba(95,211,224,.45);font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua)}
+.phase span i{font-style:normal;font-family:'SF Arabic',sans-serif;letter-spacing:0;font-size:13px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);align-items:start;margin:0 0 26px}
+.step .node{position:relative;z-index:1;justify-self:center;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--navy);box-shadow:inset 0 0 0 1px rgba(233,238,245,.25);font-family:var(--serif);font-size:22px;color:var(--aqua)}
+.step .en{text-align:right;padding-right:6px}
+.step .ar{text-align:right;padding-left:6px}
+.step h3{margin:6px 0 6px;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;color:#fff}
+.step .ar h3{font-family:'SF Arabic','Geeza Pro',sans-serif;font-size:21px;font-weight:500}
+.step p{margin:0;font-size:14.5px;line-height:1.65;color:#b8c4d3}
+.step .ar p{font-size:15px;line-height:1.85}
+.step .out{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;background:rgba(95,211,224,.1);color:#dff6f8;font-size:12.5px;line-height:1.4}
+.step.last .node{background:var(--coral-btn);box-shadow:none;color:#fff}
+.step.last .out{background:var(--coral-btn);color:#fff}
+/* identity */
+.idn{background:var(--night);color:var(--ink);padding:clamp(90px,13vh,150px) 0}
+.idn .sh .kick{color:var(--aqua)}
+.idn .sh .en h2,.idn .sh .ar h2{color:#fff}
+.idn .sh .ar h2 em{color:var(--aqua)}
+.idn .txt p{color:#c3cdd9}
+.idn .txt b{color:#fff}
+.logo-stage{position:relative;margin-top:56px;border-radius:28px;overflow:hidden;min-height:440px;display:grid;place-items:center;text-align:center;background:radial-gradient(60% 70% at 50% 40%,#10284a,#050b16 75%)}
+.lock .w{font-family:Didot,"Bodoni 72",serif;font-size:clamp(46px,7vw,104px);letter-spacing:.32em;margin-right:-.32em;color:#e9eef5}
+.lock .line{width:min(260px,40%);height:1px;margin:22px auto;background:linear-gradient(90deg,transparent,var(--aqua),transparent)}
+.lock .a{font-family:'Diwan Thuluth','Marjan Ruqaa',serif;font-size:clamp(34px,4vw,58px);color:#c9ced6;line-height:1}
+.logo-stage .tag{position:absolute;left:0;right:0;bottom:26px;font-family:var(--serif);font-style:italic;font-size:17px;color:rgba(233,238,245,.62)}
+.lgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.lcard{border-radius:22px;overflow:hidden;background:#0b1b33}
+.lcard .in{height:230px;display:grid;place-items:center}
+.lcard.light .in{background:var(--bone)}
+.lcard.light .w{color:#0b1b33}.lcard.light .a{color:#0b1b33}
+.lcard .w{font-family:Didot,"Bodoni 72",serif;font-size:30px;letter-spacing:.3em;margin-right:-.3em;color:#e9eef5;text-align:center}
+.lcard .a{font-family:'Diwan Thuluth','Marjan Ruqaa',serif;font-size:24px;color:#c9ced6;text-align:center;margin-top:10px}
+.lcard .cap{display:flex;justify-content:space-between;padding:14px 18px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(233,238,245,.6);border-top:1px solid rgba(233,238,245,.08)}
+.lcard .cap [dir=rtl]{font-family:'SF Arabic',sans-serif;letter-spacing:0;text-transform:none;font-size:12.5px}
+.story{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);margin-top:16px;border-radius:28px;overflow:hidden;background:#07111f}
+.story .img{min-height:420px;background:url("assets/case/story.jpg") center/cover}
+.story .t{padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.story .t .ar{font-size:clamp(26px,2.6vw,38px);line-height:1.5;color:#fff;font-weight:300}
+.story .t .ar small{display:block;font-size:.5em;line-height:1.9;color:#aebccc;margin-top:10px}
+.story .t .en{font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.8vw,26px);color:#c9ced6;line-height:1.4}
+.colors{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:16px}
+.sw{border-radius:18px;padding:16px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;font-size:12.5px;line-height:1.4;box-shadow:inset 0 0 0 1px rgba(233,238,245,.1)}
+.sw b{font-family:var(--serif);font-weight:400;font-size:20px}
+.sw code{font-family:var(--mono);font-size:11px;opacity:.75}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ty{border-radius:22px;padding:28px;background:#0b1b33;min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
+.ty .s1{font-family:Didot,"Bodoni 72",serif;font-size:44px;line-height:1;color:#fff}
+.ty .s2{font-family:'Diwan Thuluth','Marjan Ruqaa',serif;font-size:48px;line-height:1.2;color:#fff;text-align:right}
+.ty .s3{font-family:'SF Arabic','Geeza Pro',sans-serif;font-size:19px;line-height:1.8;color:#fff;text-align:right;font-weight:300}
+.ty .cap{display:flex;justify-content:space-between;margin-top:20px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(233,238,245,.6)}
+.ty .cap [dir=rtl]{font-family:'SF Arabic',sans-serif;letter-spacing:0;text-transform:none;font-size:12.5px}
+.idn .board .frame{background:#0b1b33;box-shadow:none}
+.idn .board .frame:before{display:none}
+.idn .board figcaption{color:rgba(233,238,245,.6)}
+/* testing table */
+.fix{width:100%;border-collapse:collapse;margin-top:10px}
+.fix td{padding:16px 10px;border-bottom:1px solid var(--iline);vertical-align:top;font-size:15px;line-height:1.6;color:rgba(11,27,51,.82)}
+.fix td.n{width:92px;font-family:var(--serif);font-size:26px;color:var(--navy);white-space:nowrap}
+.fix .ar td{text-align:right}
+.fix td small{display:block;margin-top:4px;color:#0b5d52;font-size:13px}
+.quote{position:relative;margin:64px auto 0;max-width:900px;padding:64px clamp(28px,6vw,84px) 52px;border-radius:28px;background:var(--navy);color:var(--bone);text-align:center}
+.quote .mark{display:block;font-family:var(--serif);font-size:110px;line-height:.6;height:44px;color:var(--coral-btn)}
+.quote blockquote{margin:14px 0 0;font-family:var(--serif);font-size:clamp(25px,2.9vw,40px);line-height:1.28;letter-spacing:-.005em;text-wrap:balance}
+.quote figcaption{margin-top:32px;padding-top:22px;border-top:1px solid rgba(233,238,245,.18);display:flex;flex-direction:column;gap:6px;align-items:center}
+.quote figcaption b{font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua)}
+.quote figcaption span{font-size:13.5px;color:rgba(233,238,245,.7)}
+.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.learn>div{padding:28px 26px;border-radius:22px;background:#fff}
+.learn h3{margin:0;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2}
+.learn .arh{margin:6px 0 14px;font-size:18px;font-weight:500;text-align:right;color:var(--coral-btn)}
+.learn p{margin:0 0 12px;font-size:15px;line-height:1.7;color:rgba(11,27,51,.8)}
+.learn p[dir=rtl]{text-align:right;font-size:15.5px;line-height:1.9}
+.end{background:var(--navy);color:var(--bone);padding:clamp(90px,13vh,150px) 0}
+.end .bi{align-items:center}
+.end h2{margin:12px 0 0;font-weight:400}
+.end .en h2{font-family:var(--serif);font-size:clamp(40px,5vw,78px);line-height:.95;text-transform:uppercase}
+.end .en h2 em{text-transform:none}
+.end .ar h2{font-size:clamp(32px,3.6vw,54px);line-height:1.3;font-weight:300}
+.end .ar h2 em{font-style:normal;color:var(--aqua)}
+.end p{color:rgba(236,232,226,.72);line-height:1.8;margin:16px 0 0}
+.end .kick{color:var(--aqua)}
+@media (max-width:900px){
+  .bi,.sh{grid-template-columns:minmax(0,1fr)}
+  .hrow{grid-template-columns:minmax(0,1fr);gap:28px}
+  .bi:before{display:none}
+  .bi>.ar,.sh>.ar{margin-top:22px;padding-top:22px;border-top:1px solid rgba(11,27,51,.12)}
+  .hero .bi>.ar,.journey .bi>.ar,.idn .bi>.ar,.end .bi>.ar{border-top-color:rgba(233,238,245,.15)}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){padding-left:0;border-left:0}
+  .stats,.learn,.lgrid,.types{grid-template-columns:minmax(0,1fr)}
+  .boards.two{grid-template-columns:minmax(0,1fr)}
+  .phones{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .colors{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .story{grid-template-columns:minmax(0,1fr)}.story .img{min-height:260px}
+  .spine:before{left:28px}
+  .phase{justify-content:flex-start}
+  .step{grid-template-columns:58px minmax(0,1fr);column-gap:16px}
+  .step .node{grid-row:1/3;grid-column:1}
+  .step .en{grid-column:2;text-align:left;padding:0}
+  .step .ar{grid-column:2;padding:12px 0 0;margin-top:12px;border-top:1px solid rgba(233,238,245,.1)}
+}
+@media (max-width:600px){.hero{padding-top:120px}.txt p,.txt li{font-size:16px}.fix td.n{width:64px;font-size:21px}.quote{padding:44px 22px 36px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="logo" href="index.html">MARJAN</a>
+  <div class="menu"><span class="label" style="opacity:.75">Case study</span></div>
+  <div class="icons"><a class="label" href="index.html" style="font-size:10.5px">Open the site →</a></div>
+</nav>
+<header class="hero"><div class="wrap">
+<p class="kick">Case study · Product design · 2026</p>
+<h1>Trust you<br>can <em>check</em></h1>
+<div class="hrow">
+  <p class="lede">MARJAN is a concept store for hand-made silver rings with natural gemstones. I designed it to answer one fear: when you buy a natural stone online, you can't tell if it's real.</p>
+  <div class="ctas"><a class="pill coral" href="index.html">Try the live site</a><a class="pill ghost" href="#journey">The journey ↓</a></div>
+</div>
+<dl class="facts">
+  <div><dt>Role</dt><dd>Research, UX, UI, testing, build</dd></div>
+  <div><dt>Scope</dt><dd>13 steps, idea to launch</dd></div>
+  <div><dt>Tools</dt><dd>Figma, Claude, GitHub Pages, Moyasar</dd></div>
+  <div><dt>Status</dt><dd>Live concept, not a real shop</dd></div>
+</dl>
+</div></header>
+<main>
+<section class="journey" id="journey"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">00 · The whole journey</p><h2 class="display">13 steps, <em>idea to launch</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٠ · الرحلة كاملة</p><h2>١٣ خطوة، <em>من الفكرة للإطلاق</em></h2></div>
+</header>
+<div class="bi intro txt"><div class="en" lang="en"><p>Every step left something behind: a file, a decision, a fix. Here is all of it, in order.</p></div><div class="ar" lang="ar" dir="rtl"><p>كل خطوة طلّعت شي: ملف، أو قرار، أو تعديل. وهذي كلها بالترتيب.</p></div></div>
+<div class="spine"><div class="phase"><span>Discover<i dir="rtl">الاكتشاف</i></span></div><div class="step"><div class="en"><h3>Finding the idea</h3><p>859 reviews, 211 Haraj ads and ~220 TikTok comments, read by hand.</p><span class="out">Direction: trust and clarity</span></div><div class="node">01</div><div class="ar" dir="rtl"><h3>البحث عن الفكرة</h3><p>٨٥٩ تقييم، و٢١١ إعلان في حراج، وقرابة ٢٢٠ تعليق تيك توك، قريتها بيدي.</p><span class="out">الاتجاه: الثقة والوضوح</span></div></div><div class="step"><div class="en"><h3>Validating demand</h3><p>15 search phrases, Google Trends and 12 live ads.</p><span class="out">3 independent sources agree</span></div><div class="node">02</div><div class="ar" dir="rtl"><h3>التحقق من الطلب</h3><p>١٥ عبارة بحث، وGoogle Trends، و١٢ إعلان شغّال.</p><span class="out">٣ مصادر مستقلة متفقة</span></div></div><div class="step"><div class="en"><h3>Understanding the user</h3><p>Personas built from the data, not from guesses.</p><span class="out">Abu Fahad, Reem · 5 needs</span></div><div class="node">03</div><div class="ar" dir="rtl"><h3>فهم المستخدم</h3><p>شخصيات مبنية على البيانات، مو على التخمين.</p><span class="out">أبو فهد وريم · ٥ احتياجات</span></div></div><div class="step"><div class="en"><h3>Competitor analysis</h3><p>8 Saudi stores, their real product and policy pages.</p><span class="out">5 gaps nobody fills</span></div><div class="node">04</div><div class="ar" dir="rtl"><h3>تحليل المنافسين</h3><p>٨ متاجر سعودية، بصفحات منتجاتها وسياساتها الحقيقية.</p><span class="out">٥ فجوات ما أحد سدّها</span></div></div><div class="phase"><span>Define<i dir="rtl">التحديد</i></span></div><div class="step"><div class="en"><h3>Problem &amp; MVP</h3><p>A problem statement and 4 «how might we» questions.</p><span class="out">One feature, the rest later</span></div><div class="node">05</div><div class="ar" dir="rtl"><h3>المشكلة ونطاق النسخة الأولى</h3><p>تعريف للمشكلة، و٤ أسئلة «كيف نخلي».</p><span class="out">ميزة وحدة، والباقي بعدين</span></div></div><div class="step"><div class="en"><h3>Journey &amp; structure</h3><p>Reem's journey today: 4–8 stores, 8–12 days to arrive.</p><span class="out">A 9-screen flow + sitemap</span></div><div class="node">06</div><div class="ar" dir="rtl"><h3>رحلة المستخدم ومعمارية المعلومات</h3><p>رحلة ريم اليوم: ٤ إلى ٨ متاجر، و٨ إلى ١٢ يوم للتوصيل.</p><span class="out">مسار من ٩ شاشات + خريطة الموقع</span></div></div><div class="phase"><span>Design<i dir="rtl">التصميم</i></span></div><div class="step"><div class="en"><h3>Wireframes</h3><p>Low-fi on mobile first, then 5 desktop pages.</p><span class="out">Certificate next to the price</span></div><div class="node">07</div><div class="ar" dir="rtl"><h3>الوايرفريم</h3><p>وايرفريم مبسّط للجوال أول، وبعده ٥ صفحات للكمبيوتر.</p><span class="out">الشهادة جنب السعر</span></div></div><div class="step"><div class="en"><h3>Design test</h3><p>Simulated personas + Nielsen's heuristics.</p><span class="out">3 fixes · an honest delivery date</span></div><div class="node">08</div><div class="ar" dir="rtl"><h3>اختبار التصميم</h3><p>محاكاة بالشخصيات + مبادئ Nielsen.</p><span class="out">٣ تعديلات · تاريخ وصول صادق</span></div></div><div class="step"><div class="en"><h3>Identity</h3><p>3 moodboard directions, 3 logo ideas.</p><span class="out">«Deep» · an M in a cut stone</span></div><div class="node">09</div><div class="ar" dir="rtl"><h3>الهوية</h3><p>٣ اتجاهات للمودبورد، و٣ أفكار للشعار.</p><span class="out">«أعماق» · حرف M داخل حجر مقصوص</span></div></div><div class="step"><div class="en"><h3>Interface &amp; system</h3><p>5 pages, one DESIGN.md, WCAG AA contrast, mobile.</p><span class="out">Scroll-film hero · 13 colours</span></div><div class="node">10</div><div class="ar" dir="rtl"><h3>الواجهة ونظام التصميم</h3><p>٥ صفحات، وملف DESIGN.md واحد، وتباين WCAG AA، والجوال.</p><span class="out">هيرو بفيلم تمرير · ١٣ لون</span></div></div><div class="step"><div class="en"><h3>Prototype</h3><p>The live pages, every state on one path.</p><span class="out">Caught the double-bag bug</span></div><div class="node">11</div><div class="ar" dir="rtl"><h3>البروتوتايب</h3><p>الصفحات الحية، وكل حالات المسار الواحد.</p><span class="out">لقط خطأ السلة المكررة</span></div></div><div class="phase"><span>Build &amp; launch<i dir="rtl">البناء والإطلاق</i></span></div><div class="step"><div class="en"><h3>Figma to live code</h3><p>Figma screens built with Claude, build spec, security gate, GitHub Pages, Moyasar test.</p><span class="out">Live, free, 0 errors</span></div><div class="node">12</div><div class="ar" dir="rtl"><h3>من Figma إلى كود حي</h3><p>شاشات Figma بنيتها مع Claude، ومواصفة بناء، وبوابة أمان، وGitHub Pages، وتجربة Moyasar.</p><span class="out">منشور، ومجاني، وصفر أخطاء</span></div></div><div class="step last"><div class="en"><h3>Launch</h3><p>10 real people tried the whole site.</p><span class="out">6 changes shipped in a day</span></div><div class="node">13</div><div class="ar" dir="rtl"><h3>الإطلاق</h3><p>١٠ أشخاص حقيقيين جرّبوا الموقع كامل.</p><span class="out">٦ تعديلات انرفعت في يوم</span></div></div></div>
+</div></section>
+<section class="cs" id="problem"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">01 · The problem</p><h2 class="display">Three things <em>you can't check</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠١ · المشكلة</p><h2>ثلاث أشياء <em>ما تقدر تتأكد منها</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>Silver and gemstone buyers in Saudi Arabia hesitate to order online, because they can't check three things before they pay:</p>
+<ul><li><b>The price.</b> Many sellers hide it in DMs and WhatsApp.</li><li><b>The stone.</b> No certificate you can look up.</li><li><b>The real piece.</b> Photos don't match, and returns are close to impossible.</li></ul>
+<p><b>How might we</b> let a buyer check the price, the stone and the real piece by themselves, before paying?</p></div><div class="ar" lang="ar" dir="rtl"><p>اللي يشترون فضة وأحجار في السعودية يترددون يطلبون أونلاين، لأنهم ما يقدرون يتأكدون من ثلاث أشياء قبل ما يدفعون:</p>
+<ul><li><b>السعر.</b> كثير من البائعين يخبونه في الخاص والواتساب.</li><li><b>الحجر.</b> ما فيه شهادة تقدر تتحقق منها.</li><li><b>القطعة الحقيقية.</b> الصور ما تطابق، والإرجاع شبه مستحيل.</li></ul>
+<p><b>كيف نخلي</b> المشتري يتأكد بنفسه من السعر والحجر والقطعة الحقيقية، قبل ما يدفع؟</p></div></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">02 · Research</p><h2 class="display">What people <em>actually said</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٢ · البحث</p><h2>وش قال الناس <em>فعلاً</em></h2></div>
+</header>
+<div class="stats">
+ <div class="stat"><b>859</b><span>app and store reviews<i dir="rtl">تقييم من التطبيقات والمتاجر</i></span></div>
+ <div class="stat"><b>~220</b><span>TikTok comments coded<i dir="rtl">تعليق تيك توك صنّفتها</i></span></div>
+ <div class="stat"><b>8</b><span>Saudi stores analysed<i dir="rtl">متاجر سعودية حللتها</i></span></div>
+</div>
+<div class="bi txt"><div class="en" lang="en"><p class="method">Desk research · real public data</p>
+<p><b>Demand.</b> Over 12 months in Saudi Arabia, searches for men's silver rings rose 160% and «liver agate ring» 250%, and «engraving» broke out.</p>
+<p><b>Fears.</b> «How much?» was the top TikTok comment (46 times). In reviews, about 1 in 4 said the price was unclear, and 1 in 6 that the photo didn't match.</p>
+<p><b>The gap.</b> None of the 8 stores showed an engraving preview, gave a certificate for a set piece, or promised a gift by a date.</p>
+<p><b>Who.</b> <b>Abu Fahad</b> buys an agate ring for himself and wants to be sure he wasn't cheated. <b>Reem</b> buys a gift that must arrive on time and fit.</p>
+<p class="note">The personas came from data. AI interviews only sharpened my questions; they're not evidence.</p></div><div class="ar" lang="ar" dir="rtl"><p class="method">بحث مكتبي · بيانات عامة حقيقية</p>
+<p><b>الطلب.</b> خلال ١٢ شهر في السعودية، زاد البحث عن «خواتم فضة رجالي» ١٦٠٪ و«خاتم عقيق كبدي» ٢٥٠٪، وقفز البحث عن «النقش».</p>
+<p><b>المخاوف.</b> «بكم؟» كان أكثر تعليق في تيك توك (٤٦ مرة). وفي التقييمات، تقريباً ١ من ٤ قال إن السعر مو واضح، و١ من ٦ إن الصورة ما تطابق.</p>
+<p><b>الفجوة.</b> ولا متجر من الثمانية يعرض معاينة للنقش، أو يعطي شهادة لقطعة مركّبة، أو يضمن وصول الهدية بتاريخ.</p>
+<p><b>لمين.</b> <b>أبو فهد</b> يشتري خاتم عقيق لنفسه ويبي يتأكد إنه ما انغش. و<b>ريم</b> تشتري هدية لازم توصل بوقتها وتجي على المقاس.</p>
+<p class="note">الشخصيات طلعت من البيانات. والمقابلات مع الذكاء الاصطناعي ساعدتني أصيغ الأسئلة بس، وما هي دليل.</p></div></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">03 · Focus</p><h2 class="display">One feature, <em>done well</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٣ · التركيز</p><h2>ميزة وحدة، <em>مضبوطة</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>The MVP does one thing: <b>buy the «Saba» ring, engraved with a name, as a gift, and check its stone's certificate.</b></p>
+<ul><li>Every price is visible and broken down.</li><li>Every piece has a numbered lab certificate with a <b>Verify</b> button.</li><li>A live engraving preview, in Arabic or English.</li><li>A size option for gifts, and the arrival date before you pay.</li></ul>
+<p class="note">Left out on purpose: accounts, stock, a mobile app, testing a stone with the camera.</p></div><div class="ar" lang="ar" dir="rtl"><p>النسخة الأولى تسوي شي واحد: <b>تشتري خاتم «صبا» منقوش باسم كهدية، وتتحقق من شهادة حجره.</b></p>
+<ul><li>كل سعر ظاهر ومفصّل.</li><li>كل قطعة لها شهادة مختبر برقم، وعليها زر <b>تحقق</b>.</li><li>معاينة حيّة للنقش، بالعربي أو الإنجليزي.</li><li>خيار مقاس للهدايا، وتاريخ الوصول قبل الدفع.</li></ul>
+<p class="note">تركته عن قصد: الحسابات، والمخزون، وتطبيق الجوال، وفحص الحجر بالكاميرا.</p></div></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">04 · Mapping the journey</p><h2 class="display">Before <em>any pixel</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٤ · رسم الرحلة</p><h2>قبل <em>أي تصميم</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>I mapped Reem's journey as it is today: what she does, says and feels at each step. Then the new flow, the edge cases and the sitemap. The low-fi wireframes came straight out of it, mobile first.</p></div><div class="ar" lang="ar" dir="rtl"><p>رسمت رحلة ريم مثل ما هي اليوم: وش تسوي، ووش تقول، ووش تحس في كل خطوة. وبعدها المسار الجديد، والحالات الصعبة، وخريطة الموقع. والوايرفريم المبسّط طلع منها مباشرة، والجوال أول.</p></div></div>
+<div class="boards">
+<figure class="board "><div class="frame"><img src="assets/case/art-journey-0.jpg" alt="Journey map · today vs. in Marjan" loading="lazy"></div><figcaption><span>Journey map · today vs. in Marjan</span><span dir="rtl">خريطة الرحلة · اليوم وفي مرجان</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/art-journey-1.jpg" alt="User flow · edge cases · sitemap" loading="lazy"></div><figcaption><span>User flow · edge cases · sitemap</span><span dir="rtl">مسار الطلب · الحالات الصعبة · خريطة الموقع</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/art-wfall-0.jpg" alt="Low-fi wireframes · mobile first" loading="lazy"></div><figcaption><span>Low-fi wireframes · mobile first</span><span dir="rtl">وايرفريم مبسّط · الجوال أول</span></figcaption></figure>
+</div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">05 · Wireframe to interface</p><h2 class="display">Same structure, <em>new depth</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٥ · من الوايرفريم للواجهة</p><h2>نفس الهيكل، <em>بعمق جديد</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>The wireframes fixed the order of things: the certificate sits next to the price, and the arrival date shows before checkout. The interface kept that order and added the story.</p></div><div class="ar" lang="ar" dir="rtl"><p>الوايرفريم ثبّت ترتيب الأشياء: الشهادة جنب السعر، وتاريخ الوصول يبان قبل الدفع. والواجهة حافظت على الترتيب وأضافت القصة.</p></div></div>
+<div class="boards two">
+<figure class="board "><div class="frame"><img src="assets/case/wf-product.jpg" alt="Wireframe · product" loading="lazy"></div><figcaption><span>Wireframe · product</span><span dir="rtl">وايرفريم · المنتج</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/ui-product.jpg" alt="Interface · product" loading="lazy"></div><figcaption><span>Interface · product</span><span dir="rtl">الواجهة · المنتج</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/wf-checkout.jpg" alt="Wireframe · checkout" loading="lazy"></div><figcaption><span>Wireframe · checkout</span><span dir="rtl">وايرفريم · الدفع</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/ui-checkout.jpg" alt="Interface · arrival date first" loading="lazy"></div><figcaption><span>Interface · arrival date first</span><span dir="rtl">الواجهة · تاريخ الوصول أول</span></figcaption></figure>
+</div>
+</div></section>
+<section class="idn"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">06 · Identity</p><h2 class="display">Born <em>in the deep</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٦ · الهوية</p><h2>وُلد <em>في الأعماق</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>Coral grows slowly in the dark, then comes up to the light. That became the brand: deep navy and night, silver, a line of aqua light, and coral only for details and the one main button on each screen.</p>
+<p>Out of 3 logo ideas, <b>«the silent classic»</b> won: MARJAN in Didot with wide spacing, مرجان in Thuluth, and a line of light between them. The symbol is an M inside a cut stone. It stamps the box and the certificate.</p></div><div class="ar" lang="ar" dir="rtl"><p>المرجان يكبر على مهل في الظلام، وبعدها يطلع للنور. ومن هنا جات الهوية: كحلي عميق وليل، وفضي، وخط ضوء بلون الماء، والمرجاني بس للتفاصيل وللزر الرئيسي في كل شاشة.</p>
+<p>من ٣ أفكار للشعار، فاز <b>«الكلاسيكي الصامت»</b>: MARJAN بخط Didot وبمسافات واسعة، و«مرجان» بخط الثلث، وبينهم خط ضوء. والرمز حرف M داخل حجر مقصوص، ويختم العلبة والشهادة.</p></div></div>
+<div class="logo-stage"><div class="lock"><div class="w">MARJAN</div><div class="line"></div><div class="a">مرجان</div></div><p class="tag">Some things need the dark to become beautiful.</p></div>
+<div class="lgrid">
+ <div class="lcard"><div class="in"><svg width="120" height="120" viewBox="0 0 100 100" aria-label="Marjan symbol"><path d="M30 6 H70 L94 30 V70 L70 94 H30 L6 70 V30 Z" fill="none" stroke="#c9ced6" stroke-width="1.4"/><path d="M36 18 H64 L82 36 V64 L64 82 H36 L18 64 V36 Z" fill="none" stroke="#5fd3e0" stroke-opacity=".6"/><path d="M30 6 L36 18 M70 6 L64 18 M94 30 L82 36 M94 70 L82 64 M70 94 L64 82 M30 94 L36 82 M6 70 L18 64 M6 30 L18 36" stroke="#c9ced6" stroke-width=".7" opacity=".7"/><text x="50" y="62" text-anchor="middle" font-family="Didot,Bodoni 72,serif" font-size="38" fill="#e9eef5">M</text></svg></div><div class="cap"><span>Symbol</span><span dir="rtl">الرمز · ختم الحجر المقصوص</span></div></div>
+ <div class="lcard light"><div class="in"><div><div class="w">MARJAN</div><div class="a">مرجان</div></div></div><div class="cap" style="background:#0b1b33"><span>On ivory</span><span dir="rtl">على العاجي</span></div></div>
+ <div class="lcard"><div class="in"><div><div class="w">MARJAN</div><div class="a">مرجان</div></div></div><div class="cap"><span>On navy</span><span dir="rtl">على الكحلي</span></div></div>
+</div>
+<div class="story"><div class="img" role="img" aria-label="Coral under the sea"></div><div class="t"><div class="ar" dir="rtl">المرجان ما ينصنع في يوم.<small>ينبني ذرّة فوق ذرّة، سنين طويلة في عتمة البحر، لين يطلع بلون ما له شبيه. وحجارتنا كذلك. إحنا بس نطلّعه للضوء.</small></div><div class="en">Coral isn't made in a day. We just bring it to the light.</div></div></div>
+<div class="colors"><div class="sw" style="background:#050b16;color:#e9eef5"><b>Night</b><span dir="rtl">ليلي</span><code>#050b16</code></div><div class="sw" style="background:#0b1b33;color:#e9eef5"><b>Navy</b><span dir="rtl">كحلي</span><code>#0b1b33</code></div><div class="sw" style="background:#c9ced6;color:#0b1b33"><b>Silver</b><span dir="rtl">فضي</span><code>#c9ced6</code></div><div class="sw" style="background:#5fd3e0;color:#0b1b33"><b>Aqua light</b><span dir="rtl">لمعة الماء</span><code>#5fd3e0</code></div><div class="sw" style="background:#e0533d;color:#fff"><b>Coral</b><span dir="rtl">أحمر المرجان</span><code>#e0533d</code></div><div class="sw" style="background:#ece8e2;color:#0b1b33"><b>Ivory</b><span dir="rtl">عاجي</span><code>#ece8e2</code></div></div>
+<div class="types">
+ <div class="ty"><div class="s1">Born from<br>the deep.</div><div class="cap"><span>Didot · English titles</span><span dir="rtl">العناوين الإنجليزية</span></div></div>
+ <div class="ty"><div class="s2" dir="rtl">مرجان</div><div class="cap"><span>Diwan Thuluth · logo</span><span dir="rtl">الثلث · الشعار فقط</span></div></div>
+ <div class="ty"><div class="s3" dir="rtl">قطعة واحدة من حجر طبيعي، تصنعها يد فنان، وتوصلك بشهادتها.</div><div class="cap"><span>Arabic text</span><span dir="rtl">النصوص العربية</span></div></div>
+</div>
+<div class="boards"><figure class="board "><div class="frame"><img src="assets/case/art-brand-apps.jpg" alt="Applications · avatar, certificate, box" loading="lazy"></div><figcaption><span>Applications · avatar, certificate, box</span><span dir="rtl">على أرض الواقع · صورة الحساب، والشهادة، والعلبة</span></figcaption></figure></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">07 · Design system</p><h2 class="display">One system, <em>checked</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٧ · نظام التصميم</p><h2>نظام واحد، <em>مفحوص</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>Everything lives in one <b>DESIGN.md</b>: colours, type, spacing, motion and components. Then I checked contrast against WCAG AA and fixed what failed.</p>
+<ul><li>White on the coral button: <b>3.8 → 5.1</b></li><li>Secondary text on ivory: <b>2.4 → 5.1</b></li><li>A visible focus ring on every control</li></ul></div><div class="ar" lang="ar" dir="rtl"><p>كل شي في ملف واحد اسمه <b>DESIGN.md</b>: الألوان، والخطوط، والمسافات، والحركة، والمكونات. بعدها فحصت التباين على معيار WCAG AA وصلّحت اللي ما نجح.</p>
+<ul><li>الأبيض على الزر المرجاني: <b>٣٫٨ ← ٥٫١</b></li><li>النص الثانوي على العاجي: <b>٢٫٤ ← ٥٫١</b></li><li>إطار تركيز واضح على كل عنصر تحكم</li></ul></div></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">08 · Testing</p><h2 class="display">Three rounds, <em>each changed something</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٨ · الاختبار</p><h2>ثلاث جولات، <em>كل وحدة غيّرت شي</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p class="method">Rounds 1–2 · simulated personas + expert review</p>
+<p>These were hypotheses, not real users. They still caught real problems:</p>
+<ul><li>The page promised «Tuesday 15», but engraving takes 7 days. Now the date is calculated after engraving and city.</li><li>Confirming the engraving after «Add to bag» added the ring twice (SAR 860 instead of 430).</li><li>Verify had to be reachable from everywhere, even the thank-you page.</li></ul></div><div class="ar" lang="ar" dir="rtl"><p class="method">الجولة ١ و٢ · محاكاة بالشخصيات + فحص خبير</p>
+<p>هذي فرضيات، مو مستخدمين حقيقيين. ومع كذا طلّعت مشاكل حقيقية:</p>
+<ul><li>الصفحة كانت تقول «الثلاثاء ١٥»، والنقش ياخذ ٧ أيام. الحين التاريخ ينحسب بعد النقش والمدينة.</li><li>تأكيد النقش بعد «أضف للسلة» كان يضيف الخاتم مرتين (٨٦٠ ريال بدل ٤٣٠).</li><li>التحقق لازم يوصله المستخدم من أي مكان، حتى صفحة الشكر.</li></ul></div></div>
+<div style="height:56px"></div>
+<div class="bi txt"><div class="en" lang="en"><p class="method real">Round 3 · 10 real people tried the whole site</p>
+<table class="fix">
+<tr><td class="n">6/10</td><td>Arabic names in the engraving preview showed as empty boxes: the font only ships with Apple.<small>Fixed: two free Arabic fonts built in</small></td></tr>
+<tr><td class="n">7/10</td><td>The whole site is in English, for a Saudi buyer.<small>Next: an Arabic version</small></td></tr>
+<tr><td class="n">2/10</td><td>Gift wrap and card were priced apart.<small>Fixed: one gift option</small></td></tr>
+<tr><td class="n">2/10</td><td>No size guide, and a long scroll to the shop.<small>Fixed: size guide · «Shop rings»</small></td></tr>
+</table></div><div class="ar" lang="ar" dir="rtl"><p class="method real">الجولة ٣ · ١٠ أشخاص حقيقيين جرّبوا الموقع كامل</p>
+<table class="fix">
+<tr><td class="n">٦/١٠</td><td>الاسم العربي في معاينة النقش طلع مربعات، لأن الخط موجود في أجهزة أبل بس.<small>انحلت: خطين عربيين مجانيين داخل الموقع</small></td></tr>
+<tr><td class="n">٧/١٠</td><td>الموقع كله إنجليزي، والمشتري سعودي.<small>الجاي: نسخة عربية</small></td></tr>
+<tr><td class="n">٢/١٠</td><td>التغليف والبطاقة كل واحد بسعر.<small>انحلت: خيار هدية واحد</small></td></tr>
+<tr><td class="n">٢/١٠</td><td>ما فيه دليل مقاسات، والمتجر بعيد بالسكرول.<small>انحلت: دليل مقاسات · «Shop rings»</small></td></tr>
+</table></div></div>
+<figure class="quote"><span class="mark" aria-hidden="true">“</span><blockquote>The certificate is the strongest trust pillar in the whole product. It solves the biggest mental barrier to buying gemstones online.</blockquote><figcaption><b>Product manager</b><span>One of 10 real testers · round 3</span></figcaption></figure>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">09 · Mobile</p><h2 class="display">Same site, <em>in one hand</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">٠٩ · الجوال</p><h2>نفس الموقع، <em>بيد وحدة</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>No separate mobile version. The scroll film became a still image on phones, long rows became swipeable, hover effects went away on touch, and nothing is wider than the screen. Checked on a real iPhone.</p></div><div class="ar" lang="ar" dir="rtl"><p>ما سويت نسخة جوال منفصلة. فيلم التمرير صار صورة ثابتة، والصفوف الطويلة صارت تنسحب بالإصبع، وتأثيرات الماوس انشالت في اللمس، وما فيه شي أعرض من الشاشة. وجرّبته على آيفون حقيقي.</p></div></div>
+<div class="phones">
+<figure class="board "><div class="frame"><img src="assets/case/m-home.jpg" alt="Home" loading="lazy"></div><figcaption><span>Home</span><span dir="rtl">الرئيسية</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/m-engrave.jpg" alt="Engraving · Arabic" loading="lazy"></div><figcaption><span>Engraving · Arabic</span><span dir="rtl">النقش بالعربي</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/m-verify.jpg" alt="Verify N° 48213" loading="lazy"></div><figcaption><span>Verify N° 48213</span><span dir="rtl">التحقق من الشهادة</span></figcaption></figure>
+<figure class="board "><div class="frame"><img src="assets/case/m-checkout.jpg" alt="Bag · every riyal" loading="lazy"></div><figcaption><span>Bag · every riyal</span><span dir="rtl">السلة · كل ريال ظاهر</span></figcaption></figure>
+</div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">10 · Build</p><h2 class="display">Designed in Figma, <em>built with Claude</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">١٠ · البناء</p><h2>صممت في Figma، <em>وبنيت مع Claude</em></h2></div>
+</header>
+<div class="bi txt"><div class="en" lang="en"><p>The design decisions were mine: I designed the screens in Figma, then built them as live code with Claude as my build partner. I wrote a one-page build spec, and published a demo on GitHub Pages for free. A security gate checked for keys, personal data, broken links and missing images before and after publishing.</p>
+<p><b>Payment.</b> I connected Moyasar's test mode (Mada, Visa, Mastercard) and tested a paid and a declined card. It runs only on my computer; the public demo keeps a simulated payment.</p></div><div class="ar" lang="ar" dir="rtl"><p>قرارات التصميم كلها مني: صممت الشاشات في Figma، وبعدها بنيتها كود حي مع Claude كشريك في البناء. وكتبت مواصفة بناء في صفحة وحدة، ونشرت نسخة عرض على GitHub Pages مجاناً. وبوابة أمان فحصت المفاتيح، والبيانات الشخصية، والروابط المكسورة، والصور الناقصة، قبل النشر وبعده.</p>
+<p><b>الدفع.</b> ربطت وضع التجربة في Moyasar (مدى، وفيزا، وماستركارد)، وجربت بطاقة مقبولة وبطاقة مرفوضة. يشتغل على جهازي بس، والنسخة المنشورة على دفع وهمي.</p></div></div>
+</div></section>
+<section class="cs"><div class="wrap">
+<header class="sh">
+  <div class="en"><p class="kick">11 · What I learned</p><h2 class="display">Three <em>lessons</em></h2></div>
+  <div class="ar" dir="rtl"><p class="kick">١١ · وش تعلمت</p><h2>ثلاث <em>دروس</em></h2></div>
+</header>
+<div class="learn">
+ <div><h3>Trust is a feature</h3><p class="arh" dir="rtl">الثقة ميزة</p><p>«We're trustworthy» on an About page convinces no one. A number you can check yourself does.</p><p dir="rtl">جملة «نحن موثوقين» ما تقنع أحد. اللي يقنع رقم تتحقق منه بنفسك.</p></div>
+ <div><h3>Test beyond your own phone</h3><p class="arh" dir="rtl">جرّب على غير جوالك</p><p>The Arabic engraving looked perfect on my Mac and broke on most other devices.</p><p dir="rtl">النقش العربي كان مضبوط على جهازي، وخربان في أغلب الأجهزة الثانية.</p></div>
+ <div><h3>Say what was simulated</h3><p class="arh" dir="rtl">قل وش كان محاكاة</p><p>Simulated personas caught real bugs, but they're hypotheses. Keeping them apart made the real round count.</p><p dir="rtl">المحاكاة طلّعت أخطاء حقيقية، لكنها فرضيات. ولأني فصلتها، صار للجولة الحقيقية وزنها.</p></div>
+</div>
+</div></section>
+</main>
+<section class="end"><div class="wrap">
+<div class="bi "><div class="en" lang="en"><p class="kick">Try it yourself</p><h2>Buy «Saba», <em>then verify it</em></h2><p>Engrave a name, send it as a gift, and check certificate N° 48213. The payment is simulated.</p></div><div class="ar" lang="ar" dir="rtl"><p class="kick">جرّبه بنفسك</p><h2>اشترِ «صبا»، <em>وتحقق منه</em></h2><p>انقش اسم، وأرسله هدية، وتحقق من الشهادة رقم 48213. الدفع وهمي.</p></div></div>
+<div class="ctas" style="justify-content:center;margin-top:44px"><a class="pill coral" href="index.html">Open MARJAN · افتح مرجان</a><a class="pill bone" href="verify.html#48213">Verify N° 48213 · تحقق</a></div>
+</div></section>
+<footer class="foot"><div class="wrap"><div class="bottom label" style="margin-top:0"><span>© 2026 Marjan · concept project by Najla</span><span dir="rtl" style="font-family:'SF Arabic',sans-serif;letter-spacing:0;text-transform:none">مشروع تجريبي من نجلاء</span></div></div></footer>
+<script src="assets/marjan-proto.js"></script>
+</body></html>
